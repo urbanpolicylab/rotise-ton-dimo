@@ -1,7 +1,7 @@
 """Μικρός πελάτης για το Open Data API του ΚΗΜΔΗΣ (CC BY 4.0).
 Τεκμηρίωση: https://cerpp.eprocurement.gov.gr/khmdhs-opendata/help
 Όριο: 350 αιτήματα/λεπτό, παράθυρο ημερομηνιών έως 180 ημέρες, 50 εγγραφές/σελίδα."""
-import json, time, urllib.request, urllib.error
+import http.client, json, time, urllib.request, urllib.error
 BASE = "https://cerpp.eprocurement.gov.gr/khmdhs-opendata"
 HEADERS = {"Content-Type": "application/json", "Accept": "application/json",
            "User-Agent": "rotise-ton-dimo-etl/0.1 (+https://www.urbanpolicylab.org)"}
@@ -17,7 +17,8 @@ def post(resource, body, page=0, tries=10):
             if e.code == 404:  # το API απαντά 404 όταν η αναζήτηση δεν έχει αποτελέσματα
                 return {"content": [], "last": True, "totalPages": 0, "totalElements": 0}
             time.sleep(60 if e.code == 429 else min(2 ** k, 60))
-        except (urllib.error.URLError, ConnectionError, TimeoutError) as e:
+        except (urllib.error.URLError, ConnectionError, TimeoutError,
+                http.client.HTTPException, json.JSONDecodeError) as e:  # και απαντήσεις που κόβονται στη μέση
             wait = min(2 ** k, 60)
             if isinstance(e, urllib.error.HTTPError) and e.code == 429: wait = 60
             time.sleep(wait)
