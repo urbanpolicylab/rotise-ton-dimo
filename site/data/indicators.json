@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T10:24:50+00:00",
+ "generated_at": "2026-11-30T10:39:39+00:00",
  "period": {
   "from": "2025-11-01",
   "to": "2026-10-31"
@@ -8,20 +8,20 @@
  "source": "ΚΗΜΔΗΣ Open Data API, https://cerpp.eprocurement.gov.gr/khmdhs-opendata/help (CC BY 4.0)",
  "notes": "Μονάδα: καταγεγραμμένη υπόθεση προμήθειας (αρχική σύμβαση ή ανάθεση χωρίς σύνδεση με σύμβαση), όπως ανακτήθηκε από το ΚΗΜΔΗΣ· εξαιρούνται ακυρώσεις, τροποποιήσεις και προγραμματικές συμβάσεις. Απευθείας αναθέσεις άνω των 60.000 € χωρίς ΦΠΑ επισημαίνονται για έλεγχο και δεν μετρούν στις αξίες της κύριας σειράς· δίνεται και η τιμή με αυτές. Ημερομηνία = καταχώριση στο ΚΗΜΔΗΣ. Αξίες χωρίς ΦΠΑ.",
  "summary": {
-  "municipalities": 15,
-  "cases": 6558,
-  "direct": 5444,
-  "value": 525838801,
-  "direct_value": 39177636,
-  "pooled_direct_share_count": 83.0,
-  "pooled_direct_share_value": 7.5,
-  "median_direct_share_count": 85.9,
-  "median_direct_share_value": 25.0,
+  "municipalities": 16,
+  "cases": 6941,
+  "direct": 5728,
+  "value": 559621137,
+  "direct_value": 42717872,
+  "pooled_direct_share_count": 82.5,
+  "pooled_direct_share_value": 7.6,
+  "median_direct_share_count": 85.8,
+  "median_direct_share_value": 24.5,
   "by_group": {
    "Μεγάλοι ηπειρωτικοί": {
-    "n": 6,
-    "median_direct_share_count": 90.5,
-    "median_direct_share_value": 31.2
+    "n": 7,
+    "median_direct_share_count": 88.8,
+    "median_direct_share_value": 26.1
    },
    "Μητροπολιτικά Κέντρα": {
     "n": 6,
@@ -44,18 +44,18 @@
   "bins_from": 20000,
   "bin_width": 2000,
   "counts": [
-   101,
-   55,
-   77,
-   45,
-   238,
-   1,
+   109,
+   59,
+   84,
+   51,
+   265,
+   2,
    3,
    2,
    4,
    5
   ],
-  "at_30000": 87,
+  "at_30000": 93,
   "note": "Απευθείας αναθέσεις μόνο των δήμων (χωρίς φορείς), αξία χωρίς ΦΠΑ. Οι αναθέσεις αξίας ακριβώς 30.000 € μετρούν χωριστά."
  },
  "municipalities": [
@@ -1727,6 +1727,93 @@
     "green_field_coverage": 100.0,
     "data_quality_flags": 2,
     "flagged_value": 1851774
+   }
+  },
+  {
+   "id": "heraklion",
+   "name": "Δήμος Ηρακλείου",
+   "group": "Μεγάλοι ηπειρωτικοί",
+   "region": "Κρήτης",
+   "khmdhs_code": "6325",
+   "protocol_email": "protokolo@heraklion.gr",
+   "email_type": "protocol",
+   "eservice_url": "",
+   "categories": [
+    "Μεγάλος ηπειρωτικός (παρ. 5)",
+    "Πρωτεύουσα νομού (παρ. 6)"
+   ],
+   "contracts": 383,
+   "value": 33782336,
+   "direct": 284,
+   "direct_value": 3540236,
+   "direct_share_count": 74.2,
+   "direct_share_value": 10.5,
+   "direct_share_value_incl_flagged": 11.6,
+   "band_28_30": 33,
+   "band_share_of_direct": 11.6,
+   "band_26_28": 6,
+   "hist_20_40": [
+    8,
+    4,
+    7,
+    6,
+    27,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "at_30000": 6,
+   "repeat_pairs": 8,
+   "repeat_awards": 30,
+   "repeat_share_of_direct_value": 8.3,
+   "cum_same_pairs": 9,
+   "cum_same_share_of_direct_value": 15.5,
+   "cum_any_groups": 23,
+   "cum_any_share_of_direct_value": 49.2,
+   "top5_share_of_direct_value": 16.6,
+   "hhi_direct": 147,
+   "distinct_direct_contractors": 197,
+   "unknown_contractor_awards": 0,
+   "negotiated_no_notice": 41,
+   "negotiated_value": 782806,
+   "modifications": 84,
+   "modification_rate": 27.5,
+   "single_bidder_share": 58.3,
+   "single_bidder_n": 24,
+   "single_bidder_coverage": 24.2,
+   "data_completeness": 96.2,
+   "reg_lag_median_days": 0.0,
+   "reg_lag_over30_share": 0.3,
+   "green_in_scope": 2,
+   "green_in_scope_share": 0.5,
+   "green_adopted_share": 50.0,
+   "green_adopted_value_share": 2.5,
+   "green_field_coverage": 100.0,
+   "data_quality_flags": 4,
+   "flagged_value": 430874,
+   "by_quarter": {
+    "2025-Q4": {
+     "direct": 105,
+     "all": 129
+    },
+    "2026-Q1": {
+     "direct": 12,
+     "all": 32
+    },
+    "2026-Q2": {
+     "direct": 74,
+     "all": 86
+    },
+    "2026-Q3": {
+     "direct": 59,
+     "all": 95
+    },
+    "2026-Q4": {
+     "direct": 34,
+     "all": 41
+    }
    }
   },
   {
