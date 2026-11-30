@@ -12,7 +12,7 @@ import argparse, collections, datetime as dt, json, pathlib, statistics
 from khmdhs import all_pages
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-METHOD_VERSION = "0.5"
+METHOD_VERSION = "0.6"
 THRESHOLD = 30_000          # γενικό όριο απευθείας ανάθεσης, άρθρο 118 ν. 4412/2016 (χωρίς ΦΠΑ)
 MAX_DIRECT = 60_000         # ανώτατο ειδικό όριο· πάνω από αυτό, η τιμή επισημαίνεται για έλεγχο
 EXCLUDE_TITLE = ("ΠΡΟΓΡΑΜΜΑΤΙΚΗ ΣΥΜΒΑΣΗ", "ΠΡΟΓΡΑΜΜΑΤΙΚΗΣ ΣΥΜΒΑΣΗΣ")
@@ -96,6 +96,13 @@ def indicators(orig, mods):
     v_all_raw, v_d_raw = sum(map(raw, orig)), sum(map(raw, direct))   # ανάλυση ευαισθησίας
 
     band = [c for c in direct if BAND_LO <= val(c) <= BAND_HI]
+    # Σύγκριση με τη διπλανή ζώνη και κατανομή 20–40 χιλ. € (ανά 2.000 €· τα ακριβώς 30.000 € χωριστά)
+    below = [c for c in direct if 26_000 <= val(c) < 28_000]
+    hist = [0] * 10; at_limit = 0
+    for c in direct:
+        v = val(c)
+        if v == 30_000: at_limit += 1
+        elif 20_000 <= v < 40_000: hist[int((v - 20_000) // 2_000)] += 1
 
     # Επαναλαμβανόμενος ανάδοχος: ίδιος ανάδοχος + ίδια ομάδα CPV (3 ψηφία), ≥3 αναθέσεις
     pairs = collections.defaultdict(list)
@@ -170,6 +177,7 @@ def indicators(orig, mods):
         "direct_share_count": pct(n_d, n_all), "direct_share_value": pct(v_d, v_all),
         "direct_share_value_incl_flagged": pct(v_d_raw, v_all_raw),
         "band_28_30": len(band), "band_share_of_direct": pct(len(band), n_d),
+        "band_26_28": len(below), "hist_20_40": hist, "at_30000": at_limit,
         "repeat_pairs": len(rep), "repeat_awards": sum(len(v) for v in rep.values()),
         "repeat_share_of_direct_value": pct(sum(sum(v) for v in rep.values()), v_d),
         "cum_same_pairs": len(cum_same), "cum_same_share_of_direct_value": pct(sum(sum(v) for v in cum_same.values()), v_d),
@@ -274,6 +282,10 @@ def main():
         "source": "ΚΗΜΔΗΣ Open Data API, https://cerpp.eprocurement.gov.gr/khmdhs-opendata/help (CC BY 4.0)",
         "notes": "Μονάδα: καταγεγραμμένη υπόθεση προμήθειας (αρχική σύμβαση ή ανάθεση χωρίς σύνδεση με σύμβαση), όπως ανακτήθηκε από το ΚΗΜΔΗΣ· εξαιρούνται ακυρώσεις, τροποποιήσεις και προγραμματικές συμβάσεις. Απευθείας αναθέσεις άνω των 60.000 € χωρίς ΦΠΑ επισημαίνονται για έλεγχο και δεν μετρούν στις αξίες της κύριας σειράς· δίνεται και η τιμή με αυτές. Ημερομηνία = καταχώριση στο ΚΗΜΔΗΣ. Αξίες χωρίς ΦΠΑ.",
         "summary": summary(out),
+        "threshold_histogram": {"bins_from": 20_000, "bin_width": 2_000,
+                                "counts": [sum(r["hist_20_40"][i] for r in out) for i in range(10)],
+                                "at_30000": sum(r["at_30000"] for r in out),
+                                "note": "Απευθείας αναθέσεις μόνο των δήμων (χωρίς φορείς), αξία χωρίς ΦΠΑ. Οι αναθέσεις αξίας ακριβώς 30.000 € μετρούν χωριστά."},
         "municipalities": out,
         "incomplete": failed,
     }
