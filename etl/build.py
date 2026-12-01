@@ -12,7 +12,7 @@ import argparse, collections, datetime as dt, json, pathlib, statistics
 from khmdhs import all_pages
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-METHOD_VERSION = "0.6"
+METHOD_VERSION = "0.7"
 THRESHOLD = 30_000          # γενικό όριο απευθείας ανάθεσης, άρθρο 118 ν. 4412/2016 (χωρίς ΦΠΑ)
 MAX_DIRECT = 60_000         # ανώτατο ειδικό όριο· πάνω από αυτό, η τιμή επισημαίνεται για έλεγχο
 EXCLUDE_TITLE = ("ΠΡΟΓΡΑΜΜΑΤΙΚΗ ΣΥΜΒΑΣΗ", "ΠΡΟΓΡΑΜΜΑΤΙΚΗΣ ΣΥΜΒΑΣΗΣ")
@@ -20,6 +20,8 @@ DIRECT, NEGOTIATED = "6", "12"
 BAND_LO, BAND_HI = 28_000, 30_000   # κλειστό διάστημα: 28.000 ≤ αξία ≤ 30.000
 REPEAT_MIN = 3              # ίδιος ανάδοχος, ίδια ομάδα CPV, ≥3 αναθέσεις στο 12μηνο
 UNKNOWN = "?"
+FIVE_DAYS = 5          # άρθρο 120 παρ. 2 ν. 4412/2016: τουλάχιστον 5 ημερολογιακές ημέρες από την επόμενη της δημοσίευσης της πρώτης πρόσκλησης
+org = lambda c: (c.get("organization") or {}).get("key") or UNKNOWN
 raw = lambda c: float(c.get("totalCostWithoutVAT") or 0)
 proc = lambda c: (c.get("procedureType") or {}).get("key")
 
@@ -107,7 +109,7 @@ def indicators(orig, mods):
     # Επαναλαμβανόμενος ανάδοχος: ίδιος ανάδοχος + ίδια ομάδα CPV (3 ψηφία), ≥3 αναθέσεις
     pairs = collections.defaultdict(list)
     for c in direct:
-        if contractor(c) != UNKNOWN: pairs[(contractor(c), cpv_prefix(c, 3))].append(val(c))
+        if contractor(c) != UNKNOWN: pairs[(org(c), contractor(c), cpv_prefix(c, 3))].append(val(c))
     rep = {k: v for k, v in pairs.items() if len(v) >= REPEAT_MIN}
 
     # Σωρευτική αξία συναφών αναθέσεων προς διερεύνηση (OCP R055, προσαρμοσμένο):
@@ -117,8 +119,8 @@ def indicators(orig, mods):
     for c in direct:
         cls = cpv_prefix(c, 4)
         if cls == UNKNOWN: continue
-        any_firm[(cls, year(c))].append(val(c))
-        if contractor(c) != UNKNOWN: same_firm[(contractor(c), cls, year(c))].append(val(c))
+        any_firm[(org(c), cls, year(c))].append(val(c))
+        if contractor(c) != UNKNOWN: same_firm[(org(c), contractor(c), cls, year(c))].append(val(c))
     cum_same = {k: v for k, v in same_firm.items() if len(v) >= 2 and sum(v) > THRESHOLD}
     cum_any = {k: v for k, v in any_firm.items() if len(v) >= 2 and sum(v) > THRESHOLD}
 
@@ -217,10 +219,56 @@ def summary(rows):
                          "median_direct_share_value": med("direct_share_value", g)} for g in groups},
     }
 
+is_direct_invite = lambda n: ((n.get("typeOfProcedure") or {}).get("key") == DIRECT
+                                and (n.get("noticeType") or {}).get("value") == "Πρόσκληση" and not n.get("cancelled"))
+
+def five_day(orig, contracts, awards, notices):
+    """Πενθήμερη προθεσμία (άρθρο 120 παρ. 2): από τη δημοσίευση της πρώτης πρόσκλησης στο ΚΗΜΔΗΣ
+    ως τη δημοσίευση της ανάθεσης. Μετρά μόνο όπου ο δήμος συνέδεσε την ανάθεση με την πρόσκληση.
+    Ημερομηνίες: καταχώριση στο ΚΗΜΔΗΣ (submissionDate). Η προθεσμία αρχίζει την επόμενη ημέρα,
+    άρα ανάθεση έως και 5 ημέρες μετά την πρόσκληση μετρά ως «νωρίτερα από την προθεσμία»."""
+    inv = {n["referenceNumber"]: n for n in notices if is_direct_invite(n) and n.get("referenceNumber")}
+    awd = {a.get("referenceNumber"): a for a in awards}
+    def notice_of(c):
+        r = c.get("noticeRefNo") or c.get("noticeReferenceNumber")
+        if r: return r
+        refs = [c.get("auctionRefNo")] + [o.get("requestRefNo") for o in c.get("objectDetailsList") or []]
+        for x in refs:
+            if x and x in awd and awd[x].get("noticeRefNo"): return awd[x]["noticeRefNo"]
+        return None
+    direct = [c for c in orig if proc(c) == DIRECT]
+    gaps = []
+    for c in direct:
+        n = inv.get(notice_of(c))
+        if not n: continue
+        try:
+            d = (dt.date.fromisoformat((c.get("submissionDate") or "")[:10]) - dt.date.fromisoformat((n.get("submissionDate") or "")[:10])).days
+        except ValueError:
+            continue
+        gaps.append(d)
+    pct = lambda a, b: round(100 * a / b, 1) if b else None
+    return {"invites": len(inv), "five_day_linked": len(gaps), "five_day_link_share": pct(len(gaps), len(direct)),
+            "five_day_early": sum(1 for g in gaps if g <= FIVE_DAYS),
+            "five_day_median": statistics.median(gaps) if gaps else None}
+
+def open_invites(code, today):
+    """Ανοιχτές προσκλήσεις απευθείας ανάθεσης: προθεσμία υποβολής από σήμερα και μετά.
+    Μόνο δημόσια στοιχεία της πρόσκλησης του φορέα· κανένα στοιχείο αναδόχου."""
+    rows = list(all_pages("notice", {"organizations": [code], "dateFrom": (today - dt.timedelta(days=60)).isoformat(), "dateTo": today.isoformat()}))
+    out = []
+    for n in dedupe(rows):
+        dl = (n.get("finalSubmissionDate") or "")[:10]
+        if not is_direct_invite(n) or not dl or dl < today.isoformat(): continue
+        cpv = next((x.get("value") for o in n.get("objectDetails") or [] for x in (o.get("cpvs") or []) if x.get("value")), "")
+        out.append({"ref": n.get("referenceNumber"), "title": (n.get("title") or "").strip()[:200],
+                    "value": round(float(n.get("totalCostWithoutVAT") or 0)), "deadline": dl,
+                    "published": (n.get("submissionDate") or "")[:10], "cpv": cpv[:80]})
+    return sorted(out, key=lambda x: x["deadline"])
+
 def fetch(tag, code, start, end, no_cache):
     """Συμβάσεις και αναθέσεις ενός φορέα ΚΗΜΔΗΣ για την περίοδο, με τοπική προσωρινή αποθήκευση."""
     got = {}
-    for resource, suf in (("contract", ""), ("auction", "_awrd")):
+    for resource, suf in (("contract", ""), ("auction", "_awrd"), ("notice", "_ntc")):
         cache = ROOT / "etl" / ".cache" / f"{tag}{suf}_{start}_{end}.json"
         if cache.exists() and not no_cache:
             rows = json.loads(cache.read_text(encoding="utf-8"))
@@ -252,12 +300,17 @@ def main():
             got = fetch(m["id"], m["khmdhs_code"], start, end, args.no_cache)
         except RuntimeError as e:
             print("παραλείφθηκε:", m["name"], e); failed.append(m["name"]); continue
-        ind = indicators(*cases(got["contract"], got["auction"]))
+        orig_m, mods_m = cases(got["contract"], got["auction"])
+        ind = indicators(orig_m, mods_m) | five_day(orig_m, got["contract"], got["auction"], got["notice"])
+        try:
+            ind["open_invites"] = open_invites(m["khmdhs_code"], today)
+        except RuntimeError as e:
+            print("ανοιχτές προσκλήσεις: παραλείφθηκε", m["name"], e); ind["open_invites"] = None
         row = {k: m.get(k, "") for k in ("id", "name", "group", "region", "khmdhs_code", "protocol_email", "email_type", "eservice_url")} | {"categories": m.get("categories", [])} | ind
         # Δήμος και φορείς του: οι υποθέσεις των φορείων προστίθενται σε αυτές του δήμου
         ents = entities.get(m["id"], {})
         if ents:
-            allc, alla, elist = list(got["contract"]), list(got["auction"]), []
+            allc, alla, alln, elist = list(got["contract"]), list(got["auction"]), list(got["notice"]), []
             for code, ename in ents.items():
                 try:
                     eg = fetch(f"ent{code}", code, start, end, args.no_cache)
@@ -268,8 +321,9 @@ def main():
                 elist.append({"code": code, "name": ename, "contracts": len(orig), "direct": len(ed),
                               "value": round(sum(raw(c) for c in orig if not (proc(c) == DIRECT and raw(c) > MAX_DIRECT))),
                               "direct_value": round(sum(raw(c) for c in ed if raw(c) <= MAX_DIRECT))})
-                allc += eg["contract"]; alla += eg["auction"]
-            comb = indicators(*cases(dedupe(allc), dedupe(alla)))
+                allc += eg["contract"]; alla += eg["auction"]; alln += eg["notice"]
+            oc, mc = cases(dedupe(allc), dedupe(alla))
+            comb = indicators(oc, mc) | five_day(oc, dedupe(allc), dedupe(alla), dedupe(alln))
             comb.pop("by_quarter", None)
             row["entities"] = elist
             row["with_entities"] = comb
