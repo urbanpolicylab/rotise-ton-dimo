@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-11-30T16:39:03+00:00",
+ "generated_at": "2026-12-01T09:44:49+00:00",
  "period": {
   "from": "2025-11-01",
   "to": "2026-10-31"
  },
- "method_version": "0.6",
+ "method_version": "0.7",
  "source": "ΚΗΜΔΗΣ Open Data API, https://cerpp.eprocurement.gov.gr/khmdhs-opendata/help (CC BY 4.0)",
  "notes": "Μονάδα: καταγεγραμμένη υπόθεση προμήθειας (αρχική σύμβαση ή ανάθεση χωρίς σύνδεση με σύμβαση), όπως ανακτήθηκε από το ΚΗΜΔΗΣ· εξαιρούνται ακυρώσεις, τροποποιήσεις και προγραμματικές συμβάσεις. Απευθείας αναθέσεις άνω των 60.000 € χωρίς ΦΠΑ επισημαίνονται για έλεγχο και δεν μετρούν στις αξίες της κύριας σειράς· δίνεται και η τιμή με αυτές. Ημερομηνία = καταχώριση στο ΚΗΜΔΗΣ. Αξίες χωρίς ΦΠΑ.",
  "summary": {
   "municipalities": 16,
-  "cases": 6939,
-  "direct": 5727,
-  "value": 559593076,
-  "direct_value": 42692311,
+  "cases": 6941,
+  "direct": 5728,
+  "value": 559621137,
+  "direct_value": 42717872,
   "pooled_direct_share_count": 82.5,
   "pooled_direct_share_value": 7.6,
   "median_direct_share_count": 85.8,
@@ -46,7 +46,7 @@
   "counts": [
    109,
    59,
-   83,
+   84,
    51,
    265,
    2,
@@ -71,11 +71,11 @@
    "categories": [
     "Δήμος Μητροπολιτικού Κέντρου (παρ. 10)"
    ],
-   "contracts": 259,
-   "value": 168862770,
+   "contracts": 260,
+   "value": 168865270,
    "direct": 130,
    "direct_value": 1539971,
-   "direct_share_count": 50.2,
+   "direct_share_count": 50.0,
    "direct_share_value": 0.9,
    "direct_share_value_incl_flagged": 2.5,
    "band_28_30": 21,
@@ -111,7 +111,7 @@
    "modification_rate": 39.1,
    "single_bidder_share": 58.3,
    "single_bidder_n": 24,
-   "single_bidder_coverage": 18.6,
+   "single_bidder_coverage": 18.5,
    "data_completeness": 94.7,
    "reg_lag_median_days": 0.0,
    "reg_lag_over30_share": 3.2,
@@ -133,7 +133,7 @@
     },
     "2026-Q2": {
      "direct": 29,
-     "all": 70
+     "all": 71
     },
     "2026-Q3": {
      "direct": 25,
@@ -144,6 +144,21 @@
      "all": 25
     }
    },
+   "invites": 75,
+   "five_day_linked": 1,
+   "five_day_link_share": 0.8,
+   "five_day_early": 0,
+   "five_day_median": 26,
+   "open_invites": [
+    {
+     "ref": "26PROC020258478",
+     "title": "ΠΡΟΣΚΛΗΣΗ ΥΠΟΒΟΛΗΣ ΠΡΟΣΦΟΡΑΣ & ΔΙΚ/ΩΝ  ΚΑΤΑΚΥΡΩΣΗΣ ΥΠΗΡΕΣΙΑΣ: \"ΠΑΡΟΧΗ ΥΠΗΡΕΣΙΩΝ ΣΧΕΔΙΑΣΜΟΥ ΚΑΙ ΥΛΟΠΟΙΗΣΗΣ ΘΕΑΤΡΙΚΟΥ ΕΡΓΑΣΤΗΡΙΟΥ ΣΕ ΠΕΝΤΕ (5) ΛΕΣΧΕΣ ΦΙΛΙΑΣ ΤΟΥ ΔΗΜΟΥ ΑΘΗΝΑΙΩΝ»",
+     "value": 13000,
+     "deadline": "2026-12-03",
+     "published": "2026-11-23",
+     "cpv": "Παροχή υπηρεσιών από συγγραφείς"
+    }
+   ],
    "entities": [
     {
      "code": "54511",
@@ -163,11 +178,11 @@
     }
    ],
    "with_entities": {
-    "contracts": 472,
-    "value": 178378925,
+    "contracts": 473,
+    "value": 178381425,
     "direct": 285,
     "direct_value": 3429966,
-    "direct_share_count": 60.4,
+    "direct_share_count": 60.3,
     "direct_share_value": 1.9,
     "direct_share_value_incl_flagged": 4.4,
     "band_28_30": 33,
@@ -186,13 +201,13 @@
      0
     ],
     "at_30000": 8,
-    "repeat_pairs": 7,
-    "repeat_awards": 22,
-    "repeat_share_of_direct_value": 10.2,
+    "repeat_pairs": 6,
+    "repeat_awards": 19,
+    "repeat_share_of_direct_value": 9.9,
     "cum_same_pairs": 4,
     "cum_same_share_of_direct_value": 12.3,
-    "cum_any_groups": 20,
-    "cum_any_share_of_direct_value": 52.0,
+    "cum_any_groups": 17,
+    "cum_any_share_of_direct_value": 44.0,
     "top5_share_of_direct_value": 15.0,
     "hhi_direct": 117,
     "distinct_direct_contractors": 228,
@@ -203,7 +218,7 @@
     "modification_rate": 19.7,
     "single_bidder_share": 74.4,
     "single_bidder_n": 43,
-    "single_bidder_coverage": 23.0,
+    "single_bidder_coverage": 22.9,
     "data_completeness": 96.0,
     "reg_lag_median_days": 0.0,
     "reg_lag_over30_share": 2.6,
@@ -213,7 +228,12 @@
     "green_adopted_value_share": null,
     "green_field_coverage": 100.0,
     "data_quality_flags": 2,
-    "flagged_value": 4673708
+    "flagged_value": 4673708,
+    "invites": 238,
+    "five_day_linked": 19,
+    "five_day_link_share": 6.7,
+    "five_day_early": 0,
+    "five_day_median": 26
    }
   },
   {
@@ -256,8 +276,8 @@
    "repeat_share_of_direct_value": 12.9,
    "cum_same_pairs": 18,
    "cum_same_share_of_direct_value": 32.2,
-   "cum_any_groups": 25,
-   "cum_any_share_of_direct_value": 63.5,
+   "cum_any_groups": 26,
+   "cum_any_share_of_direct_value": 64.5,
    "top5_share_of_direct_value": 16.6,
    "hhi_direct": 144,
    "distinct_direct_contractors": 153,
@@ -301,6 +321,85 @@
      "all": 66
     }
    },
+   "invites": 482,
+   "five_day_linked": 436,
+   "five_day_link_share": 83.4,
+   "five_day_early": 3,
+   "five_day_median": 12.0,
+   "open_invites": [
+    {
+     "ref": "26PROC020292936",
+     "title": "ΑΝΤΑΛΛΑΚΤΙΚΑ ΓΙΑ ΤΟ ΔΠ 310",
+     "value": 17,
+     "deadline": "2026-12-01",
+     "published": "2026-11-26",
+     "cpv": "Μέρη και εξαρτήματα για αυτοκίνητα οχήματα και για τους κινητήρες τους"
+    },
+    {
+     "ref": "26PROC020292822",
+     "title": "ΕΡΓΑΣΙΑ ΚΑΙ ΑΝΤΑΛΛΑΚΤΙΚΑ ΓΙΑ ΤΟ ΔΠ 309",
+     "value": 3241,
+     "deadline": "2026-12-01",
+     "published": "2026-11-26",
+     "cpv": "Μέρη και εξαρτήματα για αυτοκίνητα οχήματα και για τους κινητήρες τους"
+    },
+    {
+     "ref": "26PROC020292684",
+     "title": "ΑΝΤΑΛΛΑΚΤΙΚΑ ΓΙΑ ΤΟ ΔΠ 317",
+     "value": 133,
+     "deadline": "2026-12-01",
+     "published": "2026-11-26",
+     "cpv": "Μέρη και εξαρτήματα για αυτοκίνητα οχήματα και για τους κινητήρες τους"
+    },
+    {
+     "ref": "26PROC020304296",
+     "title": "ΑΝΤΑΛΛΑΚΤΙΚΑ ΓΙΑ ΤΟ ΔΠ 182",
+     "value": 170,
+     "deadline": "2026-12-02",
+     "published": "2026-11-27",
+     "cpv": "Μέρη και εξαρτήματα για αυτοκίνητα οχήματα και για τους κινητήρες τους"
+    },
+    {
+     "ref": "26PROC020304159",
+     "title": "ΕΡΓΑΣΙΑ ΚΑΙ ΑΝΤΑΛΛΑΚΤΙΚΑ ΓΙΑ ΤΟ ΔΠ 317",
+     "value": 5674,
+     "deadline": "2026-12-02",
+     "published": "2026-11-27",
+     "cpv": "Μέρη και εξαρτήματα για αυτοκίνητα οχήματα και για τους κινητήρες τους"
+    },
+    {
+     "ref": "26PROC020304017",
+     "title": "ΕΡΓΑΣΙΑ ΚΑΙ ΑΝΤΑΛΛΑΚΤΙΚΑ ΓΙΑ ΤΟ ΔΠ 298",
+     "value": 8543,
+     "deadline": "2026-12-02",
+     "published": "2026-11-27",
+     "cpv": "Υπηρεσίες επισκευής βλαβών μηχανοκίνητων οχημάτων"
+    },
+    {
+     "ref": "26PROC020303777",
+     "title": "«Προμήθεια υλικών συντήρησης και επισκευής κλιματιστικών μηχανημάτων»",
+     "value": 2900,
+     "deadline": "2026-12-02",
+     "published": "2026-11-27",
+     "cpv": "Μέρη κλιματιστικών μηχανημάτων"
+    },
+    {
+     "ref": "26PROC020302512",
+     "title": "«ΠΡΟΜΗΘΕΙΑ & ΕΓΚΑΤΑΣΤΑΣΗ ΑΥΤΟΜΑΤΩΝ ΜΠΑΡΩΝ»",
+     "value": 8200,
+     "deadline": "2026-12-02",
+     "published": "2026-11-27",
+     "cpv": "Εξοπλισμός ελέγχου στάθμευσης αυτοκινήτων"
+    },
+    {
+     "ref": "26PROC020237828",
+     "title": "Πρόσκληση εκδήλωσης ενδιαφέροντος στα πλαίσια υλοποίησης του Υ/Ε10 (MIS:6016669)",
+     "value": 30000,
+     "deadline": "2026-12-04",
+     "published": "2026-11-19",
+     "cpv": "Υπηρεσίες παροχής συμβουλών σε θέματα γενικής διαχείρισης"
+    }
+   ],
    "entities": [
     {
      "code": "53462",
@@ -351,13 +450,13 @@
      1
     ],
     "at_30000": 16,
-    "repeat_pairs": 27,
-    "repeat_awards": 370,
-    "repeat_share_of_direct_value": 15.2,
-    "cum_same_pairs": 21,
-    "cum_same_share_of_direct_value": 24.2,
-    "cum_any_groups": 41,
-    "cum_any_share_of_direct_value": 66.3,
+    "repeat_pairs": 26,
+    "repeat_awards": 367,
+    "repeat_share_of_direct_value": 12.6,
+    "cum_same_pairs": 20,
+    "cum_same_share_of_direct_value": 22.7,
+    "cum_any_groups": 37,
+    "cum_any_share_of_direct_value": 56.9,
     "top5_share_of_direct_value": 11.3,
     "hhi_direct": 92,
     "distinct_direct_contractors": 230,
@@ -378,7 +477,12 @@
     "green_adopted_value_share": 100.0,
     "green_field_coverage": 100.0,
     "data_quality_flags": 2,
-    "flagged_value": 22016120
+    "flagged_value": 22016120,
+    "invites": 659,
+    "five_day_linked": 590,
+    "five_day_link_share": 86.8,
+    "five_day_early": 17,
+    "five_day_median": 11.0
    }
   },
   {
@@ -393,20 +497,20 @@
    "categories": [
     "Δήμος Μητροπολιτικού Κέντρου (παρ. 10)"
    ],
-   "contracts": 375,
-   "value": 13258524,
-   "direct": 295,
-   "direct_value": 3987364,
+   "contracts": 376,
+   "value": 13284085,
+   "direct": 296,
+   "direct_value": 4012925,
    "direct_share_count": 78.7,
-   "direct_share_value": 30.1,
-   "direct_share_value_incl_flagged": 30.1,
+   "direct_share_value": 30.2,
+   "direct_share_value_incl_flagged": 30.2,
    "band_28_30": 46,
-   "band_share_of_direct": 15.6,
+   "band_share_of_direct": 15.5,
    "band_26_28": 9,
    "hist_20_40": [
     12,
     8,
-    11,
+    12,
     9,
     33,
     0,
@@ -418,13 +522,13 @@
    "at_30000": 13,
    "repeat_pairs": 11,
    "repeat_awards": 38,
-   "repeat_share_of_direct_value": 10.4,
-   "cum_same_pairs": 6,
-   "cum_same_share_of_direct_value": 8.2,
-   "cum_any_groups": 33,
-   "cum_any_share_of_direct_value": 50.5,
-   "top5_share_of_direct_value": 13.8,
-   "hhi_direct": 123,
+   "repeat_share_of_direct_value": 10.3,
+   "cum_same_pairs": 5,
+   "cum_same_share_of_direct_value": 7.0,
+   "cum_any_groups": 30,
+   "cum_any_share_of_direct_value": 48.3,
+   "top5_share_of_direct_value": 13.7,
+   "hhi_direct": 124,
    "distinct_direct_contractors": 166,
    "unknown_contractor_awards": 0,
    "negotiated_no_notice": 8,
@@ -462,10 +566,241 @@
      "all": 81
     },
     "2026-Q4": {
-     "direct": 35,
-     "all": 39
+     "direct": 36,
+     "all": 40
     }
    },
+   "invites": 278,
+   "five_day_linked": 266,
+   "five_day_link_share": 89.9,
+   "five_day_early": 9,
+   "five_day_median": 15.0,
+   "open_invites": [
+    {
+     "ref": "26PROC020292787",
+     "title": "Πρόσκληση για υποβολή προσφοράς για την προμήθεια ψυχαγωγικού υλικού για τις ανάγκες των βρεφονηπιακών σταθμών του Δήμου Περιστερίου σύμφωνα με τις από 13/10/2026 Τεχνικές Προδιαγραφές της Διεύθυνσης",
+     "value": 24192,
+     "deadline": "2026-12-04",
+     "published": "2026-11-26",
+     "cpv": "Εκπαιδευτικά παιχνίδια"
+    },
+    {
+     "ref": "26PROC020316701",
+     "title": "ΠΡΟΣΚΛΗΣΗ ΓΙΑ ΥΠΟΒΟΛΗ ΔΙΚΑΙΟΛΟΓΗΤΙΚΩΝ ΓΙΑ ΤΗΝ ΠΡΟΜΗΘΕΙΑ ΓΡΑΦΙΚΗΣ ΥΛΗΣ (ΔΕΥΤΕΡΟΒΑΘΜΙΑ)",
+     "value": 16129,
+     "deadline": "2026-12-07",
+     "published": "2026-11-30",
+     "cpv": "Χρώματα ζωγραφικής"
+    },
+    {
+     "ref": "26PROC020316441",
+     "title": "ΠΡΟΣΚΛΗΣΗ ΓΙΑ ΤΗΝ ΠΡΟΜΗΘΕΙΑ ΓΡΑΦΙΚΗΣ ΥΛΗΣ ΓΙΑ ΤΙΣ ΑΝΑΓΚΕΣ ΤΗΣ ΠΡΩΤΟΒΑΘΜΙΑΣ ΕΚΠΑΙΔΕΥΣΗ",
+     "value": 16129,
+     "deadline": "2026-12-07",
+     "published": "2026-11-30",
+     "cpv": "Είδη χειροτεχνίας και καλλιτεχνίας"
+    },
+    {
+     "ref": "26PROC020316346",
+     "title": "ΠΡΟΣΚΛΗΣΗ ΥΠΟΒΟΛΗΣ ΔΙΑΚΙΟΛΟΓΗΤΙΚΩΝ ΓΙΑ ΤΑ ΧΟΡΔΙΣΜΑΤΑ ΤΩΝ ΠΙΑΝΩΝ ΚΑΙ ΤΗΝ ΕΠΙΣΚΕΥΗ ΜΟΥΣΙΚΩΝ ΟΡΓΑΝΩΝ",
+     "value": 4000,
+     "deadline": "2026-12-07",
+     "published": "2026-11-30",
+     "cpv": "Υπηρεσίες επισκευής και συντήρησης μουσικών οργάνων"
+    },
+    {
+     "ref": "26PROC020225085",
+     "title": "Πρόσκληση υποβολής προσφοράς για την υπηρεσία συντήρησης και επισκευής κηπουρικών μηχανημάτων",
+     "value": 1893,
+     "deadline": "2026-12-07",
+     "published": "2026-11-18",
+     "cpv": "Υπηρεσίες επισκευής και συντήρησης μη ηλεκτρικών μηχανημάτων"
+    },
+    {
+     "ref": "26PROC020271454",
+     "title": "Πρόσκληση υποβολής προσφοράς για την ««Υποστήριξη και ενίσχυση της εφαρμογής της διαλογής στην πηγή μέσω δράσεων ενημέρωσης και περιβαλλοντικής εκπαίδευσης στον Δήμο Περιστερίου»",
+     "value": 30000,
+     "deadline": "2026-12-10",
+     "published": "2026-11-24",
+     "cpv": "Υπηρεσίες περιβαλλοντικής εκπαίδευσης"
+    },
+    {
+     "ref": "26PROC020143482",
+     "title": "Πρόσκληση υποβολής προσφοράς για την «Παροχή υπηρεσιών συντήρησης και επισκευής και Προμήθεια Ανταλλακτικών για ΦΟΡΤΩΤΕΣ, ΕΚΣΚΑΦΕΙΣ και ΛΟΙΠΩΝ ΜΗΧΑΝΗΜΑΤΩΝ ΕΡΓΟΥ»",
+     "value": 22083,
+     "deadline": "2026-12-10",
+     "published": "2026-11-06",
+     "cpv": "Υπηρεσίες επισκευής βλαβών μηχανοκίνητων οχημάτων"
+    },
+    {
+     "ref": "26PROC020298453",
+     "title": "Πρόσκληση υποβολής προσφοράς για την υπηρεσία ελέγχου παιδικών χαρών από διαπιστευμένο φορέα και έκδοση πιστοποιητικού συμμόρφωσης.",
+     "value": 10040,
+     "deadline": "2026-12-14",
+     "published": "2026-11-27",
+     "cpv": "Υπηρεσίες πιστοποίησης"
+    },
+    {
+     "ref": "26PROC020205257",
+     "title": "ΕΠΙΣΚΕΥΗ ΓΙΑ ΚΗΗ 1728",
+     "value": 233,
+     "deadline": "2026-12-15",
+     "published": "2026-11-16",
+     "cpv": "Υπηρεσίες επισκευής και συντήρησης μηχανοκίνητων οχημάτων και παρεπόμενου εξοπλι"
+    },
+    {
+     "ref": "26PROC020205678",
+     "title": "ΠΡΟΣΚΛΗΣΗ ΓΙΑ ΚΗΗ 7651",
+     "value": 1432,
+     "deadline": "2026-12-16",
+     "published": "2026-11-16",
+     "cpv": "Υπηρεσίες επισκευής και συντήρησης μηχανοκίνητων οχημάτων και παρεπόμενου εξοπλι"
+    },
+    {
+     "ref": "26PROC020205636",
+     "title": "ΠΡΟΣΚΛΗΣΗ ΓΙΑ ΚΗΟ 5152",
+     "value": 1190,
+     "deadline": "2026-12-16",
+     "published": "2026-11-16",
+     "cpv": "Υπηρεσίες επισκευής και συντήρησης μηχανοκίνητων οχημάτων και παρεπόμενου εξοπλι"
+    },
+    {
+     "ref": "26PROC020205593",
+     "title": "ΠΡΟΣΚΛΗΣΗ ΓΙΑ ΚΗΙ 9724",
+     "value": 2001,
+     "deadline": "2026-12-16",
+     "published": "2026-11-16",
+     "cpv": "Υπηρεσίες επισκευής και συντήρησης μηχανοκίνητων οχημάτων και παρεπόμενου εξοπλι"
+    },
+    {
+     "ref": "26PROC020205536",
+     "title": "ΠΡΟΣΚΛΗΣΗ ΓΙΑ ΚΗΙ 9725",
+     "value": 261,
+     "deadline": "2026-12-16",
+     "published": "2026-11-16",
+     "cpv": "Υπηρεσίες επισκευής και συντήρησης μηχανοκίνητων οχημάτων και παρεπόμενου εξοπλι"
+    },
+    {
+     "ref": "26PROC020205452",
+     "title": "ΠΡΟΣΚΛΗΣΗ ΓΙΑ ΚΗΗ 5186",
+     "value": 708,
+     "deadline": "2026-12-16",
+     "published": "2026-11-16",
+     "cpv": "Υπηρεσίες επισκευής και συντήρησης μηχανοκίνητων οχημάτων και παρεπόμενου εξοπλι"
+    },
+    {
+     "ref": "26PROC020205380",
+     "title": "ΕΠΙΣΚΕΥΗ ΚΗΗ 7395",
+     "value": 500,
+     "deadline": "2026-12-16",
+     "published": "2026-11-16",
+     "cpv": "Υπηρεσίες επισκευής και συντήρησης μηχανοκίνητων οχημάτων και παρεπόμενου εξοπλι"
+    },
+    {
+     "ref": "26PROC020236504",
+     "title": "ΠΡΟΣΚΛΗΣΗ ΓΙΑ ΚΗΙ 9727",
+     "value": 1244,
+     "deadline": "2026-12-18",
+     "published": "2026-11-19",
+     "cpv": "Υπηρεσίες επισκευής και συντήρησης μηχανοκίνητων οχημάτων και παρεπόμενου εξοπλι"
+    },
+    {
+     "ref": "26PROC020236375",
+     "title": "ΠΡΟΣΚΛΗΣΗ ΓΙΑ ΚΤΥ 2792",
+     "value": 260,
+     "deadline": "2026-12-18",
+     "published": "2026-11-19",
+     "cpv": "Υπηρεσίες επισκευής και συντήρησης μηχανοκίνητων οχημάτων και παρεπόμενου εξοπλι"
+    },
+    {
+     "ref": "26PROC020236229",
+     "title": "ΠΡΟΣΚΛΗΣΗ ΓΙΑ ΚΗΗ 7738",
+     "value": 742,
+     "deadline": "2026-12-18",
+     "published": "2026-11-19",
+     "cpv": "Υπηρεσίες επισκευής και συντήρησης μηχανοκίνητων οχημάτων και παρεπόμενου εξοπλι"
+    },
+    {
+     "ref": "26PROC020235814",
+     "title": "ΠΡΟΣΚΛΗΣΗ ΓΙΑ ΜΕ 136284",
+     "value": 1071,
+     "deadline": "2026-12-18",
+     "published": "2026-11-19",
+     "cpv": "Υπηρεσίες επισκευής και συντήρησης μηχανοκίνητων οχημάτων και παρεπόμενου εξοπλι"
+    },
+    {
+     "ref": "26PROC020235634",
+     "title": "ΠΡΟΣΚΛΣΗΣΗ",
+     "value": 421,
+     "deadline": "2026-12-18",
+     "published": "2026-11-19",
+     "cpv": "Υπηρεσίες επισκευής και συντήρησης μηχανοκίνητων οχημάτων και παρεπόμενου εξοπλι"
+    },
+    {
+     "ref": "26PROC020235425",
+     "title": "ΠΡΟΣΚΛΗΣΗ ΚΗΟ 5097",
+     "value": 2201,
+     "deadline": "2026-12-18",
+     "published": "2026-11-19",
+     "cpv": "Υπηρεσίες επισκευής και συντήρησης μηχανοκίνητων οχημάτων και παρεπόμενου εξοπλι"
+    },
+    {
+     "ref": "26PROC020234709",
+     "title": "ΠΡΟΣΚΛΗΣΗ ΓΙΑ ΚΗΟ 5008",
+     "value": 858,
+     "deadline": "2026-12-18",
+     "published": "2026-11-19",
+     "cpv": "Υπηρεσίες επισκευής και συντήρησης μηχανοκίνητων οχημάτων και παρεπόμενου εξοπλι"
+    },
+    {
+     "ref": "26PROC020234453",
+     "title": "ΠΡΟΣΚΛΗΣΗ ΓΙΑ ΜΕ 98668",
+     "value": 1002,
+     "deadline": "2026-12-18",
+     "published": "2026-11-19",
+     "cpv": "Μέρη και εξαρτήματα για αυτοκίνητα οχήματα και για τους κινητήρες τους"
+    },
+    {
+     "ref": "26PROC020234247",
+     "title": "ΠΡΟΣΚΛΗΣΗ ΓΙΑ ΚΗΟ 4514",
+     "value": 762,
+     "deadline": "2026-12-18",
+     "published": "2026-11-19",
+     "cpv": "Μέρη και εξαρτήματα για αυτοκίνητα οχήματα και για τους κινητήρες τους"
+    },
+    {
+     "ref": "26PROC020233959",
+     "title": "ΠΡΟΣΚΛΗΣΗ ΓΙΑ ΚΗΗ 8315",
+     "value": 587,
+     "deadline": "2026-12-18",
+     "published": "2026-11-19",
+     "cpv": "Μέρη και εξαρτήματα για αυτοκίνητα οχήματα και για τους κινητήρες τους"
+    },
+    {
+     "ref": "26PROC020233731",
+     "title": "ΠΡΟΣΚΛΗΣΗ ΓΙΑ ΚTY 1400",
+     "value": 861,
+     "deadline": "2026-12-18",
+     "published": "2026-11-19",
+     "cpv": "Μέρη και εξαρτήματα για αυτοκίνητα οχήματα και για τους κινητήρες τους"
+    },
+    {
+     "ref": "26PROC020233359",
+     "title": "ΠΡΟΣΚΛΗΣΗ ΓΙΑ ΚΗΙ 9721",
+     "value": 441,
+     "deadline": "2026-12-18",
+     "published": "2026-11-19",
+     "cpv": "Μέρη και εξαρτήματα για αυτοκίνητα οχήματα και για τους κινητήρες τους"
+    },
+    {
+     "ref": "26PROC020271939",
+     "title": "Πρόσκληση υποβολής προσφοράς για την προμήθεια υλικών συντήρησης και επισκευής κτιρίων και έργων υποδομής (ξυλεία) για το Τμήμα 1.",
+     "value": 1108,
+     "deadline": "2026-12-31",
+     "published": "2026-11-24",
+     "cpv": "Προϊόντα ξυλείας"
+    }
+   ],
    "entities": [
     {
      "code": "50894",
@@ -477,20 +812,20 @@
     }
    ],
    "with_entities": {
-    "contracts": 505,
-    "value": 15700293,
-    "direct": 418,
-    "direct_value": 5660931,
+    "contracts": 506,
+    "value": 15725854,
+    "direct": 419,
+    "direct_value": 5686492,
     "direct_share_count": 82.8,
-    "direct_share_value": 36.1,
-    "direct_share_value_incl_flagged": 36.1,
+    "direct_share_value": 36.2,
+    "direct_share_value_incl_flagged": 36.2,
     "band_28_30": 67,
     "band_share_of_direct": 16.0,
     "band_26_28": 13,
     "hist_20_40": [
      15,
      14,
-     15,
+     16,
      13,
      54,
      0,
@@ -500,14 +835,14 @@
      0
     ],
     "at_30000": 13,
-    "repeat_pairs": 22,
-    "repeat_awards": 81,
-    "repeat_share_of_direct_value": 17.6,
+    "repeat_pairs": 20,
+    "repeat_awards": 75,
+    "repeat_share_of_direct_value": 16.9,
     "cum_same_pairs": 16,
-    "cum_same_share_of_direct_value": 13.9,
-    "cum_any_groups": 49,
-    "cum_any_share_of_direct_value": 59.3,
-    "top5_share_of_direct_value": 17.1,
+    "cum_same_share_of_direct_value": 13.6,
+    "cum_any_groups": 47,
+    "cum_any_share_of_direct_value": 53.7,
+    "top5_share_of_direct_value": 17.0,
     "hhi_direct": 137,
     "distinct_direct_contractors": 201,
     "unknown_contractor_awards": 0,
@@ -527,7 +862,12 @@
     "green_adopted_value_share": 100.0,
     "green_field_coverage": 100.0,
     "data_quality_flags": 0,
-    "flagged_value": 0
+    "flagged_value": 0,
+    "invites": 402,
+    "five_day_linked": 270,
+    "five_day_link_share": 64.4,
+    "five_day_early": 9,
+    "five_day_median": 15.0
    }
   },
   {
@@ -570,8 +910,8 @@
    "repeat_share_of_direct_value": 6.3,
    "cum_same_pairs": 1,
    "cum_same_share_of_direct_value": 1.7,
-   "cum_any_groups": 9,
-   "cum_any_share_of_direct_value": 44.2,
+   "cum_any_groups": 10,
+   "cum_any_share_of_direct_value": 46.6,
    "top5_share_of_direct_value": 12.1,
    "hhi_direct": 105,
    "distinct_direct_contractors": 213,
@@ -615,6 +955,37 @@
      "all": 73
     }
    },
+   "invites": 179,
+   "five_day_linked": 125,
+   "five_day_link_share": 41.7,
+   "five_day_early": 2,
+   "five_day_median": 14,
+   "open_invites": [
+    {
+     "ref": "26PROC020297413",
+     "title": "«Γιορτή Αγγέλων στην Τριανδρία» στις 06/12/2026  Α. ΧΡΙΣΤΟΥΓΕΝΝΙΑΤΙΚΕΣ ΔΡΑΣΕΙΣ ΓΙΑ ΠΑΙΔΙΑ",
+     "value": 3629,
+     "deadline": "2026-12-01",
+     "published": "2026-11-27",
+     "cpv": "Υπηρεσίες οργάνωσης πολιτιστικών εκδηλώσεων"
+    },
+    {
+     "ref": "26PROC020292098",
+     "title": "ΠΡΟΣΚΛΗΣΗ ΥΠΟΒΟΛΗΣ ΠΡΟΣΦΟΡΑΣ",
+     "value": 2800,
+     "deadline": "2026-12-02",
+     "published": "2026-11-26",
+     "cpv": "Καλλιτεχνικές υπηρεσίες"
+    },
+    {
+     "ref": "26PROC020265117",
+     "title": "παροχή υπηρεσιών υποστήριξης του Διαχειριστή Κινδύνων του Δ.Θ.",
+     "value": 29500,
+     "deadline": "2026-12-02",
+     "published": "2026-11-24",
+     "cpv": "Υπηρεσίες παροχής συμβουλών σε θέματα γενικής διαχείρισης"
+    }
+   ],
    "entities": [
     {
      "code": "99219995",
@@ -657,13 +1028,13 @@
      0
     ],
     "at_30000": 17,
-    "repeat_pairs": 19,
-    "repeat_awards": 75,
-    "repeat_share_of_direct_value": 12.0,
-    "cum_same_pairs": 6,
-    "cum_same_share_of_direct_value": 9.4,
-    "cum_any_groups": 22,
-    "cum_any_share_of_direct_value": 50.1,
+    "repeat_pairs": 18,
+    "repeat_awards": 71,
+    "repeat_share_of_direct_value": 12.4,
+    "cum_same_pairs": 7,
+    "cum_same_share_of_direct_value": 11.1,
+    "cum_any_groups": 19,
+    "cum_any_share_of_direct_value": 44.8,
     "top5_share_of_direct_value": 15.0,
     "hhi_direct": 110,
     "distinct_direct_contractors": 288,
@@ -684,7 +1055,12 @@
     "green_adopted_value_share": null,
     "green_field_coverage": 100.0,
     "data_quality_flags": 6,
-    "flagged_value": 562106
+    "flagged_value": 562106,
+    "invites": 282,
+    "five_day_linked": 188,
+    "five_day_link_share": 45.1,
+    "five_day_early": 2,
+    "five_day_median": 17.0
    }
   },
   {
@@ -727,8 +1103,8 @@
    "repeat_share_of_direct_value": 14.1,
    "cum_same_pairs": 5,
    "cum_same_share_of_direct_value": 10.0,
-   "cum_any_groups": 17,
-   "cum_any_share_of_direct_value": 47.9,
+   "cum_any_groups": 16,
+   "cum_any_share_of_direct_value": 45.0,
    "top5_share_of_direct_value": 17.1,
    "hhi_direct": 143,
    "distinct_direct_contractors": 160,
@@ -772,6 +1148,69 @@
      "all": 57
     }
    },
+   "invites": 169,
+   "five_day_linked": 149,
+   "five_day_link_share": 34.5,
+   "five_day_early": 1,
+   "five_day_median": 9,
+   "open_invites": [
+    {
+     "ref": "26PROC020306078",
+     "title": "Πρόσκληση υποβολής προσφοράς για την ανάθεση υλοποίησης εκπαιδευτικών & ψυχαγωγικών δράσεων, στις εκδηλώσεις «Χριστούγεννα στην πόλη».",
+     "value": 9800,
+     "deadline": "2026-12-03",
+     "published": "2026-11-27",
+     "cpv": "Υπηρεσίες ψυχαγωγικού περιεχομένου"
+    },
+    {
+     "ref": "26PROC020306067",
+     "title": "Πρόσκληση υποβολής προσφοράς για την ανάθεση υλοποίησης δρώμενου με την Μπάντα κρουστών «ΚΡΟΥΣΤΟΦΩΝΟ», στις εκδηλώσεις «Χριστούγεννα στην πόλη».",
+     "value": 870,
+     "deadline": "2026-12-03",
+     "published": "2026-11-27",
+     "cpv": "Καλλιτεχνικές υπηρεσίες"
+    },
+    {
+     "ref": "26PROC020306052",
+     "title": "Πρόσκληση υποβολής προσφοράς για την ανάθεση υλοποίησης δρώμενου με την Μπάντα κρουστών «ΠΑΡΑΝΑΟΥΕ», στις εκδηλώσεις «Χριστούγεννα στην πόλη».",
+     "value": 900,
+     "deadline": "2026-12-03",
+     "published": "2026-11-27",
+     "cpv": "Καλλιτεχνικές υπηρεσίες"
+    },
+    {
+     "ref": "26PROC020306040",
+     "title": "Πρόσκληση υποβολής προσφοράς για την ανάθεση υλοποίησης δρώμενου με ζογκλέρ και ξυλοπόδαρους από την καλλιτεχνική ομάδα «ΚΙΡΚΟ», στις εκδηλώσεις «Χριστούγεννα στην πόλη».",
+     "value": 780,
+     "deadline": "2026-12-03",
+     "published": "2026-11-27",
+     "cpv": "Καλλιτεχνικές υπηρεσίες"
+    },
+    {
+     "ref": "26PROC020305964",
+     "title": "Πρόσκληση υποβολής προσφοράς για την ανάθεση υλοποίησης συναυλίας με το συγκρότημα «French Keys Band», στις εκδηλώσεις «Χριστούγεννα στην πόλη».",
+     "value": 2500,
+     "deadline": "2026-12-03",
+     "published": "2026-11-27",
+     "cpv": "Καλλιτεχνικές υπηρεσίες"
+    },
+    {
+     "ref": "26PROC020305275",
+     "title": "Πρόσκληση υποβολής προσφοράς για την ανάθεση υλοποίησης μουσικών εκδηλώσεων με Dj set, στις εκδηλώσεις «Χριστούγεννα στην πόλη».",
+     "value": 1200,
+     "deadline": "2026-12-03",
+     "published": "2026-11-27",
+     "cpv": "Καλλιτεχνικές υπηρεσίες"
+    },
+    {
+     "ref": "26PROC020306540",
+     "title": "Πρόσκληση υποβολής προσφοράς για την ανάθεση υλοποίησης δύο (2) μουσικών εκδηλώσεων παραδοσιακής μουσικής και ενός (1) δρώμενου «ΠΑΤΙΝΑΔΑ», στις εκδηλώσεις «Χριστούγεννα στην πόλη».",
+     "value": 4850,
+     "deadline": "2026-12-04",
+     "published": "2026-11-28",
+     "cpv": "Καλλιτεχνικές υπηρεσίες"
+    }
+   ],
    "entities": [
     {
      "code": "50326",
@@ -811,8 +1250,8 @@
     "repeat_share_of_direct_value": 14.1,
     "cum_same_pairs": 5,
     "cum_same_share_of_direct_value": 10.0,
-    "cum_any_groups": 17,
-    "cum_any_share_of_direct_value": 47.8,
+    "cum_any_groups": 16,
+    "cum_any_share_of_direct_value": 44.9,
     "top5_share_of_direct_value": 17.0,
     "hhi_direct": 143,
     "distinct_direct_contractors": 160,
@@ -833,7 +1272,12 @@
     "green_adopted_value_share": 0.0,
     "green_field_coverage": 100.0,
     "data_quality_flags": 0,
-    "flagged_value": 0
+    "flagged_value": 0,
+    "invites": 171,
+    "five_day_linked": 151,
+    "five_day_link_share": 34.8,
+    "five_day_early": 1,
+    "five_day_median": 10
    }
   },
   {
@@ -876,8 +1320,8 @@
    "repeat_share_of_direct_value": 22.5,
    "cum_same_pairs": 7,
    "cum_same_share_of_direct_value": 19.8,
-   "cum_any_groups": 10,
-   "cum_any_share_of_direct_value": 41.6,
+   "cum_any_groups": 11,
+   "cum_any_share_of_direct_value": 43.3,
    "top5_share_of_direct_value": 23.1,
    "hhi_direct": 228,
    "distinct_direct_contractors": 116,
@@ -921,6 +1365,12 @@
      "all": 38
     }
    },
+   "invites": 131,
+   "five_day_linked": 93,
+   "five_day_link_share": 33.9,
+   "five_day_early": 0,
+   "five_day_median": 17,
+   "open_invites": [],
    "entities": [
     {
      "code": "53153",
@@ -955,13 +1405,13 @@
      0
     ],
     "at_30000": 5,
-    "repeat_pairs": 28,
-    "repeat_awards": 177,
-    "repeat_share_of_direct_value": 28.5,
+    "repeat_pairs": 27,
+    "repeat_awards": 174,
+    "repeat_share_of_direct_value": 28.2,
     "cum_same_pairs": 14,
     "cum_same_share_of_direct_value": 24.0,
-    "cum_any_groups": 30,
-    "cum_any_share_of_direct_value": 59.3,
+    "cum_any_groups": 23,
+    "cum_any_share_of_direct_value": 50.7,
     "top5_share_of_direct_value": 17.1,
     "hhi_direct": 140,
     "distinct_direct_contractors": 197,
@@ -982,7 +1432,12 @@
     "green_adopted_value_share": 100.0,
     "green_field_coverage": 100.0,
     "data_quality_flags": 1,
-    "flagged_value": 80865
+    "flagged_value": 80865,
+    "invites": 298,
+    "five_day_linked": 93,
+    "five_day_link_share": 21.4,
+    "five_day_early": 0,
+    "five_day_median": 17
    }
   },
   {
@@ -1022,11 +1477,11 @@
    "at_30000": 10,
    "repeat_pairs": 18,
    "repeat_awards": 88,
-   "repeat_share_of_direct_value": 25.8,
+   "repeat_share_of_direct_value": 26.0,
    "cum_same_pairs": 7,
    "cum_same_share_of_direct_value": 22.5,
-   "cum_any_groups": 20,
-   "cum_any_share_of_direct_value": 49.6,
+   "cum_any_groups": 21,
+   "cum_any_share_of_direct_value": 51.4,
    "top5_share_of_direct_value": 28.2,
    "hhi_direct": 303,
    "distinct_direct_contractors": 178,
@@ -1070,6 +1525,45 @@
      "all": 29
     }
    },
+   "invites": 297,
+   "five_day_linked": 278,
+   "five_day_link_share": 81.3,
+   "five_day_early": 21,
+   "five_day_median": 7.0,
+   "open_invites": [
+    {
+     "ref": "26PROC020260222",
+     "title": "ΠΡΟΣΚΛΗΣΗ ΥΠΟΒΟΛΗΣ ΠΡΟΣΦΟΡΑΣ",
+     "value": 12999,
+     "deadline": "2026-12-01",
+     "published": "2026-11-23",
+     "cpv": "Χρώματα επίχρισης"
+    },
+    {
+     "ref": "26PROC020262868",
+     "title": "ΠΡΟΣΚΛΗΣΗ ΥΠΟΒΟΛΗΣ ΠΡΟΣΦΟΡΑΣ",
+     "value": 9752,
+     "deadline": "2026-12-02",
+     "published": "2026-11-24",
+     "cpv": "Συσκευές ανίχνευσης καπνού"
+    },
+    {
+     "ref": "26PROC020266106",
+     "title": "ΠΡΟΣΚΛΗΣΗ ΥΠΟΒΟΛΗΣ ΠΡΟΣΦΟΡΑΣ",
+     "value": 29000,
+     "deadline": "2026-12-04",
+     "published": "2026-11-24",
+     "cpv": "Υπηρεσίες επισκευής"
+    },
+    {
+     "ref": "26PROC020299946",
+     "title": "ΠΡΟΣΚΛΗΣΗ ΥΠΟΒΟΛΗΣ ΠΡΟΣΦΟΡΑΣ",
+     "value": 4500,
+     "deadline": "2026-12-07",
+     "published": "2026-11-27",
+     "cpv": "Κτηνιατρικές υπηρεσίες"
+    }
+   ],
    "entities": [
     {
      "code": "51539",
@@ -1104,13 +1598,13 @@
      0
     ],
     "at_30000": 12,
-    "repeat_pairs": 26,
-    "repeat_awards": 114,
-    "repeat_share_of_direct_value": 28.3,
+    "repeat_pairs": 24,
+    "repeat_awards": 108,
+    "repeat_share_of_direct_value": 26.1,
     "cum_same_pairs": 12,
     "cum_same_share_of_direct_value": 25.2,
-    "cum_any_groups": 32,
-    "cum_any_share_of_direct_value": 55.2,
+    "cum_any_groups": 26,
+    "cum_any_share_of_direct_value": 48.2,
     "top5_share_of_direct_value": 24.4,
     "hhi_direct": 224,
     "distinct_direct_contractors": 215,
@@ -1131,7 +1625,12 @@
     "green_adopted_value_share": 100.0,
     "green_field_coverage": 100.0,
     "data_quality_flags": 1,
-    "flagged_value": 122925
+    "flagged_value": 122925,
+    "invites": 375,
+    "five_day_linked": 301,
+    "five_day_link_share": 69.8,
+    "five_day_early": 22,
+    "five_day_median": 8
    }
   },
   {
@@ -1171,13 +1670,13 @@
     1
    ],
    "at_30000": 5,
-   "repeat_pairs": 28,
-   "repeat_awards": 98,
-   "repeat_share_of_direct_value": 16.3,
+   "repeat_pairs": 29,
+   "repeat_awards": 102,
+   "repeat_share_of_direct_value": 17.0,
    "cum_same_pairs": 7,
    "cum_same_share_of_direct_value": 9.8,
-   "cum_any_groups": 27,
-   "cum_any_share_of_direct_value": 43.5,
+   "cum_any_groups": 29,
+   "cum_any_share_of_direct_value": 45.3,
    "top5_share_of_direct_value": 12.4,
    "hhi_direct": 100,
    "distinct_direct_contractors": 271,
@@ -1221,6 +1720,205 @@
      "all": 42
     }
    },
+   "invites": 525,
+   "five_day_linked": 370,
+   "five_day_link_share": 78.6,
+   "five_day_early": 27,
+   "five_day_median": 10.5,
+   "open_invites": [
+    {
+     "ref": "26PROC020296613",
+     "title": "ΠΡΟΣΚΛΗΣΗ ΓΙΑ ΤΗΝ ΥΠΗΡΕΣΙΑ: «ΕΡΓΑΣΙΕΣ ΕΠΙΣΚΕΥΗΣ ΚΑΙ ΣΥΝΤΗΡΗΣΗΣ ΠΑΙΔΙΚΩΝ ΧΑΡΩΝ»",
+     "value": 30000,
+     "deadline": "2026-12-01",
+     "published": "2026-11-27",
+     "cpv": "Εξοπλισμός παιδικής χαράς"
+    },
+    {
+     "ref": "26PROC020208576",
+     "title": "Προμήθεια Βενζίνης Αμόλυβδης (95 RON) Δήμου Δράμας – Αυτοτελές Τμήμα Υποστήριξης",
+     "value": 1113,
+     "deadline": "2026-12-01",
+     "published": "2026-11-17",
+     "cpv": "Αμόλυβδη βενζίνη"
+    },
+    {
+     "ref": "26PROC020207815",
+     "title": "Προμήθεια Βενζίνης Αμόλυβδης (95 RON) Δήμου Δράμας – Διεύθυνσης Δημοτικής Αστυνομίας",
+     "value": 3736,
+     "deadline": "2026-12-01",
+     "published": "2026-11-17",
+     "cpv": "Υγροποιημένο αέριο πετρελαίου (υγραέριο)"
+    },
+    {
+     "ref": "26PROC020295364",
+     "title": "Υπηρεσίες εορταστικού στολισμού της πόλης και των κοινοτήτων του Δήμου Δράμας",
+     "value": 20000,
+     "deadline": "2026-12-02",
+     "published": "2026-11-27",
+     "cpv": "Υπηρεσίες εγκατάστασης ηλεκτρολογικού εξοπλισμού"
+    },
+    {
+     "ref": "26PROC020209776",
+     "title": "Προμήθεια Πετρελαίου Κίνησης Προσχολικής Αγωγής & Φροντίδας Οικογένειας – ΚΔΑΠ ΑΜΕΑ",
+     "value": 6751,
+     "deadline": "2026-12-02",
+     "published": "2026-11-17",
+     "cpv": "Πετρέλαιο ντίζελ"
+    },
+    {
+     "ref": "26PROC020209028",
+     "title": "Προμήθεια Βενζίνης Αμόλυβδης (95 RON) Δήμου Δράμας – Διεύθυνσης Τεχνικών Υπηρεσιών",
+     "value": 4500,
+     "deadline": "2026-12-02",
+     "published": "2026-11-17",
+     "cpv": "Αμόλυβδη βενζίνη"
+    },
+    {
+     "ref": "26PROC020297464",
+     "title": "Παροχή υπηρεσιών υποστήριξης στο συντονισμό και υλοποίηση των δράσεων του έργου με τίτλο UNIDAS4EU, το οποίο υλοποιείται μέσω του Προγράμματος Συνεργασίας URBACT IV",
+     "value": 25975,
+     "deadline": "2026-12-03",
+     "published": "2026-11-27",
+     "cpv": "Υπηρεσίες παροχής επιχειρηματικών συμβουλών και συμβουλών σε θέματα διαχείρισης"
+    },
+    {
+     "ref": "26PROC020243501",
+     "title": "ΠΡΟΜΗΘΕΙΑ 10 ΑΔΕΙΩΝ ΧΡΗΣΤΗ Watch AuthPoint MFA (1 ΕΤΟΣ) ΓΙΑ ΤΙΣ ΑΝΑΓΚΕΣ ΤΟΥ ΔΗΜΟΥ ΔΡΑΜΑΣ",
+     "value": 620,
+     "deadline": "2026-12-03",
+     "published": "2026-11-20",
+     "cpv": "Διάφορα πακέτα λογισμικού και συστήματα ηλεκτρονικών υπολογιστών"
+    },
+    {
+     "ref": "26PROC020249093",
+     "title": "Προμήθεια ξύλινων επιτραπέζιων και επιδαπέδιων καβαλέτων για τις ανάγκες του Κέντρου Νεότητας “Γεώργιος Παρασίδης”",
+     "value": 453,
+     "deadline": "2026-12-04",
+     "published": "2026-11-20",
+     "cpv": "Υλικά καλλιτεχνίας"
+    },
+    {
+     "ref": "26PROC020246426",
+     "title": "Προμήθεια ανταλλακτικών ανελκυστήρα για το 5ο Γυμνάσιο",
+     "value": 218,
+     "deadline": "2026-12-04",
+     "published": "2026-11-20",
+     "cpv": "Μέρη ανελκυστήρων"
+    },
+    {
+     "ref": "26PROC020224300",
+     "title": "Προμήθεια Πετρελαίου Κίνησης Διεύθ. Περιβάλλοντος & Πρασίνου – ΣΥΝΤΗΡΗΣΗ ΠΡΑΣΙΝΟΥ",
+     "value": 5495,
+     "deadline": "2026-12-04",
+     "published": "2026-11-18",
+     "cpv": "Λιπαντικά έλαια και λιπαντικά μέσα"
+    },
+    {
+     "ref": "26PROC020223076",
+     "title": "Προμήθεια Πετρελαίου Κίνησης Δήμου Δράμας - Διεύθυνση Πολιτικής Προστασίας",
+     "value": 3266,
+     "deadline": "2026-12-04",
+     "published": "2026-11-18",
+     "cpv": "Πετρέλαιο ντίζελ"
+    },
+    {
+     "ref": "26PROC020222713",
+     "title": "Προμήθεια Πετρελαίου Κίνησης Δήμου Δράμας - Διεύθυνση Δόμησης",
+     "value": 236,
+     "deadline": "2026-12-04",
+     "published": "2026-11-18",
+     "cpv": "Πετρέλαιο ντίζελ"
+    },
+    {
+     "ref": "26PROC020221654",
+     "title": "Προμήθεια Πετρελαίου Κίνησης Δήμου Δράμας - Διεύθυνση Κοινωνικής Προστασίας Παιδείας και Πολιτισμού",
+     "value": 1570,
+     "deadline": "2026-12-04",
+     "published": "2026-11-18",
+     "cpv": "Πετρέλαιο ντίζελ"
+    },
+    {
+     "ref": "26PROC020233873",
+     "title": "Προμήθεια Ελαιολιπαντικών Δήμου Δράμας – Αυτοτελές Τμήμα Υποστήριξης",
+     "value": 120,
+     "deadline": "2026-12-07",
+     "published": "2026-11-19",
+     "cpv": "Λιπαντικά έλαια και λιπαντικά μέσα"
+    },
+    {
+     "ref": "26PROC020233548",
+     "title": "Προμήθεια Ελαιολιπαντικών Δήμου Δράμας – Διεύθυνσης Πολιτικής Προστασίας",
+     "value": 368,
+     "deadline": "2026-12-07",
+     "published": "2026-11-19",
+     "cpv": "Λιπαντικά έλαια και λιπαντικά μέσα"
+    },
+    {
+     "ref": "26PROC020233246",
+     "title": "«Προμήθεια Ελαιολιπαντικών - ΥΔΡΑΥΛΙΚΟ ΛΑΔΙ Δήμου Δράμας – Διεύθυνσης Καθαριότητας & Ανακύκλωσης»",
+     "value": 23432,
+     "deadline": "2026-12-07",
+     "published": "2026-11-19",
+     "cpv": "Λιπαντικά έλαια και λιπαντικά μέσα"
+    },
+    {
+     "ref": "26PROC020232226",
+     "title": "Προμήθεια Ελαιολιπαντικών Δήμου Δράμας – Διεύθυνσης Καθαριότητας & Ανακύκλωσης",
+     "value": 25538,
+     "deadline": "2026-12-07",
+     "published": "2026-11-19",
+     "cpv": "Λιπαντικά έλαια και λιπαντικά μέσα"
+    },
+    {
+     "ref": "26PROC020230697",
+     "title": "Προμήθεια Πετρελαίου Κίνησης Δήμου Δράμας – Διεύθυνσης Τεχνικών Υπηρεσιών",
+     "value": 6578,
+     "deadline": "2026-12-07",
+     "published": "2026-11-19",
+     "cpv": "Πετρέλαιο ντίζελ"
+    },
+    {
+     "ref": "26PROC020245426",
+     "title": "Προμήθεια Βενζίνης Αμόλυβδης (95 RON) ΔΕΥΑΔ",
+     "value": 15105,
+     "deadline": "2026-12-08",
+     "published": "2026-11-20",
+     "cpv": "Αμόλυβδη βενζίνη"
+    },
+    {
+     "ref": "26PROC020242037",
+     "title": "Προμήθεια Πετρελαίου Κίνησης ΔΕΥΑΔ",
+     "value": 29045,
+     "deadline": "2026-12-08",
+     "published": "2026-11-20",
+     "cpv": "Πετρέλαιο ντίζελ"
+    },
+    {
+     "ref": "26PROC020240024",
+     "title": "«Προμήθεια Πετρελαίου Θέρμανσης ΔΕΥΑΔ»",
+     "value": 12240,
+     "deadline": "2026-12-08",
+     "published": "2026-11-20",
+     "cpv": "Πετρέλαιο θέρμανσης"
+    },
+    {
+     "ref": "26PROC020252608",
+     "title": "Προμήθεια Πετρελαίου Θέρμανσης ΠΟΦΤΜΜΔ",
+     "value": 27200,
+     "deadline": "2026-12-09",
+     "published": "2026-11-23",
+     "cpv": "Λιπαντικά έλαια και λιπαντικά μέσα"
+    },
+    {
+     "ref": "26PROC020246518",
+     "title": "Προμήθεια Υγραερίου Κίνησης (Autogas) ΔΕΥΑΔ",
+     "value": 984,
+     "deadline": "2026-12-09",
+     "published": "2026-11-20",
+     "cpv": "Πετρέλαιο θέρμανσης"
+    }
+   ],
    "entities": [
     {
      "code": "50676",
@@ -1263,13 +1961,13 @@
      2
     ],
     "at_30000": 5,
-    "repeat_pairs": 38,
-    "repeat_awards": 145,
-    "repeat_share_of_direct_value": 17.4,
-    "cum_same_pairs": 12,
-    "cum_same_share_of_direct_value": 14.1,
-    "cum_any_groups": 47,
-    "cum_any_share_of_direct_value": 58.1,
+    "repeat_pairs": 35,
+    "repeat_awards": 124,
+    "repeat_share_of_direct_value": 15.5,
+    "cum_same_pairs": 11,
+    "cum_same_share_of_direct_value": 11.5,
+    "cum_any_groups": 42,
+    "cum_any_share_of_direct_value": 48.2,
     "top5_share_of_direct_value": 12.7,
     "hhi_direct": 87,
     "distinct_direct_contractors": 372,
@@ -1290,7 +1988,12 @@
     "green_adopted_value_share": null,
     "green_field_coverage": 100.0,
     "data_quality_flags": 1,
-    "flagged_value": 563712
+    "flagged_value": 563712,
+    "invites": 732,
+    "five_day_linked": 522,
+    "five_day_link_share": 76.7,
+    "five_day_early": 85,
+    "five_day_median": 10.0
    }
   },
   {
@@ -1380,6 +2083,85 @@
      "all": 36
     }
    },
+   "invites": 269,
+   "five_day_linked": 309,
+   "five_day_link_share": 85.8,
+   "five_day_early": 0,
+   "five_day_median": 12,
+   "open_invites": [
+    {
+     "ref": "26PROC020271186",
+     "title": "Πρόσκληση υποβολής προσφοράς για:  «ΠΡΟΜΗΘΕΙΑ ΜΟΥΣΙΚΩΝ ΟΡΓΑΝΩΝ» Για Δ ΣΧ Μαυροχωρίου",
+     "value": 217,
+     "deadline": "2026-12-01",
+     "published": "2026-11-24",
+     "cpv": "Μουσικά όργανα και μέρη τους"
+    },
+    {
+     "ref": "26PROC020298535",
+     "title": "Δαπάνες διοργάνωσης πολιτιστικών εκδηλώσεων θεσμών",
+     "value": 8121,
+     "deadline": "2026-12-02",
+     "published": "2026-11-27",
+     "cpv": "Δώρα και βραβεία"
+    },
+    {
+     "ref": "26PROC020274216",
+     "title": "Εργασίες επιθεώρησης συντήρησης και επισκευής εγκαταστάσεων ψύξης –  κλιματισμού Δήμου Καστοριάς",
+     "value": 5640,
+     "deadline": "2026-12-02",
+     "published": "2026-11-25",
+     "cpv": "Υπηρεσίες επισκευής και συντήρησης ηλεκτρομηχανολογικών εγκαταστάσεων κτιρίου"
+    },
+    {
+     "ref": "26PROC020274073",
+     "title": "Προμήθεια εορταστικού στολισμού Δ.Ε. Καστοριάς",
+     "value": 26982,
+     "deadline": "2026-12-02",
+     "published": "2026-11-25",
+     "cpv": "Διάφορα είδη διακόσμησης"
+    },
+    {
+     "ref": "26PROC020298604",
+     "title": "Εργασίες επιθεώρησης συντήρησης και επισκευής φωτεινών σηματοδοτών Δήμου Καστοριάς",
+     "value": 3224,
+     "deadline": "2026-12-04",
+     "published": "2026-11-27",
+     "cpv": "Συντήρηση εγκαταστάσεων δημόσιου φωτισμού και φωτεινών σηματοδοτών"
+    },
+    {
+     "ref": "26PROC020270296",
+     "title": "Επισκευή εξωτερικής περίφραξης γηπέδου Κορησού Α.Μ. 77/2026",
+     "value": 29839,
+     "deadline": "2026-12-04",
+     "published": "2026-11-24",
+     "cpv": "Κατασκευές από οπλισμένο σκυρόδεμα"
+    },
+    {
+     "ref": "26PROC020288250",
+     "title": "ΠΡΟΣΚΛΗΣΗ ΓΙΑ ΤΗΝ ΥΠΟΒΟΛΗ ΟΙΚΟΝΟΜΙΚΗΣ ΠΡΟΣΦΟΡΑΣ ΓΙΑ ΤΑ « ΕΙΠΛΑ ΓΡΑΦΕΙΟΥ »",
+     "value": 1613,
+     "deadline": "2026-12-07",
+     "published": "2026-11-26",
+     "cpv": "Περιστρεφόμενα καθίσματα"
+    },
+    {
+     "ref": "26PROC020272739",
+     "title": "Πρόσκληση  προσφοράς για:  «Διάφορα είδη εξοπλισμού κηπουρικής» για ΕΝΕΕΓΥΛ Καστοριάς",
+     "value": 397,
+     "deadline": "2026-12-11",
+     "published": "2026-11-24",
+     "cpv": "Διάφορα είδη εξοπλισμού κηπουρικής"
+    },
+    {
+     "ref": "26PROC020314059",
+     "title": "ΠΡΟΣΚΛΗΣΗ ΥΠΟΒΟΛΗΣ ΠΡΟΣΦΟΡΑΣ ΓΙΑ ΠΡΟΜΗΘΕΙΑ ΑΝΤΑΛΛΑΚΤΙΚΩΝ",
+     "value": 4435,
+     "deadline": "2026-12-29",
+     "published": "2026-11-30",
+     "cpv": "Διάφορα ανταλλακτικά"
+    }
+   ],
    "entities": [
     {
      "code": "50413",
@@ -1414,13 +2196,13 @@
      0
     ],
     "at_30000": 6,
-    "repeat_pairs": 33,
-    "repeat_awards": 129,
-    "repeat_share_of_direct_value": 15.3,
+    "repeat_pairs": 31,
+    "repeat_awards": 121,
+    "repeat_share_of_direct_value": 12.4,
     "cum_same_pairs": 8,
-    "cum_same_share_of_direct_value": 10.7,
-    "cum_any_groups": 32,
-    "cum_any_share_of_direct_value": 54.3,
+    "cum_same_share_of_direct_value": 10.1,
+    "cum_any_groups": 28,
+    "cum_any_share_of_direct_value": 46.1,
     "top5_share_of_direct_value": 13.4,
     "hhi_direct": 106,
     "distinct_direct_contractors": 269,
@@ -1441,7 +2223,12 @@
     "green_adopted_value_share": 93.4,
     "green_field_coverage": 100.0,
     "data_quality_flags": 0,
-    "flagged_value": 0
+    "flagged_value": 0,
+    "invites": 397,
+    "five_day_linked": 471,
+    "five_day_link_share": 90.2,
+    "five_day_early": 21,
+    "five_day_median": 12
    }
   },
   {
@@ -1480,13 +2267,13 @@
     0
    ],
    "at_30000": 9,
-   "repeat_pairs": 38,
-   "repeat_awards": 184,
-   "repeat_share_of_direct_value": 23.4,
+   "repeat_pairs": 37,
+   "repeat_awards": 181,
+   "repeat_share_of_direct_value": 23.2,
    "cum_same_pairs": 11,
    "cum_same_share_of_direct_value": 16.9,
-   "cum_any_groups": 23,
-   "cum_any_share_of_direct_value": 50.9,
+   "cum_any_groups": 22,
+   "cum_any_share_of_direct_value": 50.3,
    "top5_share_of_direct_value": 14.5,
    "hhi_direct": 119,
    "distinct_direct_contractors": 255,
@@ -1529,7 +2316,30 @@
      "direct": 50,
      "all": 54
     }
-   }
+   },
+   "invites": 247,
+   "five_day_linked": 229,
+   "five_day_link_share": 41.0,
+   "five_day_early": 32,
+   "five_day_median": 10,
+   "open_invites": [
+    {
+     "ref": "26PROC020315310",
+     "title": "ΠΡΟΜΗΘΕΙΑ ΦΑΡΜΑΚΩΝ ΓΙΑ ΣΧΟΛΙΚΕΣ ΜΟΝΑΔΕΣ ΔΗΜΟΥ ΚΑΡΔΙΤΣΑΣ",
+     "value": 3324,
+     "deadline": "2026-12-02",
+     "published": "2026-11-30",
+     "cpv": "Φαρμακευτικά προϊόντα"
+    },
+    {
+     "ref": "26PROC020214241",
+     "title": "ΠΡΟΣΚΛΗΣΗ ΓΙΑ ΥΠΟΒΟΛΗ ΟΙΚΟΝΟΜΙΚΗΣ ΠΡΟΣΦΟΡΑΣ ΓΙΑ ΤΗΝ ΠΡΟΜΗΘΕΙΑ 4 ΗΛΕΚΤΡΙΚΩΝ ΠΟΔΗΛΑΤΩΝ",
+     "value": 6532,
+     "deadline": "2026-12-28",
+     "published": "2026-11-17",
+     "cpv": "Ποδήλατα"
+    }
+   ]
   },
   {
    "id": "tripoli",
@@ -1571,7 +2381,7 @@
    "repeat_awards": 133,
    "repeat_share_of_direct_value": 27.8,
    "cum_same_pairs": 24,
-   "cum_same_share_of_direct_value": 29.1,
+   "cum_same_share_of_direct_value": 28.7,
    "cum_any_groups": 38,
    "cum_any_share_of_direct_value": 71.3,
    "top5_share_of_direct_value": 14.7,
@@ -1616,7 +2426,94 @@
      "direct": 40,
      "all": 40
     }
-   }
+   },
+   "invites": 410,
+   "five_day_linked": 422,
+   "five_day_link_share": 92.7,
+   "five_day_early": 21,
+   "five_day_median": 13.0,
+   "open_invites": [
+    {
+     "ref": "26PROC020299101",
+     "title": "Πραγματοποίηση των εκδηλώσεων εορτασμού των Χριστουγέννων 2026  και  Πρωτοχρονιάς 2027",
+     "value": 17815,
+     "deadline": "2026-12-01",
+     "published": "2026-11-27",
+     "cpv": "Υπηρεσίες εκδηλώσεων"
+    },
+    {
+     "ref": "26PROC020295483",
+     "title": "Σχεδιασμός-εγκατάσταση Χριστουγεννιάτικου σκηνικού στην Πλ. Άρεως στα πλαίσια των εκδηλώσεων εορτασμού των Χριστουγέννων 2026 και Πρωτοχρονιάς 2027",
+     "value": 60000,
+     "deadline": "2026-12-01",
+     "published": "2026-11-27",
+     "cpv": "Υπηρεσίες εκδηλώσεων"
+    },
+    {
+     "ref": "26PROC020292592",
+     "title": "διοργάνωση-πραγματοποίηση εκδήλωσης, στις 02/12/2026, που θα πραγματοποιηθεί στο Μαλλιαροπούλειο Θέατρο Δήμου Τρίπολης, στα πλαίσια του εορτασμού της Παγκόσμιας Ημέρας για την εξάλειψη της βίας κατά τ",
+     "value": 1660,
+     "deadline": "2026-12-01",
+     "published": "2026-11-26",
+     "cpv": "Υπηρεσίες εκδηλώσεων"
+    },
+    {
+     "ref": "26PROC020284932",
+     "title": "Κοπή και μεταφορά των Χριστουγεννιάτικων δένδρων για τις εκδηλώσεις εορτασμού Χριστουγέννων 2026 και Πρωτοχρονιάς 2027 και απομάκρυνσή τους μετά το πέρας των εκδηλώσεων",
+     "value": 3650,
+     "deadline": "2026-12-02",
+     "published": "2026-11-26",
+     "cpv": "Υπηρεσίες μεταφοράς ιλύος"
+    },
+    {
+     "ref": "26PROC020284807",
+     "title": "Μεταφορά ξύλινων σπιτιών και τοποθέτησή τους στους χώρους εκδηλώσεων εορτασμού Χριστουγέννων 2026 και Πρωτοχρονιάς 2027 και επιστροφή τους μετά το πέρας των εκδηλώσεων",
+     "value": 1200,
+     "deadline": "2026-12-02",
+     "published": "2026-11-26",
+     "cpv": "Υπηρεσίες μεταφοράς ιλύος"
+    },
+    {
+     "ref": "26PROC020269295",
+     "title": "Προμήθεια λιπασμάτων και εφαρμογή λίπανσης",
+     "value": 3600,
+     "deadline": "2026-12-02",
+     "published": "2026-11-24",
+     "cpv": "Διάφορα λιπάσματα"
+    },
+    {
+     "ref": "26PROC020292477",
+     "title": "Υπηρεσίες Διαχείρισης κινδύνων σύμφωνα με τον Νόμο 5013/19.1.2023 στον Δήμο Τρίπολης",
+     "value": 10000,
+     "deadline": "2026-12-04",
+     "published": "2026-11-26",
+     "cpv": "Υπηρεσίες παροχής συμβουλών σχετιζόμενες με τον έλεγχο και την προστασία από κιν"
+    },
+    {
+     "ref": "26PROC020310678",
+     "title": "ΠΡΟΜΗΘΕΙΑ ΥΛΙΚΩΝ ΜΗΧΑΝΟΓΡΑΦΗΣΗΣ",
+     "value": 1146,
+     "deadline": "2026-12-07",
+     "published": "2026-11-30",
+     "cpv": "Τόνερ για εκτυπωτές λέιζερ/συσκευές τηλεομοιοτυπίας"
+    },
+    {
+     "ref": "26PROC020310109",
+     "title": "ΠΡΟΜΗΘΕΙΑ  ΧΡΙΣΤΟΥΓΕΝΝΙΑΤΙΚΩΝ ΕΙΔΩΝ ΓΙΑ ΤΙΣ ΑΝΑΓΚΕΣ ΤΟΥ ΔΗΜΟΥ ΤΡΙΠΟΛΗΣ",
+     "value": 16111,
+     "deadline": "2026-12-07",
+     "published": "2026-11-30",
+     "cpv": "Φωτιστικά για χριστουγεννιάτικα δένδρα"
+    },
+    {
+     "ref": "26PROC020309952",
+     "title": "Προμήθεια ψυγείου  για την Κοινότητα Αγριακόνας- ιατρείου  του Δήμου  Τρίπολης",
+     "value": 564,
+     "deadline": "2026-12-07",
+     "published": "2026-11-30",
+     "cpv": "Ψυγεία"
+    }
+   ]
   },
   {
    "id": "syros",
@@ -1703,7 +2600,126 @@
      "direct": 57,
      "all": 59
     }
-   }
+   },
+   "invites": 544,
+   "five_day_linked": 0,
+   "five_day_link_share": 0.0,
+   "five_day_early": 0,
+   "five_day_median": null,
+   "open_invites": [
+    {
+     "ref": "26PROC020284675",
+     "title": "ΠΡΟΣΚΛΗΣΗ Ο Δήμος μας, κατόπιν έρευνας αγοράς, ενδιαφέρεται να αναθέσει την προμήθεια για τον αθλητικό εξοπλισμό του ΑΚΔΕ.Πιο συγκεκριμένα η προμήθεια αφορά αφρώδη προστατευτικά στρώματα κάλυψης γωνία",
+     "value": 4340,
+     "deadline": "2026-12-01",
+     "published": "2026-11-26",
+     "cpv": "Αθλητικά είδη και εξοπλισμός"
+    },
+    {
+     "ref": "26PROC020281937",
+     "title": "ΠΡΟΣΚΛΗΣΗ ΓΙΑ ΤΟΝ  ΕΛΕΓΧΟ ΟΡΚΩΤΩΝ ΤΟΥ ΙΣΟΛΟΓΙΣΜΟΥ,ΑΠΟΤΕΛΕΣΜΑΤΩΝ ΧΡΗΣΗΣ,ΠΙΝΑΚΑ ΔΙΑΘΕΣΗΣ ΑΠΟΤΕΛΕΣΜΑΤΩΝ ΟΙΚ.ΕΤΩΝ 2024 & 2025.",
+     "value": 19932,
+     "deadline": "2026-12-01",
+     "published": "2026-11-25",
+     "cpv": "Υπηρεσίες οικονομικού διαχειριστικού ελέγχου"
+    },
+    {
+     "ref": "26PROC020264763",
+     "title": "Πρόσκληση για \"Ετήσια Τεχνική Υποστήριξη της Ιστοσελίδας library.syros-ermoupolis.gr\"",
+     "value": 2600,
+     "deadline": "2026-12-01",
+     "published": "2026-11-24",
+     "cpv": "Υπηρεσίες ανάπτυξης λογισμικού επεξεργασίας ιστοσελίδων"
+    },
+    {
+     "ref": "26PROC020291736",
+     "title": "ΔΗΜΟΣΙΕΥΣΗ ΙΣΟΛΟΓΙΣΜΟΥ, & ΑΠΟΛΟΓΙΣΤΙΚΟΥ ΠΙΝΑΚΑ ΟΙΚ.ΕΤΟΥΣ 2023",
+     "value": 462,
+     "deadline": "2026-12-02",
+     "published": "2026-11-26",
+     "cpv": "Υπηρεσίες δημοσιεύσεων"
+    },
+    {
+     "ref": "26PROC020291723",
+     "title": "ΠΡΟΣΚΛΗΣΗ",
+     "value": 4140,
+     "deadline": "2026-12-02",
+     "published": "2026-11-26",
+     "cpv": "Οδικά σήματα"
+    },
+    {
+     "ref": "26PROC020297254",
+     "title": "Προμήθεια ανταλλακτικών για την επισκευή των συστημάτων πόσιμου νερού του 3ου Γυμνασίου και του ΕΝΕΕΓΥΛ",
+     "value": 80,
+     "deadline": "2026-12-03",
+     "published": "2026-11-27",
+     "cpv": "Εργασίες επεξεργασίας του νερού"
+    },
+    {
+     "ref": "26PROC020297105",
+     "title": "Προμήθεια τόνερ και ανταλλακτικών επισκευής των φωτοτυπικών μηχανημάτων του 1ου Γυμνασίου, του ΓΕΛ και του Πρότυπου ΕΠΑΛ Σύρου",
+     "value": 1164,
+     "deadline": "2026-12-03",
+     "published": "2026-11-27",
+     "cpv": "Τόνερ για φωτοαντιγραφικές μηχανές"
+    },
+    {
+     "ref": "26PROC020296827",
+     "title": "Προμήθεια υλικών για τις ανάγκες των εργαστηρίων του Εργαστηριακού Κέντρου.",
+     "value": 409,
+     "deadline": "2026-12-03",
+     "published": "2026-11-27",
+     "cpv": "Μηχανολογικός εξοπλισμός χειρισμού"
+    },
+    {
+     "ref": "26PROC020296694",
+     "title": "Εργασίες επισκευής των φωτοτυπικών μηχανημάτων του 1ου και 3ου Γυμνασίου, του ΓΕΛ και του Πρότυπου ΕΠΑΛ Σύρου",
+     "value": 280,
+     "deadline": "2026-12-03",
+     "published": "2026-11-27",
+     "cpv": "Υπηρεσίες επισκευής φωτοαντιγραφικών μηχανημάτων"
+    },
+    {
+     "ref": "26PROC020304232",
+     "title": "Προμήθεια υλικών του εργαστηρίου Γεωπονίας του Εργαστηριακού Κέντρου.",
+     "value": 363,
+     "deadline": "2026-12-04",
+     "published": "2026-11-27",
+     "cpv": "Φυτοκομικά προϊόντα"
+    },
+    {
+     "ref": "26PROC020303975",
+     "title": "Προμήθεια υλικών των εργαστηρίων κομμωτικής και αισθητικής του Εργαστηριακού Κέντρου",
+     "value": 198,
+     "deadline": "2026-12-04",
+     "published": "2026-11-27",
+     "cpv": "Προϊόντα ατομικής περιποίησης"
+    },
+    {
+     "ref": "26PROC020302544",
+     "title": "Προμήθεια υλικών των εργαστηρίων κομμωτικής και αισθητικής του Εργαστηριακού Κέντρου",
+     "value": 128,
+     "deadline": "2026-12-04",
+     "published": "2026-11-27",
+     "cpv": "Προϊόντα ατομικής περιποίησης"
+    },
+    {
+     "ref": "26PROC020302131",
+     "title": "Ανανέωση συμβολαίου υποστήριξης λογισμικού του προγράμματος Advanced Timetable του ΓΕΛ και του Πρότυπου ΕΠΑΛ Σύρου",
+     "value": 144,
+     "deadline": "2026-12-04",
+     "published": "2026-11-27",
+     "cpv": "Πακέτα λογισμικού για συγκεκριμένους κλάδους"
+    },
+    {
+     "ref": "26PROC020315736",
+     "title": "Προμήθεια Χριστουγεννιάτικων Στολιδιών",
+     "value": 1959,
+     "deadline": "2026-12-06",
+     "published": "2026-11-30",
+     "cpv": "Διάφορα είδη διακόσμησης"
+    }
+   ]
   },
   {
    "id": "rethymno",
@@ -1746,8 +2762,8 @@
    "repeat_share_of_direct_value": 8.3,
    "cum_same_pairs": 3,
    "cum_same_share_of_direct_value": 7.1,
-   "cum_any_groups": 10,
-   "cum_any_share_of_direct_value": 31.4,
+   "cum_any_groups": 11,
+   "cum_any_share_of_direct_value": 31.6,
    "top5_share_of_direct_value": 18.8,
    "hhi_direct": 166,
    "distinct_direct_contractors": 189,
@@ -1791,6 +2807,37 @@
      "all": 39
     }
    },
+   "invites": 265,
+   "five_day_linked": 234,
+   "five_day_link_share": 91.4,
+   "five_day_early": 9,
+   "five_day_median": 12.0,
+   "open_invites": [
+    {
+     "ref": "26PROC020281761",
+     "title": "ΕΠΑΝΑΔΗΜΟΣΙΕΥΣΗ ΠΡΟΣΚΛΗΣΗΣ για: «Ανανέωση της δωδεκάμηνης συνδρομής του Δήμου Ρεθύμνης σε Εφημερίδες και Περιοδικά Τοπικής Αυτοδιοίκησης κατά τα έτη 2026-2027»",
+     "value": 3200,
+     "deadline": "2026-12-02",
+     "published": "2026-11-25",
+     "cpv": "Περιοδικά"
+    },
+    {
+     "ref": "26PROC020285348",
+     "title": "Προσκληση για ΝΟΗΣΙΣ ΨΗΦΙΑΚΟΣ ΣΥΜΒΟΥΛΟΣ- ΔΗΜΟΣ ΝΕΤ",
+     "value": 1073,
+     "deadline": "2026-12-03",
+     "published": "2026-11-26",
+     "cpv": "Υπηρεσίες συνδρομών"
+    },
+    {
+     "ref": "26PROC020151290",
+     "title": "«Προμήθεια αθλητικού υλικού σχολικών μονάδων   »",
+     "value": 6330,
+     "deadline": "2027-01-17",
+     "published": "2026-11-09",
+     "cpv": "Αθλητικά είδη και εξοπλισμός"
+    }
+   ],
    "entities": [
     {
      "code": "50453",
@@ -1833,13 +2880,13 @@
      0
     ],
     "at_30000": 6,
-    "repeat_pairs": 16,
-    "repeat_awards": 52,
-    "repeat_share_of_direct_value": 20.5,
+    "repeat_pairs": 13,
+    "repeat_awards": 41,
+    "repeat_share_of_direct_value": 14.5,
     "cum_same_pairs": 7,
     "cum_same_share_of_direct_value": 11.1,
-    "cum_any_groups": 21,
-    "cum_any_share_of_direct_value": 37.4,
+    "cum_any_groups": 17,
+    "cum_any_share_of_direct_value": 30.2,
     "top5_share_of_direct_value": 16.0,
     "hhi_direct": 128,
     "distinct_direct_contractors": 260,
@@ -1860,7 +2907,12 @@
     "green_adopted_value_share": 100.0,
     "green_field_coverage": 100.0,
     "data_quality_flags": 2,
-    "flagged_value": 1851774
+    "flagged_value": 1851774,
+    "invites": 388,
+    "five_day_linked": 333,
+    "five_day_link_share": 86.5,
+    "five_day_early": 12,
+    "five_day_median": 12
    }
   },
   {
@@ -1899,13 +2951,13 @@
     0
    ],
    "at_30000": 6,
-   "repeat_pairs": 10,
-   "repeat_awards": 34,
-   "repeat_share_of_direct_value": 9.1,
-   "cum_same_pairs": 11,
-   "cum_same_share_of_direct_value": 18.2,
-   "cum_any_groups": 26,
-   "cum_any_share_of_direct_value": 52.6,
+   "repeat_pairs": 8,
+   "repeat_awards": 30,
+   "repeat_share_of_direct_value": 8.3,
+   "cum_same_pairs": 9,
+   "cum_same_share_of_direct_value": 15.5,
+   "cum_any_groups": 23,
+   "cum_any_share_of_direct_value": 49.2,
    "top5_share_of_direct_value": 16.6,
    "hhi_direct": 147,
    "distinct_direct_contractors": 197,
@@ -1949,6 +3001,77 @@
      "all": 41
     }
    },
+   "invites": 186,
+   "five_day_linked": 189,
+   "five_day_link_share": 66.5,
+   "five_day_early": 27,
+   "five_day_median": 18,
+   "open_invites": [
+    {
+     "ref": "26PROC020265158",
+     "title": "ΔΙΑΜΟΡΦΩΣΗ ΠΕΖΟΔΡΟΜΙΩΝ ΚΑΙ ΥΠΕΡΥΨΩΜΕΝΗΣ ΔΙΑΒΑΣΗΣ ΠΕΖΩΝ ΕΠΙ ΤΗΣ ΟΔΟΥ ΝΙΚΟΛΑΟΥ ΠΛΑΣΤΗΡΑ",
+     "value": 60000,
+     "deadline": "2026-12-03",
+     "published": "2026-11-24",
+     "cpv": "Κατασκευαστικές εργασίες για άνω διάβαση πεζών"
+    },
+    {
+     "ref": "26PROC020309184",
+     "title": "Προμήθεια μικροϋλικών του Τμήματος Ηλεκτροφωτισμού και Σήμανσης Δήμου Ηρακλείου Δήμου Ηρακλείου",
+     "value": 10401,
+     "deadline": "2026-12-04",
+     "published": "2026-11-30",
+     "cpv": "Ηλεκτρομηχανικά εργαλεία χειρός"
+    },
+    {
+     "ref": "26PROC020297211",
+     "title": "Πρόσκληση Εκδήλωσης Ενδιαφέροντος για «Υπηρεσίες Τεχνικού Ασφάλειας στους εργαζόμενους του Δήμου Ηρακλείου»",
+     "value": 27989,
+     "deadline": "2026-12-04",
+     "published": "2026-11-27",
+     "cpv": "Υπηρεσίες παροχής συμβουλών σε θέματα υγείας και ασφάλειας"
+    },
+    {
+     "ref": "26PROC020221448",
+     "title": "ΠΡΟΜΗΘΕΙΑ ΕΥΚΑΜΠΤΩΝ ΣΤΥΛΙΣΚΩΝ ΟΡΙΟΔΕΙΚΤΩΝ",
+     "value": 29975,
+     "deadline": "2026-12-04",
+     "published": "2026-11-18",
+     "cpv": "Στυλίσκοι"
+    },
+    {
+     "ref": "26PROC020314152",
+     "title": "Σύνταξη τοπογραφικών διαγραμμάτων για κατασκευή πεζοδρομίων",
+     "value": 30000,
+     "deadline": "2026-12-07",
+     "published": "2026-11-30",
+     "cpv": "Τοπογραφικές υπηρεσίες"
+    },
+    {
+     "ref": "26PROC020312589",
+     "title": "Προμήθεια υλικών για τη συντήρηση Σειρήνων Συναγερμού Πολιτικής Προστασίας   Δήμου Ηρακλείου",
+     "value": 17820,
+     "deadline": "2026-12-07",
+     "published": "2026-11-30",
+     "cpv": "Σειρήνες"
+    },
+    {
+     "ref": "26PROC020311822",
+     "title": "Συντηρηση Ανελκυστήρων Σχολικών & Δημοτικών κτιρίων του Δήμου",
+     "value": 28629,
+     "deadline": "2026-12-07",
+     "published": "2026-11-30",
+     "cpv": "Υπηρεσίες συντήρησης ανελκυστήρων"
+    },
+    {
+     "ref": "26PROC020313267",
+     "title": "Πρόσκληση υποβολής προσφοράς για την παροχή υπηρεσιών Τηλεφωνικής Εξυπηρέτησης με Τεχνητή Νοημοσύνη",
+     "value": 30000,
+     "deadline": "2026-12-09",
+     "published": "2026-11-30",
+     "cpv": "Υπηρεσίες τηλεφωνικού κέντρου"
+    }
+   ],
    "entities": [
     {
      "code": "50369",
@@ -1991,13 +3114,13 @@
      0
     ],
     "at_30000": 7,
-    "repeat_pairs": 25,
-    "repeat_awards": 88,
-    "repeat_share_of_direct_value": 14.6,
-    "cum_same_pairs": 15,
-    "cum_same_share_of_direct_value": 18.8,
-    "cum_any_groups": 39,
-    "cum_any_share_of_direct_value": 61.6,
+    "repeat_pairs": 23,
+    "repeat_awards": 84,
+    "repeat_share_of_direct_value": 14.0,
+    "cum_same_pairs": 13,
+    "cum_same_share_of_direct_value": 16.7,
+    "cum_any_groups": 34,
+    "cum_any_share_of_direct_value": 53.3,
     "top5_share_of_direct_value": 12.8,
     "hhi_direct": 103,
     "distinct_direct_contractors": 258,
@@ -2018,7 +3141,12 @@
     "green_adopted_value_share": 2.5,
     "green_field_coverage": 100.0,
     "data_quality_flags": 4,
-    "flagged_value": 430874
+    "flagged_value": 430874,
+    "invites": 272,
+    "five_day_linked": 288,
+    "five_day_link_share": 71.8,
+    "five_day_early": 42,
+    "five_day_median": 16.0
    }
   },
   {
@@ -2107,7 +3235,30 @@
      "direct": 10,
      "all": 11
     }
-   }
+   },
+   "invites": 103,
+   "five_day_linked": 100,
+   "five_day_link_share": 91.7,
+   "five_day_early": 0,
+   "five_day_median": 13.0,
+   "open_invites": [
+    {
+     "ref": "26PROC020272257",
+     "title": "ΥΠΗΡΕΣΙΑ ΥΠΕΥΘΥΝΟΥ ΠΡΟΣΤΑΣΙΑΣ ΔΕΔΟΜΕΝΩΝ  (DPO ) ΚΑΤΑ  ΤΙΣ  ΔΙΑΤΑΞΕΙΣ  ΤΟΥ  ΓΕΝΙΚΟΥ ΚΑΝΟΝΙΣΜΟΥ ΠΡΟΣΤΑΣΙΑΣ  ΔΕΔΟΜΕΝΩΝ  (ΕΕ)  2016/679 ΤΟΥ ΕΥΡΩΠΑΙΚΟΥ ΚΟΙΝΟΒΟΥΛΙΟΥ ΚΑΙ ΤΟΥ ΣΥΜΒΟΥΛΙΟΥ  GDPR.Α",
+     "value": 7920,
+     "deadline": "2026-12-02",
+     "published": "2026-11-24",
+     "cpv": "Υπηρεσίες παροχής συμβουλών σε θέματα ασφάλειας"
+    },
+    {
+     "ref": "26PROC020301887",
+     "title": "ΕΚΤΑΚΤΗ  ΣΥΝΤΗΡΗΣΗ   ΚΑΙ ΕΠΙΣΚΕΥΗ  ΜΕΤΑΦΟΡΙΚΩΝ  ΜΕΣΩΝ  ΚΗΙ 7351,ΚΗΙ 7394, ΚΗΙ 3818",
+     "value": 2389,
+     "deadline": "2026-12-04",
+     "published": "2026-11-27",
+     "cpv": "Υπηρεσίες επισκευής και συντήρησης αυτοκινήτων"
+    }
+   ]
   },
   {
    "id": "kalavryta",
@@ -2195,6 +3346,133 @@
      "all": 41
     }
    },
+   "invites": 435,
+   "five_day_linked": 400,
+   "five_day_link_share": 95.7,
+   "five_day_early": 0,
+   "five_day_median": 11.0,
+   "open_invites": [
+    {
+     "ref": "26PROC020291683",
+     "title": "ΠΡΟΜΗΘΕΙΑ ΣΥΣΤΗΜΑΤΟΣ ΠΡΟΘΕΡΜΑΝΣΗΣ ΤΟΥ ΨΥΚΤΙΚΟΥ ΥΓΡΟΥ ΤΟΥ Η/Ζ ΤΗΣ ΕΓΚΑΤΑΣΤΑΣΗΣ ΤΟΥ ΒΙΟΛΟΓΙΚΟΥ ΚΑΛΑΒΡΥΤΩΝ",
+     "value": 520,
+     "deadline": "2026-12-01",
+     "published": "2026-11-26",
+     "cpv": "Μέρη ψυκτικού εξοπλισμού"
+    },
+    {
+     "ref": "26PROC020294232",
+     "title": "κάλυψη χρονομέτρησης αθλητών στον δρόμο ολοκαυτώματος στο πλαίσιο των εκδηλώσεων   μνήμης για τα 83 χρόνια από το Καλαβρυτινό Ολοκαύτωμα",
+     "value": 1370,
+     "deadline": "2026-12-02",
+     "published": "2026-11-26",
+     "cpv": "Υπηρεσίες εγκατάστασης εξοπλισμού χρονομέτρησης"
+    },
+    {
+     "ref": "26PROC020301615",
+     "title": "ΠΡΟΜΗΘΕΙΑ ΕΠΑΘΛΩΝ ΚΤΛ",
+     "value": 2500,
+     "deadline": "2026-12-03",
+     "published": "2026-11-27",
+     "cpv": "Μετάλλια"
+    },
+    {
+     "ref": "26PROC020301521",
+     "title": "ΠΡΟΜ,ΗΘΕΙΑ ΣΑΝΤΟΥΙΤΣ",
+     "value": 884,
+     "deadline": "2026-12-03",
+     "published": "2026-11-27",
+     "cpv": "Προϊόντα άρτου"
+    },
+    {
+     "ref": "26PROC020301413",
+     "title": "ΠΡΟΜΗΘΕΙΑ ΦΡΟΥΤΩΝ ΜΠΑΝΑΝΕΣ",
+     "value": 442,
+     "deadline": "2026-12-03",
+     "published": "2026-11-27",
+     "cpv": "Μπανάνες"
+    },
+    {
+     "ref": "26PROC020301315",
+     "title": "ΠΡΟΜΗΘΕΙΑ ΜΟΥΣΙΚΟΥ ΟΡΓΑΝΟΥ",
+     "value": 804,
+     "deadline": "2026-12-03",
+     "published": "2026-11-27",
+     "cpv": "Έγχορδα μουσικά όργανα"
+    },
+    {
+     "ref": "26PROC020294932",
+     "title": "εκτέλεση των εργασιών τοποθέτησης-αφαίρεσης εορταστικού διάκοσμου Τ.Κ. Δήμου Καλαβρύτων",
+     "value": 24150,
+     "deadline": "2026-12-03",
+     "published": "2026-11-26",
+     "cpv": "Υπηρεσίες εγκατάστασης ηλεκτρομηχανολογικού εξοπλισμού"
+    },
+    {
+     "ref": "26PROC020294912",
+     "title": "Υπηρεσίες παραχώρησης δικαιωμάτων προβολής κινηματογραφικών ταινιών - FEELGOOD",
+     "value": 1482,
+     "deadline": "2026-12-03",
+     "published": "2026-11-26",
+     "cpv": "Κινηματογραφικές υπηρεσίες και υπηρεσίες βιντεοταινιών"
+    },
+    {
+     "ref": "26PROC020291458",
+     "title": "ΕΠΙΣΚΕΥΗ ΤΟΥ ΥΠ’ ΑΡΙΘΜ. ΚΥΚΛΟΦΟΡΙΑΣ ΖΤΑ-6920 ΕΠΙΒΑΤΙΚΟΥ ΟΧΗΜΑΤΟΣ ΜΑΡΚΑΣ JEEP COMPASS, ΜΕΤΑ ΤΩΝ ΑΠΑΙΤΟΥΜΕΝΩΝ ΑΝΤΑΛΛΑΚΤΙΚΩΝ",
+     "value": 231,
+     "deadline": "2026-12-03",
+     "published": "2026-11-26",
+     "cpv": "Διάφορα ανταλλακτικά"
+    },
+    {
+     "ref": "26PROC020303840",
+     "title": "μετακίνηση  των στρατιωτών απο το ΚΕΤΧ Πάτρα – Καλάβρυτα που θα συμμετέχουν στις εκδηλώσεις μνήμης που διοργανώνει ο Δήμος Καλαβρύτων για τα 83 χρόνια από το Καλαβρυτινό Ολοκαύτωμα",
+     "value": 708,
+     "deadline": "2026-12-04",
+     "published": "2026-11-27",
+     "cpv": "Λεωφορεία και πούλμαν"
+    },
+    {
+     "ref": "26PROC020301240",
+     "title": "Υπηρεσίες παραχώρησης δικαιωμάτων προβολής κινηματογραφικών ταινιών -  THE FILM GROUP IKE",
+     "value": 750,
+     "deadline": "2026-12-04",
+     "published": "2026-11-27",
+     "cpv": "Κινηματογραφικές υπηρεσίες και υπηρεσίες βιντεοταινιών"
+    },
+    {
+     "ref": "26PROC020316996",
+     "title": "Υπηρεσίες συντήρησης και επισκευής βλαβών δικτύων Ηλεκτροφωτισμού Δ.Ε. Κλειτορίας",
+     "value": 4032,
+     "deadline": "2026-12-07",
+     "published": "2026-11-30",
+     "cpv": "Εργασίες τοποθέτησης ηλεκτρολογικών εγκαταστάσεων"
+    },
+    {
+     "ref": "26PROC020316986",
+     "title": "Υπηρεσίες συντήρησης και επισκευής βλαβών δικτύων Ηλεκτροφωτισμού Δ.Ε. Αροανίας και Παΐων",
+     "value": 5000,
+     "deadline": "2026-12-07",
+     "published": "2026-11-30",
+     "cpv": "Εργασίες τοποθέτησης ηλεκτρολογικών εγκαταστάσεων"
+    },
+    {
+     "ref": "26PROC020311192",
+     "title": "«Υπηρεσίες καθαρισμού πρανών» στην Τοπική Ενότητα Καλαβρύτων",
+     "value": 12097,
+     "deadline": "2026-12-07",
+     "published": "2026-11-30",
+     "cpv": "Εργασίες συντήρησης οδών"
+    },
+    {
+     "ref": "26PROC020311096",
+     "title": "ΑΠΟΚΑΤΑΣΤΑΣΗ ΟΙΚΙΣΚΟΥ «ΜΕΓΑΛΗΣ ΔΕΞΑΜΕΝΗΣ» ΥΔΡΕΥΣΗΣ ΣΤΗΝ Δ.Κ. ΔΑΦΝΗΣ",
+     "value": 7202,
+     "deadline": "2026-12-07",
+     "published": "2026-11-30",
+     "cpv": "Εργασίες γενικής επισκευής και ανακαίνισης"
+    }
+   ],
    "entities": [
     {
      "code": "54977",
@@ -2229,13 +3507,13 @@
      0
     ],
     "at_30000": 3,
-    "repeat_pairs": 30,
-    "repeat_awards": 112,
-    "repeat_share_of_direct_value": 18.3,
-    "cum_same_pairs": 10,
-    "cum_same_share_of_direct_value": 13.5,
+    "repeat_pairs": 29,
+    "repeat_awards": 107,
+    "repeat_share_of_direct_value": 18.0,
+    "cum_same_pairs": 9,
+    "cum_same_share_of_direct_value": 12.3,
     "cum_any_groups": 27,
-    "cum_any_share_of_direct_value": 56.3,
+    "cum_any_share_of_direct_value": 55.9,
     "top5_share_of_direct_value": 13.9,
     "hhi_direct": 111,
     "distinct_direct_contractors": 260,
@@ -2256,7 +3534,12 @@
     "green_adopted_value_share": 100.0,
     "green_field_coverage": 100.0,
     "data_quality_flags": 0,
-    "flagged_value": 0
+    "flagged_value": 0,
+    "invites": 467,
+    "five_day_linked": 429,
+    "five_day_link_share": 95.1,
+    "five_day_early": 0,
+    "five_day_median": 11
    }
   }
  ],
