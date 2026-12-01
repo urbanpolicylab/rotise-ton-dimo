@@ -24,7 +24,11 @@ jobs:
           -d '{"dateFrom":"2026-10-01","dateTo":"2026-10-01","procedureType":"6"}'
       - name: Υπολογισμός δεικτών
         if: github.event_name != 'push'
-        run: cd etl && python build.py
+        # Η περίοδος μένει σταθερή (Νοέμβριος 2025 – Οκτώβριος 2026) ώσπου να βγει το δελτίο τύπου,
+        # για να συμφωνούν οι αριθμοί με τα κείμενα. Οι ανοιχτές προσκλήσεις ανανεώνονται κανονικά.
+        # Για να προχωρά ξανά η περίοδος κάθε μήνα, άδειασε την τιμή του PERIOD_END.
+        env: {PERIOD_END: "2026-10-31"}
+        run: cd etl && python build.py ${PERIOD_END:+--end "$PERIOD_END"}
       - name: Αποθήκευση δεδομένων στο αποθετήριο
         if: github.event_name != 'push'
         run: |
