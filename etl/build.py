@@ -8,11 +8,11 @@
 
 Χρήση: python build.py [--end YYYY-MM-DD] [--no-cache]
 """
-import argparse, collections, datetime as dt, json, pathlib, statistics
+import argparse, collections, datetime as dt, json, pathlib, re, statistics
 from khmdhs import all_pages
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-METHOD_VERSION = "0.7"
+METHOD_VERSION = "0.8"
 THRESHOLD = 30_000          # γενικό όριο απευθείας ανάθεσης, άρθρο 118 ν. 4412/2016 (χωρίς ΦΠΑ)
 MAX_DIRECT = 60_000         # ανώτατο ειδικό όριο· πάνω από αυτό, η τιμή επισημαίνεται για έλεγχο
 EXCLUDE_TITLE = ("ΠΡΟΓΡΑΜΜΑΤΙΚΗ ΣΥΜΒΑΣΗ", "ΠΡΟΓΡΑΜΜΑΤΙΚΗΣ ΣΥΜΒΑΣΗΣ")
@@ -186,6 +186,8 @@ def indicators(orig, mods):
         "cum_any_groups": len(cum_any), "cum_any_share_of_direct_value": pct(sum(sum(v) for v in cum_any.values()), v_d),
         "top5_share_of_direct_value": pct(top5, v_known),
         "hhi_direct": hhi, "distinct_direct_contractors": len(by_firm), "unknown_contractor_awards": unknown_n,
+        "open_procedures": sum(1 for c in orig if proc(c) == "1"), "restricted_procedures": sum(1 for c in orig if proc(c) == "2"),
+        "open_value_share": pct(sum(val(c) for c in orig if proc(c) in ("1", "2")), v_all),
         "negotiated_no_notice": len(nego), "negotiated_value": round(sum(map(val, nego))),
         "modifications": mods,
         "modification_rate": pct(mods, len(signed)),
@@ -265,6 +267,65 @@ def open_invites(code, today):
                     "published": (n.get("submissionDate") or "")[:10], "cpv": cpv[:80]})
     return sorted(out, key=lambda x: x["deadline"])
 
+PREV_CACHE = ROOT / "etl" / ".cache" / "prev_contracts.json"
+def prev_contracts(refs):
+    """Αρχικές συμβάσεις που τροποποιήθηκαν, όταν είναι πριν από την περίοδο. Ανακτώνται μία φορά και φυλάσσονται."""
+    cache = json.loads(PREV_CACHE.read_text(encoding="utf-8")) if PREV_CACHE.exists() else {}
+    from khmdhs import post
+    for r in sorted(set(refs) - set(cache)):
+        try:
+            j = post("contract", {"referenceNumber": r}, 0, tries=4)
+            hit = [x for x in (j.get("content") or []) if x.get("referenceNumber") == r]
+            cache[r] = {"value": raw(hit[0]), "type": (hit[0].get("contractType") or {}).get("value")} if hit else None
+        except RuntimeError:
+            continue
+    PREV_CACHE.write_text(json.dumps(cache, ensure_ascii=False), encoding="utf-8")
+    return cache
+
+def mod_split(contracts):
+    """Τροποποιήσεις: με αύξηση της αξίας ή χωρίς (π.χ. μόνο παράταση). Οι αναθεωρήσεις έργων είναι
+    τροποποιήσεις συμβάσεων έργων με αύξηση της αξίας. Σύγκριση με την αμέσως προηγούμενη πράξη."""
+    mods = [c for c in contracts if not c.get("cancelled") and c.get("prevReferenceNo")]
+    here = {c.get("referenceNumber"): {"value": raw(c), "type": (c.get("contractType") or {}).get("value")} for c in contracts}
+    missing = [m["prevReferenceNo"] for m in mods if m["prevReferenceNo"] not in here]
+    prev = {**prev_contracts(missing), **here} if missing else here
+    inc = same = dec = unk = works_inc = 0; inc_val = 0.0
+    for m in mods:
+        p = prev.get(m["prevReferenceNo"])
+        if not p: unk += 1; continue
+        d = raw(m) - p["value"]
+        if d > 1:
+            inc += 1; inc_val += d
+            if (m.get("contractType") or {}).get("value") == "Έργα": works_inc += 1
+        elif d < -1: dec += 1
+        else: same += 1
+    pct = lambda a, b: round(100 * a / b, 1) if b else None
+    return {"mod_increase": inc, "mod_same_value": same, "mod_decrease": dec, "mod_unknown": unk,
+            "mod_increase_value": round(inc_val), "mod_works_increase": works_inc,
+            "mod_increase_share": pct(inc, inc + same + dec)}
+
+ALE_SOURCE = {"0": "Τακτικός προϋπολογισμός", "1": "ΠΔΕ", "2": "Συγχρηματοδοτούμενα", "3": "Ταμείο Ανάκαμψης",
+              "4": "Πράσινο Ταμείο", "5": "Φιλόδημος / Αντώνης Τρίτσης"}
+def funding(orig):
+    """Πηγή χρηματοδότησης, μόνο για συμβάσεις (οι αναθέσεις χωρίς σύμβαση δεν έχουν το πεδίο).
+    Πρώτα από το πρώτο ψηφίο του ΑΛΕ (μορφή 000.0000000, από το 2026), αλλιώς από τα πεδία χρηματοδότησης."""
+    val = lambda c: 0.0 if raw(c) > MAX_DIRECT and proc(c) == DIRECT else raw(c)
+    by = collections.Counter(); covered = 0.0; total = sum(val(c) for c in orig)
+    for c in orig:
+        fd = c.get("fundingDetails")
+        if fd is None: continue
+        code = (fd.get("regularBudgetFundedProgramRef") or fd.get("selfFundProgramRef") or "").strip()
+        m = re.match(r"^(\d)\d{2}\.\d{7}", code)
+        if m and m.group(1) in ALE_SOURCE: src = ALE_SOURCE[m.group(1)]
+        elif fd.get("espaFundProgramRef") or fd.get("cofundProgramRef") or fd.get("publicFundingRef"): src = "Χρηματοδοτούμενη (χωρίς ΑΛΕ)"
+        elif code: src = "Τακτικός προϋπολογισμός / ίδιοι πόροι"
+        else: continue
+        by[src] += val(c); covered += val(c)
+    own = by.get("Τακτικός προϋπολογισμός", 0) + by.get("Τακτικός προϋπολογισμός / ίδιοι πόροι", 0)
+    pct = lambda a, b: round(100 * a / b, 1) if b else None
+    return {"funded_value_share": pct(covered - own, covered), "funding_coverage": pct(covered, total),
+            "funding_by_source": {k: round(v) for k, v in by.most_common()}}
+
 def fetch(tag, code, start, end, no_cache):
     """Συμβάσεις και αναθέσεις ενός φορέα ΚΗΜΔΗΣ για την περίοδο, με τοπική προσωρινή αποθήκευση."""
     got = {}
@@ -301,7 +362,7 @@ def main():
         except RuntimeError as e:
             print("παραλείφθηκε:", m["name"], e); failed.append(m["name"]); continue
         orig_m, mods_m = cases(got["contract"], got["auction"])
-        ind = indicators(orig_m, mods_m) | five_day(orig_m, got["contract"], got["auction"], got["notice"])
+        ind = indicators(orig_m, mods_m) | five_day(orig_m, got["contract"], got["auction"], got["notice"]) | mod_split(got["contract"]) | funding(orig_m)
         try:
             ind["open_invites"] = open_invites(m["khmdhs_code"], today)
         except RuntimeError as e:
@@ -323,7 +384,7 @@ def main():
                               "direct_value": round(sum(raw(c) for c in ed if raw(c) <= MAX_DIRECT))})
                 allc += eg["contract"]; alla += eg["auction"]; alln += eg["notice"]
             oc, mc = cases(dedupe(allc), dedupe(alla))
-            comb = indicators(oc, mc) | five_day(oc, dedupe(allc), dedupe(alla), dedupe(alln))
+            comb = indicators(oc, mc) | five_day(oc, dedupe(allc), dedupe(alla), dedupe(alln)) | mod_split(dedupe(allc)) | funding(oc)
             comb.pop("by_quarter", None)
             row["entities"] = elist
             row["with_entities"] = comb
