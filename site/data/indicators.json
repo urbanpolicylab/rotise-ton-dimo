@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-01T09:44:49+00:00",
+ "generated_at": "2026-12-02T08:05:47+00:00",
  "period": {
   "from": "2025-11-01",
   "to": "2026-10-31"
  },
- "method_version": "0.7",
+ "method_version": "0.8",
  "source": "ΚΗΜΔΗΣ Open Data API, https://cerpp.eprocurement.gov.gr/khmdhs-opendata/help (CC BY 4.0)",
  "notes": "Μονάδα: καταγεγραμμένη υπόθεση προμήθειας (αρχική σύμβαση ή ανάθεση χωρίς σύνδεση με σύμβαση), όπως ανακτήθηκε από το ΚΗΜΔΗΣ· εξαιρούνται ακυρώσεις, τροποποιήσεις και προγραμματικές συμβάσεις. Απευθείας αναθέσεις άνω των 60.000 € χωρίς ΦΠΑ επισημαίνονται για έλεγχο και δεν μετρούν στις αξίες της κύριας σειράς· δίνεται και η τιμή με αυτές. Ημερομηνία = καταχώριση στο ΚΗΜΔΗΣ. Αξίες χωρίς ΦΠΑ.",
  "summary": {
@@ -105,6 +105,9 @@
    "hhi_direct": 198,
    "distinct_direct_contractors": 105,
    "unknown_contractor_awards": 0,
+   "open_procedures": 63,
+   "restricted_procedures": 7,
+   "open_value_share": 94.9,
    "negotiated_no_notice": 13,
    "negotiated_value": 5188693,
    "modifications": 61,
@@ -149,6 +152,19 @@
    "five_day_link_share": 0.8,
    "five_day_early": 0,
    "five_day_median": 26,
+   "mod_increase": 0,
+   "mod_same_value": 57,
+   "mod_decrease": 4,
+   "mod_unknown": 0,
+   "mod_increase_value": 0,
+   "mod_works_increase": 0,
+   "mod_increase_share": 0.0,
+   "funded_value_share": 7.7,
+   "funding_coverage": 98.7,
+   "funding_by_source": {
+    "Τακτικός προϋπολογισμός / ίδιοι πόροι": 153884489,
+    "Χρηματοδοτούμενη (χωρίς ΑΛΕ)": 12839047
+   },
    "open_invites": [
     {
      "ref": "26PROC020258478",
@@ -212,6 +228,9 @@
     "hhi_direct": 117,
     "distinct_direct_contractors": 228,
     "unknown_contractor_awards": 0,
+    "open_procedures": 79,
+    "restricted_procedures": 7,
+    "open_value_share": 93.6,
     "negotiated_no_notice": 54,
     "negotiated_value": 5982157,
     "modifications": 67,
@@ -233,7 +252,22 @@
     "five_day_linked": 19,
     "five_day_link_share": 6.7,
     "five_day_early": 0,
-    "five_day_median": 26
+    "five_day_median": 26,
+    "mod_increase": 1,
+    "mod_same_value": 62,
+    "mod_decrease": 4,
+    "mod_unknown": 0,
+    "mod_increase_value": 3200,
+    "mod_works_increase": 0,
+    "mod_increase_share": 1.5,
+    "funded_value_share": 7.5,
+    "funding_coverage": 97.1,
+    "funding_by_source": {
+     "Τακτικός προϋπολογισμός / ίδιοι πόροι": 155686857,
+     "Χρηματοδοτούμενη (χωρίς ΑΛΕ)": 12897677,
+     "Τακτικός προϋπολογισμός": 4640841,
+     "ΠΔΕ": 25806
+    }
    }
   },
   {
@@ -282,6 +316,9 @@
    "hhi_direct": 144,
    "distinct_direct_contractors": 153,
    "unknown_contractor_awards": 0,
+   "open_procedures": 57,
+   "restricted_procedures": 0,
+   "open_value_share": 72.4,
    "negotiated_no_notice": 31,
    "negotiated_value": 3280881,
    "modifications": 43,
@@ -326,31 +363,23 @@
    "five_day_link_share": 83.4,
    "five_day_early": 3,
    "five_day_median": 12.0,
+   "mod_increase": 3,
+   "mod_same_value": 37,
+   "mod_decrease": 3,
+   "mod_unknown": 0,
+   "mod_increase_value": 166744,
+   "mod_works_increase": 1,
+   "mod_increase_share": 7.0,
+   "funded_value_share": 39.2,
+   "funding_coverage": 66.2,
+   "funding_by_source": {
+    "Τακτικός προϋπολογισμός": 5343389,
+    "Χρηματοδοτούμενη (χωρίς ΑΛΕ)": 5070387,
+    "Τακτικός προϋπολογισμός / ίδιοι πόροι": 3923860,
+    "ΠΔΕ": 846976,
+    "Συγχρηματοδοτούμενα": 52900
+   },
    "open_invites": [
-    {
-     "ref": "26PROC020292936",
-     "title": "ΑΝΤΑΛΛΑΚΤΙΚΑ ΓΙΑ ΤΟ ΔΠ 310",
-     "value": 17,
-     "deadline": "2026-12-01",
-     "published": "2026-11-26",
-     "cpv": "Μέρη και εξαρτήματα για αυτοκίνητα οχήματα και για τους κινητήρες τους"
-    },
-    {
-     "ref": "26PROC020292822",
-     "title": "ΕΡΓΑΣΙΑ ΚΑΙ ΑΝΤΑΛΛΑΚΤΙΚΑ ΓΙΑ ΤΟ ΔΠ 309",
-     "value": 3241,
-     "deadline": "2026-12-01",
-     "published": "2026-11-26",
-     "cpv": "Μέρη και εξαρτήματα για αυτοκίνητα οχήματα και για τους κινητήρες τους"
-    },
-    {
-     "ref": "26PROC020292684",
-     "title": "ΑΝΤΑΛΛΑΚΤΙΚΑ ΓΙΑ ΤΟ ΔΠ 317",
-     "value": 133,
-     "deadline": "2026-12-01",
-     "published": "2026-11-26",
-     "cpv": "Μέρη και εξαρτήματα για αυτοκίνητα οχήματα και για τους κινητήρες τους"
-    },
     {
      "ref": "26PROC020304296",
      "title": "ΑΝΤΑΛΛΑΚΤΙΚΑ ΓΙΑ ΤΟ ΔΠ 182",
@@ -365,7 +394,7 @@
      "value": 5674,
      "deadline": "2026-12-02",
      "published": "2026-11-27",
-     "cpv": "Μέρη και εξαρτήματα για αυτοκίνητα οχήματα και για τους κινητήρες τους"
+     "cpv": "Υπηρεσίες επισκευής βλαβών μηχανοκίνητων οχημάτων"
     },
     {
      "ref": "26PROC020304017",
@@ -373,7 +402,7 @@
      "value": 8543,
      "deadline": "2026-12-02",
      "published": "2026-11-27",
-     "cpv": "Υπηρεσίες επισκευής βλαβών μηχανοκίνητων οχημάτων"
+     "cpv": "Μέρη και εξαρτήματα για αυτοκίνητα οχήματα και για τους κινητήρες τους"
     },
     {
      "ref": "26PROC020303777",
@@ -398,6 +427,62 @@
      "deadline": "2026-12-04",
      "published": "2026-11-19",
      "cpv": "Υπηρεσίες παροχής συμβουλών σε θέματα γενικής διαχείρισης"
+    },
+    {
+     "ref": "26PROC020325350",
+     "title": "ΑΝΤΑΛΛΑΚΤΙΚΑ ΓΙΑ ΤΟ ΔΠ 322",
+     "value": 23,
+     "deadline": "2026-12-06",
+     "published": "2026-12-01",
+     "cpv": "Μέρη και εξαρτήματα για αυτοκίνητα οχήματα και για τους κινητήρες τους"
+    },
+    {
+     "ref": "26PROC020325215",
+     "title": "ΑΝΤΑΛΛΚΑΤΙΚΑ ΓΙΑ ΤΟ ΔΠ 319",
+     "value": 214,
+     "deadline": "2026-12-06",
+     "published": "2026-12-01",
+     "cpv": "Μέρη και εξαρτήματα για αυτοκίνητα οχήματα και για τους κινητήρες τους"
+    },
+    {
+     "ref": "26PROC020325081",
+     "title": "ANΤΑΛΛΑΚΤΙΚΑ ΓΙΑ ΤΟ ΔΠ 323",
+     "value": 24,
+     "deadline": "2026-12-06",
+     "published": "2026-12-01",
+     "cpv": "Μέρη και εξαρτήματα για αυτοκίνητα οχήματα και για τους κινητήρες τους"
+    },
+    {
+     "ref": "26PROC020323661",
+     "title": "ΑΝΤΑΛΛΑΚΤΙΚΑ ΓΙΑ ΤΟ ΔΠ 104",
+     "value": 49,
+     "deadline": "2026-12-06",
+     "published": "2026-12-01",
+     "cpv": "Υπηρεσίες επισκευής βλαβών μηχανοκίνητων οχημάτων"
+    },
+    {
+     "ref": "26PROC020323386",
+     "title": "ΑΝΤΑΛΛΑΚΤΙΚΑ ΓΙΑ ΤΟ ΔΠ 307",
+     "value": 594,
+     "deadline": "2026-12-06",
+     "published": "2026-12-01",
+     "cpv": "Μέρη και εξαρτήματα για αυτοκίνητα οχήματα και για τους κινητήρες τους"
+    },
+    {
+     "ref": "26PROC020323130",
+     "title": "ΑΝΤΑΛΛΑΚΤΙΚΑ ΓΙΑ ΤΟ ΔΠ 315",
+     "value": 118,
+     "deadline": "2026-12-06",
+     "published": "2026-12-01",
+     "cpv": "Μέρη και εξαρτήματα για αυτοκίνητα οχήματα και για τους κινητήρες τους"
+    },
+    {
+     "ref": "26PROC020322878",
+     "title": "ΑΝΤΑΛΛΚΑΤΙΚΑ ΓΙΑ ΤΟ ΔΠ 288",
+     "value": 108,
+     "deadline": "2026-12-06",
+     "published": "2026-12-01",
+     "cpv": "Μέρη και εξαρτήματα για αυτοκίνητα οχήματα και για τους κινητήρες τους"
     }
    ],
    "entities": [
@@ -461,6 +546,9 @@
     "hhi_direct": 92,
     "distinct_direct_contractors": 230,
     "unknown_contractor_awards": 0,
+    "open_procedures": 63,
+    "restricted_procedures": 0,
+    "open_value_share": 68.9,
     "negotiated_no_notice": 32,
     "negotiated_value": 3361881,
     "modifications": 51,
@@ -482,7 +570,23 @@
     "five_day_linked": 590,
     "five_day_link_share": 86.8,
     "five_day_early": 17,
-    "five_day_median": 11.0
+    "five_day_median": 11.0,
+    "mod_increase": 4,
+    "mod_same_value": 44,
+    "mod_decrease": 3,
+    "mod_unknown": 0,
+    "mod_increase_value": 170314,
+    "mod_works_increase": 1,
+    "mod_increase_share": 7.8,
+    "funded_value_share": 40.9,
+    "funding_coverage": 69.8,
+    "funding_by_source": {
+     "Χρηματοδοτούμενη (χωρίς ΑΛΕ)": 6475713,
+     "Τακτικός προϋπολογισμός": 5343389,
+     "Τακτικός προϋπολογισμός / ίδιοι πόροι": 5322238,
+     "ΠΔΕ": 846976,
+     "Συγχρηματοδοτούμενα": 52900
+    }
    }
   },
   {
@@ -531,6 +635,9 @@
    "hhi_direct": 124,
    "distinct_direct_contractors": 166,
    "unknown_contractor_awards": 0,
+   "open_procedures": 66,
+   "restricted_procedures": 0,
+   "open_value_share": 67.8,
    "negotiated_no_notice": 8,
    "negotiated_value": 233680,
    "modifications": 22,
@@ -575,6 +682,21 @@
    "five_day_link_share": 89.9,
    "five_day_early": 9,
    "five_day_median": 15.0,
+   "mod_increase": 8,
+   "mod_same_value": 12,
+   "mod_decrease": 2,
+   "mod_unknown": 0,
+   "mod_increase_value": 2471760,
+   "mod_works_increase": 0,
+   "mod_increase_share": 36.4,
+   "funded_value_share": 1.5,
+   "funding_coverage": 87.4,
+   "funding_by_source": {
+    "Τακτικός προϋπολογισμός / ίδιοι πόροι": 8904864,
+    "Τακτικός προϋπολογισμός": 2531837,
+    "Συγχρηματοδοτούμενα": 99947,
+    "Χρηματοδοτούμενη (χωρίς ΑΛΕ)": 69077
+   },
    "open_invites": [
     {
      "ref": "26PROC020292787",
@@ -598,7 +720,7 @@
      "value": 16129,
      "deadline": "2026-12-07",
      "published": "2026-11-30",
-     "cpv": "Είδη χειροτεχνίας και καλλιτεχνίας"
+     "cpv": "Χρώματα ζωγραφικής"
     },
     {
      "ref": "26PROC020316346",
@@ -622,7 +744,7 @@
      "value": 30000,
      "deadline": "2026-12-10",
      "published": "2026-11-24",
-     "cpv": "Υπηρεσίες περιβαλλοντικής εκπαίδευσης"
+     "cpv": "Υπηρεσίες υποστήριξης λογισμικού"
     },
     {
      "ref": "26PROC020143482",
@@ -793,6 +915,14 @@
      "cpv": "Μέρη και εξαρτήματα για αυτοκίνητα οχήματα και για τους κινητήρες τους"
     },
     {
+     "ref": "26PROC020317955",
+     "title": "Πρόσκληση υποβολής προσφοράς για την προμήθεια πινακίδων",
+     "value": 3969,
+     "deadline": "2026-12-21",
+     "published": "2026-12-01",
+     "cpv": "Εξοπλισμός πινακίδων σήμανσης"
+    },
+    {
      "ref": "26PROC020271939",
      "title": "Πρόσκληση υποβολής προσφοράς για την προμήθεια υλικών συντήρησης και επισκευής κτιρίων και έργων υποδομής (ξυλεία) για το Τμήμα 1.",
      "value": 1108,
@@ -846,6 +976,9 @@
     "hhi_direct": 137,
     "distinct_direct_contractors": 201,
     "unknown_contractor_awards": 0,
+    "open_procedures": 73,
+    "restricted_procedures": 0,
+    "open_value_share": 62.2,
     "negotiated_no_notice": 8,
     "negotiated_value": 233680,
     "modifications": 23,
@@ -867,7 +1000,22 @@
     "five_day_linked": 270,
     "five_day_link_share": 64.4,
     "five_day_early": 9,
-    "five_day_median": 15.0
+    "five_day_median": 15.0,
+    "mod_increase": 8,
+    "mod_same_value": 13,
+    "mod_decrease": 2,
+    "mod_unknown": 0,
+    "mod_increase_value": 2471760,
+    "mod_works_increase": 0,
+    "mod_increase_share": 34.8,
+    "funded_value_share": 1.2,
+    "funding_coverage": 89.3,
+    "funding_by_source": {
+     "Τακτικός προϋπολογισμός / ίδιοι πόροι": 11346634,
+     "Τακτικός προϋπολογισμός": 2531837,
+     "Συγχρηματοδοτούμενα": 99947,
+     "Χρηματοδοτούμενη (χωρίς ΑΛΕ)": 69077
+    }
    }
   },
   {
@@ -916,6 +1064,9 @@
    "hhi_direct": 105,
    "distinct_direct_contractors": 213,
    "unknown_contractor_awards": 0,
+   "open_procedures": 229,
+   "restricted_procedures": 0,
+   "open_value_share": 93.3,
    "negotiated_no_notice": 76,
    "negotiated_value": 11627250,
    "modifications": 91,
@@ -960,15 +1111,20 @@
    "five_day_link_share": 41.7,
    "five_day_early": 2,
    "five_day_median": 14,
+   "mod_increase": 8,
+   "mod_same_value": 78,
+   "mod_decrease": 5,
+   "mod_unknown": 0,
+   "mod_increase_value": 756493,
+   "mod_works_increase": 4,
+   "mod_increase_share": 8.8,
+   "funded_value_share": 0.1,
+   "funding_coverage": 97.7,
+   "funding_by_source": {
+    "Τακτικός προϋπολογισμός / ίδιοι πόροι": 202328903,
+    "Χρηματοδοτούμενη (χωρίς ΑΛΕ)": 143810
+   },
    "open_invites": [
-    {
-     "ref": "26PROC020297413",
-     "title": "«Γιορτή Αγγέλων στην Τριανδρία» στις 06/12/2026  Α. ΧΡΙΣΤΟΥΓΕΝΝΙΑΤΙΚΕΣ ΔΡΑΣΕΙΣ ΓΙΑ ΠΑΙΔΙΑ",
-     "value": 3629,
-     "deadline": "2026-12-01",
-     "published": "2026-11-27",
-     "cpv": "Υπηρεσίες οργάνωσης πολιτιστικών εκδηλώσεων"
-    },
     {
      "ref": "26PROC020292098",
      "title": "ΠΡΟΣΚΛΗΣΗ ΥΠΟΒΟΛΗΣ ΠΡΟΣΦΟΡΑΣ",
@@ -1039,6 +1195,9 @@
     "hhi_direct": 110,
     "distinct_direct_contractors": 288,
     "unknown_contractor_awards": 0,
+    "open_procedures": 239,
+    "restricted_procedures": 0,
+    "open_value_share": 92.8,
     "negotiated_no_notice": 76,
     "negotiated_value": 11627250,
     "modifications": 104,
@@ -1060,7 +1219,21 @@
     "five_day_linked": 188,
     "five_day_link_share": 45.1,
     "five_day_early": 2,
-    "five_day_median": 17.0
+    "five_day_median": 17.0,
+    "mod_increase": 8,
+    "mod_same_value": 85,
+    "mod_decrease": 11,
+    "mod_unknown": 0,
+    "mod_increase_value": 756493,
+    "mod_works_increase": 4,
+    "mod_increase_share": 7.7,
+    "funded_value_share": 0.1,
+    "funding_coverage": 97.7,
+    "funding_by_source": {
+     "Τακτικός προϋπολογισμός / ίδιοι πόροι": 203684887,
+     "Τακτικός προϋπολογισμός": 164664,
+     "Χρηματοδοτούμενη (χωρίς ΑΛΕ)": 143810
+    }
    }
   },
   {
@@ -1109,6 +1282,9 @@
    "hhi_direct": 143,
    "distinct_direct_contractors": 160,
    "unknown_contractor_awards": 0,
+   "open_procedures": 35,
+   "restricted_procedures": 0,
+   "open_value_share": 76.0,
    "negotiated_no_notice": 0,
    "negotiated_value": 0,
    "modifications": 27,
@@ -1153,6 +1329,22 @@
    "five_day_link_share": 34.5,
    "five_day_early": 1,
    "five_day_median": 9,
+   "mod_increase": 0,
+   "mod_same_value": 27,
+   "mod_decrease": 0,
+   "mod_unknown": 0,
+   "mod_increase_value": 0,
+   "mod_works_increase": 0,
+   "mod_increase_share": 0.0,
+   "funded_value_share": 32.8,
+   "funding_coverage": 96.6,
+   "funding_by_source": {
+    "Τακτικός προϋπολογισμός": 3931081,
+    "Χρηματοδοτούμενη (χωρίς ΑΛΕ)": 2485651,
+    "Τακτικός προϋπολογισμός / ίδιοι πόροι": 1222992,
+    "Συγχρηματοδοτούμενα": 26177,
+    "Φιλόδημος / Αντώνης Τρίτσης": 6003
+   },
    "open_invites": [
     {
      "ref": "26PROC020306078",
@@ -1256,6 +1448,9 @@
     "hhi_direct": 143,
     "distinct_direct_contractors": 160,
     "unknown_contractor_awards": 0,
+    "open_procedures": 35,
+    "restricted_procedures": 0,
+    "open_value_share": 75.9,
     "negotiated_no_notice": 0,
     "negotiated_value": 0,
     "modifications": 27,
@@ -1277,7 +1472,23 @@
     "five_day_linked": 151,
     "five_day_link_share": 34.8,
     "five_day_early": 1,
-    "five_day_median": 10
+    "five_day_median": 10,
+    "mod_increase": 0,
+    "mod_same_value": 27,
+    "mod_decrease": 0,
+    "mod_unknown": 0,
+    "mod_increase_value": 0,
+    "mod_works_increase": 0,
+    "mod_increase_share": 0.0,
+    "funded_value_share": 32.8,
+    "funding_coverage": 96.6,
+    "funding_by_source": {
+     "Τακτικός προϋπολογισμός": 3934081,
+     "Χρηματοδοτούμενη (χωρίς ΑΛΕ)": 2485651,
+     "Τακτικός προϋπολογισμός / ίδιοι πόροι": 1222992,
+     "Συγχρηματοδοτούμενα": 26177,
+     "Φιλόδημος / Αντώνης Τρίτσης": 6003
+    }
    }
   },
   {
@@ -1326,6 +1537,9 @@
    "hhi_direct": 228,
    "distinct_direct_contractors": 116,
    "unknown_contractor_awards": 0,
+   "open_procedures": 57,
+   "restricted_procedures": 0,
+   "open_value_share": 88.5,
    "negotiated_no_notice": 11,
    "negotiated_value": 164328,
    "modifications": 58,
@@ -1370,6 +1584,21 @@
    "five_day_link_share": 33.9,
    "five_day_early": 0,
    "five_day_median": 17,
+   "mod_increase": 1,
+   "mod_same_value": 54,
+   "mod_decrease": 3,
+   "mod_unknown": 0,
+   "mod_increase_value": 10466,
+   "mod_works_increase": 0,
+   "mod_increase_share": 1.7,
+   "funded_value_share": 31.3,
+   "funding_coverage": 85.2,
+   "funding_by_source": {
+    "Τακτικός προϋπολογισμός / ίδιοι πόροι": 6304641,
+    "Χρηματοδοτούμενη (χωρίς ΑΛΕ)": 4246176,
+    "Τακτικός προϋπολογισμός": 3675203,
+    "Συγχρηματοδοτούμενα": 295599
+   },
    "open_invites": [],
    "entities": [
     {
@@ -1416,6 +1645,9 @@
     "hhi_direct": 140,
     "distinct_direct_contractors": 197,
     "unknown_contractor_awards": 0,
+    "open_procedures": 65,
+    "restricted_procedures": 0,
+    "open_value_share": 81.8,
     "negotiated_no_notice": 11,
     "negotiated_value": 164328,
     "modifications": 79,
@@ -1437,7 +1669,22 @@
     "five_day_linked": 93,
     "five_day_link_share": 21.4,
     "five_day_early": 0,
-    "five_day_median": 17
+    "five_day_median": 17,
+    "mod_increase": 1,
+    "mod_same_value": 73,
+    "mod_decrease": 5,
+    "mod_unknown": 0,
+    "mod_increase_value": 10466,
+    "mod_works_increase": 0,
+    "mod_increase_share": 1.3,
+    "funded_value_share": 27.5,
+    "funding_coverage": 86.6,
+    "funding_by_source": {
+     "Τακτικός προϋπολογισμός / ίδιοι πόροι": 8321114,
+     "Χρηματοδοτούμενη (χωρίς ΑΛΕ)": 4246176,
+     "Τακτικός προϋπολογισμός": 3675203,
+     "Συγχρηματοδοτούμενα": 295599
+    }
    }
   },
   {
@@ -1486,6 +1733,9 @@
    "hhi_direct": 303,
    "distinct_direct_contractors": 178,
    "unknown_contractor_awards": 0,
+   "open_procedures": 4,
+   "restricted_procedures": 0,
+   "open_value_share": 10.7,
    "negotiated_no_notice": 8,
    "negotiated_value": 7978505,
    "modifications": 10,
@@ -1530,15 +1780,23 @@
    "five_day_link_share": 81.3,
    "five_day_early": 21,
    "five_day_median": 7.0,
+   "mod_increase": 0,
+   "mod_same_value": 8,
+   "mod_decrease": 2,
+   "mod_unknown": 0,
+   "mod_increase_value": 0,
+   "mod_works_increase": 0,
+   "mod_increase_share": 0.0,
+   "funded_value_share": 65.7,
+   "funding_coverage": 97.3,
+   "funding_by_source": {
+    "Πράσινο Ταμείο": 7200771,
+    "Τακτικός προϋπολογισμός / ίδιοι πόροι": 2336098,
+    "Τακτικός προϋπολογισμός": 1916044,
+    "Συγχρηματοδοτούμενα": 751627,
+    "ΠΔΕ": 174420
+   },
    "open_invites": [
-    {
-     "ref": "26PROC020260222",
-     "title": "ΠΡΟΣΚΛΗΣΗ ΥΠΟΒΟΛΗΣ ΠΡΟΣΦΟΡΑΣ",
-     "value": 12999,
-     "deadline": "2026-12-01",
-     "published": "2026-11-23",
-     "cpv": "Χρώματα επίχρισης"
-    },
     {
      "ref": "26PROC020262868",
      "title": "ΠΡΟΣΚΛΗΣΗ ΥΠΟΒΟΛΗΣ ΠΡΟΣΦΟΡΑΣ",
@@ -1562,6 +1820,38 @@
      "deadline": "2026-12-07",
      "published": "2026-11-27",
      "cpv": "Κτηνιατρικές υπηρεσίες"
+    },
+    {
+     "ref": "26PROC020323100",
+     "title": "ΠΡΟΣΚΛΗΣΗ ΥΠΟΒΟΛΗΣ ΠΡΟΣΦΟΡΑΣ",
+     "value": 2000,
+     "deadline": "2026-12-10",
+     "published": "2026-12-01",
+     "cpv": "Ενοικίαση φορτηγών αυτοκινήτων με οδηγό"
+    },
+    {
+     "ref": "26PROC020324147",
+     "title": "ΠΡΟΣΚΛΗΣΗ ΥΠΟΒΟΛΗΣ ΠΡΟΣΦΟΡΑΣ ΠΡΟΜΗΘΕΙΑΣ ΤΡΑΠΕΖΙΩΝ ΓΙΑ ΕΚΔΗΛΩΣΕΙΣ ΤΩΝ ΠΑΙΔΙΚΩΝ ΣΤΑΘΜΩΝ",
+     "value": 620,
+     "deadline": "2026-12-14",
+     "published": "2026-12-01",
+     "cpv": "Τραπέζια"
+    },
+    {
+     "ref": "26PROC020323212",
+     "title": "ΠΡΟΣΚΛΗΣΗ ΥΠΟΒΟΛΗΣ ΠΡΟΣΦΟΡΣ ΓΙΑ ΤΗ ΣΥΝΤΗΡΗΣΗ ΚΑΥΣΤΗΡΩΝ ΣΕ ΔΗΜΟΤΙΚΑ ΚΤΙΡΙΑ ΚΕΡΑΤΕΑΣ",
+     "value": 2460,
+     "deadline": "2026-12-14",
+     "published": "2026-12-01",
+     "cpv": "Υπηρεσίες επισκευής και συντήρησης εγκαταστάσεων κεντρικής θέρμανσης"
+    },
+    {
+     "ref": "26PROC020322592",
+     "title": "ΠΡΟΣΚΛΗΣΗ ΣΥΝΤΗΡΗΣΗΣ ΚΑΥΣΤΗΡΩΝ ΔΗΜΟΤΙΚΩΝ ΔΟΜΩΝ ΣΤΗ Δ.Ε. ΛΑΥΡΙΟΥ",
+     "value": 3140,
+     "deadline": "2026-12-14",
+     "published": "2026-12-01",
+     "cpv": "Υπηρεσίες επισκευής και συντήρησης εγκαταστάσεων κεντρικής θέρμανσης"
     }
    ],
    "entities": [
@@ -1609,6 +1899,9 @@
     "hhi_direct": 224,
     "distinct_direct_contractors": 215,
     "unknown_contractor_awards": 0,
+    "open_procedures": 5,
+    "restricted_procedures": 0,
+    "open_value_share": 11.0,
     "negotiated_no_notice": 12,
     "negotiated_value": 8551605,
     "modifications": 12,
@@ -1630,7 +1923,23 @@
     "five_day_linked": 301,
     "five_day_link_share": 69.8,
     "five_day_early": 22,
-    "five_day_median": 8
+    "five_day_median": 8,
+    "mod_increase": 0,
+    "mod_same_value": 10,
+    "mod_decrease": 2,
+    "mod_unknown": 0,
+    "mod_increase_value": 0,
+    "mod_works_increase": 0,
+    "mod_increase_share": 0.0,
+    "funded_value_share": 57.6,
+    "funding_coverage": 97.4,
+    "funding_by_source": {
+     "Πράσινο Ταμείο": 7200771,
+     "Τακτικός προϋπολογισμός / ίδιοι πόροι": 4078233,
+     "Τακτικός προϋπολογισμός": 1916044,
+     "Συγχρηματοδοτούμενα": 751627,
+     "ΠΔΕ": 174420
+    }
    }
   },
   {
@@ -1681,6 +1990,9 @@
    "hhi_direct": 100,
    "distinct_direct_contractors": 271,
    "unknown_contractor_awards": 0,
+   "open_procedures": 61,
+   "restricted_procedures": 0,
+   "open_value_share": 72.6,
    "negotiated_no_notice": 15,
    "negotiated_value": 154816,
    "modifications": 26,
@@ -1725,31 +2037,22 @@
    "five_day_link_share": 78.6,
    "five_day_early": 27,
    "five_day_median": 10.5,
+   "mod_increase": 11,
+   "mod_same_value": 12,
+   "mod_decrease": 3,
+   "mod_unknown": 0,
+   "mod_increase_value": 189433,
+   "mod_works_increase": 0,
+   "mod_increase_share": 42.3,
+   "funded_value_share": 27.2,
+   "funding_coverage": 91.2,
+   "funding_by_source": {
+    "Τακτικός προϋπολογισμός": 5065126,
+    "Τακτικός προϋπολογισμός / ίδιοι πόροι": 4425822,
+    "Χρηματοδοτούμενη (χωρίς ΑΛΕ)": 3386047,
+    "Συγχρηματοδοτούμενα": 154316
+   },
    "open_invites": [
-    {
-     "ref": "26PROC020296613",
-     "title": "ΠΡΟΣΚΛΗΣΗ ΓΙΑ ΤΗΝ ΥΠΗΡΕΣΙΑ: «ΕΡΓΑΣΙΕΣ ΕΠΙΣΚΕΥΗΣ ΚΑΙ ΣΥΝΤΗΡΗΣΗΣ ΠΑΙΔΙΚΩΝ ΧΑΡΩΝ»",
-     "value": 30000,
-     "deadline": "2026-12-01",
-     "published": "2026-11-27",
-     "cpv": "Εξοπλισμός παιδικής χαράς"
-    },
-    {
-     "ref": "26PROC020208576",
-     "title": "Προμήθεια Βενζίνης Αμόλυβδης (95 RON) Δήμου Δράμας – Αυτοτελές Τμήμα Υποστήριξης",
-     "value": 1113,
-     "deadline": "2026-12-01",
-     "published": "2026-11-17",
-     "cpv": "Αμόλυβδη βενζίνη"
-    },
-    {
-     "ref": "26PROC020207815",
-     "title": "Προμήθεια Βενζίνης Αμόλυβδης (95 RON) Δήμου Δράμας – Διεύθυνσης Δημοτικής Αστυνομίας",
-     "value": 3736,
-     "deadline": "2026-12-01",
-     "published": "2026-11-17",
-     "cpv": "Υγροποιημένο αέριο πετρελαίου (υγραέριο)"
-    },
     {
      "ref": "26PROC020295364",
      "title": "Υπηρεσίες εορταστικού στολισμού της πόλης και των κοινοτήτων του Δήμου Δράμας",
@@ -1839,6 +2142,110 @@
      "cpv": "Πετρέλαιο ντίζελ"
     },
     {
+     "ref": "26PROC020327876",
+     "title": "ΜΙΣΘΩΣΗ ΕΞΟΠΛΙΣΜΟΥ ΕΚΔΗΛΩΣΕΩΝ ΤΡΑΠΕΖΟΚΑΘΙΣΜΑΤΩΝ ΓΙΑ ΤΙΣ ΑΝΑΓΚΕΣ ΤΗΣ ΟΝΕΙΡΟΥΠΟΛΗΣ 2026-2027",
+     "value": 806,
+     "deadline": "2026-12-07",
+     "published": "2026-12-01",
+     "cpv": "Διάφορα έπιπλα και εξοπλισμός"
+    },
+    {
+     "ref": "26PROC020327727",
+     "title": "”Προβολή και Διαφήμιση Ονειρούπολης 2026-2027”- Δημοσιογραφική διαχείριση ιστοσελίδας Ονειρούπολης",
+     "value": 2419,
+     "deadline": "2026-12-07",
+     "published": "2026-12-01",
+     "cpv": "Υπηρεσίες ανάπτυξης λογισμικού επεξεργασίας ιστοσελίδων"
+    },
+    {
+     "ref": "26PROC020327660",
+     "title": "”Προβολή και Διαφήμιση Ονειρούπολης 2026-2027”- Προμήθεια έντυπου και προωθητικού υλικού Ονειρούπολης και συναφή προϊόντα, τμήμα 3",
+     "value": 4030,
+     "deadline": "2026-12-07",
+     "published": "2026-12-01",
+     "cpv": "Έντυπο υλικό και συναφή προϊόντα"
+    },
+    {
+     "ref": "26PROC020327604",
+     "title": "”Προβολή και Διαφήμιση Ονειρούπολης 2026-2027”- Προμήθεια έντυπου και προωθητικού υλικού Ονειρούπολης και συναφή προϊόντα, τμήμα 2",
+     "value": 1610,
+     "deadline": "2026-12-07",
+     "published": "2026-12-01",
+     "cpv": "Διαφημιστικό υλικό"
+    },
+    {
+     "ref": "26PROC020327543",
+     "title": "”Προβολή και Διαφήμιση Ονειρούπολης 2026-2027”- Προμήθεια έντυπου και προωθητικού υλικού Ονειρούπολης και συναφή προϊόντα, τμήμα 1",
+     "value": 6450,
+     "deadline": "2026-12-07",
+     "published": "2026-12-01",
+     "cpv": "Έντυπο υλικό και συναφή προϊόντα"
+    },
+    {
+     "ref": "26PROC020327347",
+     "title": "ΥΠΗΡΕΣΙΕΣ ΜΙΣΘΩΣΗΣ ΕΞΕΔΡΑΣ ΟΝΕΙΡΟΥΠΟΛΗΣ 2026-2027",
+     "value": 5000,
+     "deadline": "2026-12-07",
+     "published": "2026-12-01",
+     "cpv": "Κινητή εξέδρα"
+    },
+    {
+     "ref": "26PROC020326748",
+     "title": "ΠΑΡΟΧΗ ΥΠΗΡΕΣΙΩΝ ΠΑΡΟΥΣΙΑΣΗΣ ΕΚΔΗΛΩΣΕΩΝ ΣΤΗΝ ΚΕΝΤΡΙΚΗ ΣΚΗΝΗ ΤΗΣ ΟΝΕΙΡΟΥΠΟΛΗΣ 2026-2027",
+     "value": 6452,
+     "deadline": "2026-12-07",
+     "published": "2026-12-01",
+     "cpv": "Υπηρεσίες οργάνωσης πολιτιστικών εκδηλώσεων"
+    },
+    {
+     "ref": "26PROC020325349",
+     "title": "Προβολή και διαφήμιση Ονειρούπολης 2026-2027 σε ΜΜΕ",
+     "value": 15484,
+     "deadline": "2026-12-07",
+     "published": "2026-12-01",
+     "cpv": "Υπηρεσίες διαφημιστικής εκστρατείας"
+    },
+    {
+     "ref": "26PROC020324626",
+     "title": "Υπηρεσία καλλιτεχνικής Δράσης “ Podcast House Ονειρούπολης 2026-2027”",
+     "value": 4838,
+     "deadline": "2026-12-07",
+     "published": "2026-12-01",
+     "cpv": "Υπηρεσίες παραγωγής κινηματογραφικών ταινιών και βιντεοταινιών και σχετικές υπηρ"
+    },
+    {
+     "ref": "26PROC020324505",
+     "title": "Προμήθεια φυσικού έλατου “Ονειρούπολης 2026- 2027”",
+     "value": 4000,
+     "deadline": "2026-12-07",
+     "published": "2026-12-01",
+     "cpv": "Δένδρα"
+    },
+    {
+     "ref": "26PROC020324384",
+     "title": "Προμήθεια αναμνηστικών μεταλλίων και Πλακετών Ονειρούπολης 2026-2027",
+     "value": 8060,
+     "deadline": "2026-12-07",
+     "published": "2026-12-01",
+     "cpv": "Δώρα και βραβεία"
+    },
+    {
+     "ref": "26PROC020323281",
+     "title": "ΕΚΠΑΙΔΕΥΤΙΚΟ ΕΡΓΑΣΤΗΡΙ ΠΕΙΡΑΜΑΤΩΝ ΤΟΥ ΑΪ ΒΑΣΙΛΗ ΟΝΕΙΡΟΥΠΟΛΗΣ 2026-2027",
+     "value": 9000,
+     "deadline": "2026-12-07",
+     "published": "2026-12-01",
+     "cpv": "Υπηρεσίες εκπαίδευσης νέων"
+    },
+    {
+     "ref": "26PROC020320953",
+     "title": "ΤΟ ΖΑΧΑΡΟΠΛΑΣΤΕΙΟ ΤΟΥ ΑΪ ΒΑΣΙΛΗ ΟΝΕΙΡΟΥΠΟΛΗΣ 2026-2027",
+     "value": 7258,
+     "deadline": "2026-12-07",
+     "published": "2026-12-01",
+     "cpv": "Καλλιτεχνικές υπηρεσίες"
+    },
+    {
      "ref": "26PROC020233873",
      "title": "Προμήθεια Ελαιολιπαντικών Δήμου Δράμας – Αυτοτελές Τμήμα Υποστήριξης",
      "value": 120,
@@ -1892,7 +2299,7 @@
      "value": 29045,
      "deadline": "2026-12-08",
      "published": "2026-11-20",
-     "cpv": "Πετρέλαιο ντίζελ"
+     "cpv": "Αμόλυβδη βενζίνη"
     },
     {
      "ref": "26PROC020240024",
@@ -1908,7 +2315,7 @@
      "value": 27200,
      "deadline": "2026-12-09",
      "published": "2026-11-23",
-     "cpv": "Λιπαντικά έλαια και λιπαντικά μέσα"
+     "cpv": "Πετρέλαιο θέρμανσης"
     },
     {
      "ref": "26PROC020246518",
@@ -1916,7 +2323,7 @@
      "value": 984,
      "deadline": "2026-12-09",
      "published": "2026-11-20",
-     "cpv": "Πετρέλαιο θέρμανσης"
+     "cpv": "Υγροποιημένο αέριο πετρελαίου (υγραέριο)"
     }
    ],
    "entities": [
@@ -1972,6 +2379,9 @@
     "hhi_direct": 87,
     "distinct_direct_contractors": 372,
     "unknown_contractor_awards": 0,
+    "open_procedures": 79,
+    "restricted_procedures": 0,
+    "open_value_share": 70.4,
     "negotiated_no_notice": 16,
     "negotiated_value": 160505,
     "modifications": 30,
@@ -1993,7 +2403,22 @@
     "five_day_linked": 522,
     "five_day_link_share": 76.7,
     "five_day_early": 85,
-    "five_day_median": 10.0
+    "five_day_median": 10.0,
+    "mod_increase": 12,
+    "mod_same_value": 14,
+    "mod_decrease": 4,
+    "mod_unknown": 0,
+    "mod_increase_value": 189939,
+    "mod_works_increase": 0,
+    "mod_increase_share": 40.0,
+    "funded_value_share": 19.0,
+    "funding_coverage": 93.2,
+    "funding_by_source": {
+     "Τακτικός προϋπολογισμός / ίδιοι πόροι": 9394080,
+     "Τακτικός προϋπολογισμός": 5799355,
+     "Χρηματοδοτούμενη (χωρίς ΑΛΕ)": 3415758,
+     "Συγχρηματοδοτούμενα": 154316
+    }
    }
   },
   {
@@ -2044,6 +2469,9 @@
    "hhi_direct": 158,
    "distinct_direct_contractors": 188,
    "unknown_contractor_awards": 0,
+   "open_procedures": 7,
+   "restricted_procedures": 0,
+   "open_value_share": 25.1,
    "negotiated_no_notice": 3,
    "negotiated_value": 48494,
    "modifications": 20,
@@ -2088,22 +2516,30 @@
    "five_day_link_share": 85.8,
    "five_day_early": 0,
    "five_day_median": 12,
+   "mod_increase": 1,
+   "mod_same_value": 19,
+   "mod_decrease": 0,
+   "mod_unknown": 0,
+   "mod_increase_value": 54164,
+   "mod_works_increase": 1,
+   "mod_increase_share": 5.0,
+   "funded_value_share": 14.1,
+   "funding_coverage": 85.8,
+   "funding_by_source": {
+    "Τακτικός προϋπολογισμός": 1440628,
+    "Τακτικός προϋπολογισμός / ίδιοι πόροι": 710431,
+    "Πράσινο Ταμείο": 153834,
+    "Χρηματοδοτούμενη (χωρίς ΑΛΕ)": 109882,
+    "Συγχρηματοδοτούμενα": 89786
+   },
    "open_invites": [
-    {
-     "ref": "26PROC020271186",
-     "title": "Πρόσκληση υποβολής προσφοράς για:  «ΠΡΟΜΗΘΕΙΑ ΜΟΥΣΙΚΩΝ ΟΡΓΑΝΩΝ» Για Δ ΣΧ Μαυροχωρίου",
-     "value": 217,
-     "deadline": "2026-12-01",
-     "published": "2026-11-24",
-     "cpv": "Μουσικά όργανα και μέρη τους"
-    },
     {
      "ref": "26PROC020298535",
      "title": "Δαπάνες διοργάνωσης πολιτιστικών εκδηλώσεων θεσμών",
      "value": 8121,
      "deadline": "2026-12-02",
      "published": "2026-11-27",
-     "cpv": "Δώρα και βραβεία"
+     "cpv": "Υπηρεσίες εγκατάστασης εξοπλισμού ήχου"
     },
     {
      "ref": "26PROC020274216",
@@ -2136,6 +2572,14 @@
      "deadline": "2026-12-04",
      "published": "2026-11-24",
      "cpv": "Κατασκευές από οπλισμένο σκυρόδεμα"
+    },
+    {
+     "ref": "26PROC020320036",
+     "title": "ΠΡΟΜΗΘΕΙΑ ΥΛΙΚΩΝ ΣΥΝΤΗΡΗΣΗΣ ΥΔΡΑΥΛΙΚΩΝ ΕΓΚΑΤΑΣΤΑΣΕΩΝ ΔΗΜΟΤΙΚΩΝ ΚΤΙΡΙΩΝ",
+     "value": 2626,
+     "deadline": "2026-12-07",
+     "published": "2026-12-01",
+     "cpv": "Είδη μπάνιου και κουζίνας"
     },
     {
      "ref": "26PROC020288250",
@@ -2207,6 +2651,9 @@
     "hhi_direct": 106,
     "distinct_direct_contractors": 269,
     "unknown_contractor_awards": 0,
+    "open_procedures": 9,
+    "restricted_procedures": 0,
+    "open_value_share": 19.9,
     "negotiated_no_notice": 3,
     "negotiated_value": 48494,
     "modifications": 20,
@@ -2228,7 +2675,23 @@
     "five_day_linked": 471,
     "five_day_link_share": 90.2,
     "five_day_early": 21,
-    "five_day_median": 12
+    "five_day_median": 12,
+    "mod_increase": 1,
+    "mod_same_value": 19,
+    "mod_decrease": 0,
+    "mod_unknown": 0,
+    "mod_increase_value": 54164,
+    "mod_works_increase": 1,
+    "mod_increase_share": 5.0,
+    "funded_value_share": 9.3,
+    "funding_coverage": 88.6,
+    "funding_by_source": {
+     "Τακτικός προϋπολογισμός / ίδιοι πόροι": 2003339,
+     "Τακτικός προϋπολογισμός": 1440628,
+     "Πράσινο Ταμείο": 153834,
+     "Χρηματοδοτούμενη (χωρίς ΑΛΕ)": 109882,
+     "Συγχρηματοδοτούμενα": 89786
+    }
    }
   },
   {
@@ -2278,6 +2741,9 @@
    "hhi_direct": 119,
    "distinct_direct_contractors": 255,
    "unknown_contractor_awards": 0,
+   "open_procedures": 27,
+   "restricted_procedures": 0,
+   "open_value_share": 48.8,
    "negotiated_no_notice": 11,
    "negotiated_value": 1297294,
    "modifications": 56,
@@ -2322,6 +2788,19 @@
    "five_day_link_share": 41.0,
    "five_day_early": 32,
    "five_day_median": 10,
+   "mod_increase": 2,
+   "mod_same_value": 50,
+   "mod_decrease": 4,
+   "mod_unknown": 0,
+   "mod_increase_value": 63161,
+   "mod_works_increase": 2,
+   "mod_increase_share": 3.6,
+   "funded_value_share": 45.0,
+   "funding_coverage": 94.5,
+   "funding_by_source": {
+    "Τακτικός προϋπολογισμός / ίδιοι πόροι": 4919109,
+    "Χρηματοδοτούμενη (χωρίς ΑΛΕ)": 4022933
+   },
    "open_invites": [
     {
      "ref": "26PROC020315310",
@@ -2330,6 +2809,14 @@
      "deadline": "2026-12-02",
      "published": "2026-11-30",
      "cpv": "Φαρμακευτικά προϊόντα"
+    },
+    {
+     "ref": "26PROC020327775",
+     "title": "ΧΡΙΣΤΟΥΓΕΝΝΙΑΤΙΚΑ PEDAL ΔΗΜΟΣ ΚΑΡΔΙΤΣΑ 2026",
+     "value": 24194,
+     "deadline": "2026-12-07",
+     "published": "2026-12-01",
+     "cpv": "Υπηρεσίες εκδηλώσεων"
     },
     {
      "ref": "26PROC020214241",
@@ -2388,6 +2875,9 @@
    "hhi_direct": 118,
    "distinct_direct_contractors": 245,
    "unknown_contractor_awards": 0,
+   "open_procedures": 36,
+   "restricted_procedures": 0,
+   "open_value_share": 62.8,
    "negotiated_no_notice": 2,
    "negotiated_value": 76140,
    "modifications": 37,
@@ -2432,31 +2922,24 @@
    "five_day_link_share": 92.7,
    "five_day_early": 21,
    "five_day_median": 13.0,
+   "mod_increase": 3,
+   "mod_same_value": 26,
+   "mod_decrease": 8,
+   "mod_unknown": 0,
+   "mod_increase_value": 156362,
+   "mod_works_increase": 1,
+   "mod_increase_share": 8.1,
+   "funded_value_share": 39.7,
+   "funding_coverage": 98.3,
+   "funding_by_source": {
+    "Τακτικός προϋπολογισμός": 4716835,
+    "Χρηματοδοτούμενη (χωρίς ΑΛΕ)": 4247766,
+    "Τακτικός προϋπολογισμός / ίδιοι πόροι": 3034221,
+    "Συγχρηματοδοτούμενα": 676225,
+    "ΠΔΕ": 173114,
+    "Ταμείο Ανάκαμψης": 16056
+   },
    "open_invites": [
-    {
-     "ref": "26PROC020299101",
-     "title": "Πραγματοποίηση των εκδηλώσεων εορτασμού των Χριστουγέννων 2026  και  Πρωτοχρονιάς 2027",
-     "value": 17815,
-     "deadline": "2026-12-01",
-     "published": "2026-11-27",
-     "cpv": "Υπηρεσίες εκδηλώσεων"
-    },
-    {
-     "ref": "26PROC020295483",
-     "title": "Σχεδιασμός-εγκατάσταση Χριστουγεννιάτικου σκηνικού στην Πλ. Άρεως στα πλαίσια των εκδηλώσεων εορτασμού των Χριστουγέννων 2026 και Πρωτοχρονιάς 2027",
-     "value": 60000,
-     "deadline": "2026-12-01",
-     "published": "2026-11-27",
-     "cpv": "Υπηρεσίες εκδηλώσεων"
-    },
-    {
-     "ref": "26PROC020292592",
-     "title": "διοργάνωση-πραγματοποίηση εκδήλωσης, στις 02/12/2026, που θα πραγματοποιηθεί στο Μαλλιαροπούλειο Θέατρο Δήμου Τρίπολης, στα πλαίσια του εορτασμού της Παγκόσμιας Ημέρας για την εξάλειψη της βίας κατά τ",
-     "value": 1660,
-     "deadline": "2026-12-01",
-     "published": "2026-11-26",
-     "cpv": "Υπηρεσίες εκδηλώσεων"
-    },
     {
      "ref": "26PROC020284932",
      "title": "Κοπή και μεταφορά των Χριστουγεννιάτικων δένδρων για τις εκδηλώσεις εορτασμού Χριστουγέννων 2026 και Πρωτοχρονιάς 2027 και απομάκρυνσή τους μετά το πέρας των εκδηλώσεων",
@@ -2562,6 +3045,9 @@
    "hhi_direct": 139,
    "distinct_direct_contractors": 209,
    "unknown_contractor_awards": 0,
+   "open_procedures": 30,
+   "restricted_procedures": 0,
+   "open_value_share": 79.4,
    "negotiated_no_notice": 2,
    "negotiated_value": 57221,
    "modifications": 11,
@@ -2606,31 +3092,22 @@
    "five_day_link_share": 0.0,
    "five_day_early": 0,
    "five_day_median": null,
+   "mod_increase": 1,
+   "mod_same_value": 10,
+   "mod_decrease": 0,
+   "mod_unknown": 0,
+   "mod_increase_value": 2060,
+   "mod_works_increase": 0,
+   "mod_increase_share": 9.1,
+   "funded_value_share": 40.7,
+   "funding_coverage": 95.4,
+   "funding_by_source": {
+    "Χρηματοδοτούμενη (χωρίς ΑΛΕ)": 2196599,
+    "Τακτικός προϋπολογισμός": 1899747,
+    "Τακτικός προϋπολογισμός / ίδιοι πόροι": 1379885,
+    "Συγχρηματοδοτούμενα": 53350
+   },
    "open_invites": [
-    {
-     "ref": "26PROC020284675",
-     "title": "ΠΡΟΣΚΛΗΣΗ Ο Δήμος μας, κατόπιν έρευνας αγοράς, ενδιαφέρεται να αναθέσει την προμήθεια για τον αθλητικό εξοπλισμό του ΑΚΔΕ.Πιο συγκεκριμένα η προμήθεια αφορά αφρώδη προστατευτικά στρώματα κάλυψης γωνία",
-     "value": 4340,
-     "deadline": "2026-12-01",
-     "published": "2026-11-26",
-     "cpv": "Αθλητικά είδη και εξοπλισμός"
-    },
-    {
-     "ref": "26PROC020281937",
-     "title": "ΠΡΟΣΚΛΗΣΗ ΓΙΑ ΤΟΝ  ΕΛΕΓΧΟ ΟΡΚΩΤΩΝ ΤΟΥ ΙΣΟΛΟΓΙΣΜΟΥ,ΑΠΟΤΕΛΕΣΜΑΤΩΝ ΧΡΗΣΗΣ,ΠΙΝΑΚΑ ΔΙΑΘΕΣΗΣ ΑΠΟΤΕΛΕΣΜΑΤΩΝ ΟΙΚ.ΕΤΩΝ 2024 & 2025.",
-     "value": 19932,
-     "deadline": "2026-12-01",
-     "published": "2026-11-25",
-     "cpv": "Υπηρεσίες οικονομικού διαχειριστικού ελέγχου"
-    },
-    {
-     "ref": "26PROC020264763",
-     "title": "Πρόσκληση για \"Ετήσια Τεχνική Υποστήριξη της Ιστοσελίδας library.syros-ermoupolis.gr\"",
-     "value": 2600,
-     "deadline": "2026-12-01",
-     "published": "2026-11-24",
-     "cpv": "Υπηρεσίες ανάπτυξης λογισμικού επεξεργασίας ιστοσελίδων"
-    },
     {
      "ref": "26PROC020291736",
      "title": "ΔΗΜΟΣΙΕΥΣΗ ΙΣΟΛΟΓΙΣΜΟΥ, & ΑΠΟΛΟΓΙΣΤΙΚΟΥ ΠΙΝΑΚΑ ΟΙΚ.ΕΤΟΥΣ 2023",
@@ -2718,6 +3195,38 @@
      "deadline": "2026-12-06",
      "published": "2026-11-30",
      "cpv": "Διάφορα είδη διακόσμησης"
+    },
+    {
+     "ref": "26PROC020327216",
+     "title": "ΕΠΙΣΚΕΥΗ ΚΑΙ ΣΥΝΤΉΡΗΣΗ ΤΟΥ ΕΞΟΠΛΙΣΜΟΥ ΦΡΟΝΤIΔΑΣ ΤΟΥ ΔΗΜΟΤΙΚΟΥ ΠΡΑΣΊΝΟΥ",
+     "value": 2780,
+     "deadline": "2026-12-07",
+     "published": "2026-12-01",
+     "cpv": "Υπηρεσίες επισκευής και συντήρησης μηχανημάτων"
+    },
+    {
+     "ref": "26PROC020326415",
+     "title": "Προμήθεια υλικών των εργαστηρίων Νοσηλευτικής και Φυσικοθεραπείας  του Εργαστηριακού Κέντρου",
+     "value": 1057,
+     "deadline": "2026-12-08",
+     "published": "2026-12-01",
+     "cpv": "Ιατρικές συσκευές"
+    },
+    {
+     "ref": "26PROC020326046",
+     "title": "Προμήθεια ανταλλακτικού του συστήματος πόσιμου νερού του 1ου Δημοτικού Σχολείου",
+     "value": 35,
+     "deadline": "2026-12-08",
+     "published": "2026-12-01",
+     "cpv": "Εργασίες επεξεργασίας του νερού"
+    },
+    {
+     "ref": "26PROC020325866",
+     "title": "Προμήθεια μονάδας ηλεκτρονικού υπολογιστή για τις ανάγκες του 5ου Νηπιαγωγείου",
+     "value": 285,
+     "deadline": "2026-12-08",
+     "published": "2026-12-01",
+     "cpv": "Επιτραπέζιοι ηλεκτρονικοί υπολογιστές"
     }
    ]
   },
@@ -2768,6 +3277,9 @@
    "hhi_direct": 166,
    "distinct_direct_contractors": 189,
    "unknown_contractor_awards": 0,
+   "open_procedures": 87,
+   "restricted_procedures": 0,
+   "open_value_share": 86.2,
    "negotiated_no_notice": 26,
    "negotiated_value": 590427,
    "modifications": 68,
@@ -2812,6 +3324,23 @@
    "five_day_link_share": 91.4,
    "five_day_early": 9,
    "five_day_median": 12.0,
+   "mod_increase": 3,
+   "mod_same_value": 59,
+   "mod_decrease": 6,
+   "mod_unknown": 0,
+   "mod_increase_value": 865985,
+   "mod_works_increase": 2,
+   "mod_increase_share": 4.4,
+   "funded_value_share": 47.8,
+   "funding_coverage": 80.2,
+   "funding_by_source": {
+    "Φιλόδημος / Αντώνης Τρίτσης": 7945968,
+    "Τακτικός προϋπολογισμός / ίδιοι πόροι": 5849516,
+    "Τακτικός προϋπολογισμός": 3349990,
+    "Χρηματοδοτούμενη (χωρίς ΑΛΕ)": 314626,
+    "ΠΔΕ": 136850,
+    "Πράσινο Ταμείο": 10807
+   },
    "open_invites": [
     {
      "ref": "26PROC020281761",
@@ -2819,7 +3348,7 @@
      "value": 3200,
      "deadline": "2026-12-02",
      "published": "2026-11-25",
-     "cpv": "Περιοδικά"
+     "cpv": "Εφημερίδες"
     },
     {
      "ref": "26PROC020285348",
@@ -2891,6 +3420,9 @@
     "hhi_direct": 128,
     "distinct_direct_contractors": 260,
     "unknown_contractor_awards": 0,
+    "open_procedures": 105,
+    "restricted_procedures": 0,
+    "open_value_share": 76.1,
     "negotiated_no_notice": 26,
     "negotiated_value": 590427,
     "modifications": 73,
@@ -2912,7 +3444,24 @@
     "five_day_linked": 333,
     "five_day_link_share": 86.5,
     "five_day_early": 12,
-    "five_day_median": 12
+    "five_day_median": 12,
+    "mod_increase": 3,
+    "mod_same_value": 60,
+    "mod_decrease": 10,
+    "mod_unknown": 0,
+    "mod_increase_value": 865985,
+    "mod_works_increase": 2,
+    "mod_increase_share": 4.1,
+    "funded_value_share": 33.7,
+    "funding_coverage": 84.5,
+    "funding_by_source": {
+     "Τακτικός προϋπολογισμός / ίδιοι πόροι": 12505057,
+     "Φιλόδημος / Αντώνης Τρίτσης": 7945968,
+     "Τακτικός προϋπολογισμός": 4007599,
+     "Χρηματοδοτούμενη (χωρίς ΑΛΕ)": 314626,
+     "ΠΔΕ": 136850,
+     "Πράσινο Ταμείο": 10807
+    }
    }
   },
   {
@@ -2962,6 +3511,9 @@
    "hhi_direct": 147,
    "distinct_direct_contractors": 197,
    "unknown_contractor_awards": 0,
+   "open_procedures": 46,
+   "restricted_procedures": 2,
+   "open_value_share": 86.9,
    "negotiated_no_notice": 41,
    "negotiated_value": 782806,
    "modifications": 84,
@@ -3006,6 +3558,21 @@
    "five_day_link_share": 66.5,
    "five_day_early": 27,
    "five_day_median": 18,
+   "mod_increase": 2,
+   "mod_same_value": 74,
+   "mod_decrease": 8,
+   "mod_unknown": 0,
+   "mod_increase_value": 49686,
+   "mod_works_increase": 1,
+   "mod_increase_share": 2.4,
+   "funded_value_share": 20.5,
+   "funding_coverage": 94.7,
+   "funding_by_source": {
+    "Τακτικός προϋπολογισμός": 20231696,
+    "Χρηματοδοτούμενη (χωρίς ΑΛΕ)": 6500978,
+    "Τακτικός προϋπολογισμός / ίδιοι πόροι": 5196774,
+    "Συγχρηματοδοτούμενα": 59385
+   },
    "open_invites": [
     {
      "ref": "26PROC020265158",
@@ -3040,6 +3607,22 @@
      "cpv": "Στυλίσκοι"
     },
     {
+     "ref": "26PROC020325136",
+     "title": "ΠΡΟΣΚΛΗΣΗ  ΥΠΟΒΟΛΗΣ ΠΡΟΣΦΟΡΑΣ  προς την εταιρεία ΑΝΑΒΑΘΜΙΣΗ Οικονομοτεχνικές Λύσεις Α.Ε.",
+     "value": 30000,
+     "deadline": "2026-12-07",
+     "published": "2026-12-01",
+     "cpv": "Υπηρεσίες καθοδήγησης και παροχής συμβουλών"
+    },
+    {
+     "ref": "26PROC020320045",
+     "title": "Πρόσκληση Εκδήλωσης Ενδιαφέροντος Ηλεκτρονική διασύνδεση της εφαρμογής Odeon της εταιρείας ΔΥΝΑΜΙΚΗ με την βάση της Οικονομικής υπηρεσίας του Δήμου Ηρακλείου της εταιρείας OTS",
+     "value": 12100,
+     "deadline": "2026-12-07",
+     "published": "2026-12-01",
+     "cpv": "Υπηρεσίες ανάπτυξης λογισμικού"
+    },
+    {
      "ref": "26PROC020314152",
      "title": "Σύνταξη τοπογραφικών διαγραμμάτων για κατασκευή πεζοδρομίων",
      "value": 30000,
@@ -3062,6 +3645,14 @@
      "deadline": "2026-12-07",
      "published": "2026-11-30",
      "cpv": "Υπηρεσίες συντήρησης ανελκυστήρων"
+    },
+    {
+     "ref": "26PROC020325292",
+     "title": "ΠΡΟΜΗΘΕΙΑ ΤΕΝΤΩΝ ΓΙΑ ΤΟ ΙΒ ΚΑΙ ΤΟ Η ΚΕΠΑ των παιδικών σταθμών",
+     "value": 3268,
+     "deadline": "2026-12-09",
+     "published": "2026-12-01",
+     "cpv": "Τέντες"
     },
     {
      "ref": "26PROC020313267",
@@ -3125,6 +3716,9 @@
     "hhi_direct": 103,
     "distinct_direct_contractors": 258,
     "unknown_contractor_awards": 0,
+    "open_procedures": 58,
+    "restricted_procedures": 2,
+    "open_value_share": 79.8,
     "negotiated_no_notice": 43,
     "negotiated_value": 2436756,
     "modifications": 101,
@@ -3146,7 +3740,22 @@
     "five_day_linked": 288,
     "five_day_link_share": 71.8,
     "five_day_early": 42,
-    "five_day_median": 16.0
+    "five_day_median": 16.0,
+    "mod_increase": 4,
+    "mod_same_value": 84,
+    "mod_decrease": 13,
+    "mod_unknown": 0,
+    "mod_increase_value": 266484,
+    "mod_works_increase": 2,
+    "mod_increase_share": 4.0,
+    "funded_value_share": 20.4,
+    "funding_coverage": 95.3,
+    "funding_by_source": {
+     "Τακτικός προϋπολογισμός": 20231696,
+     "Τακτικός προϋπολογισμός / ίδιοι πόροι": 10192561,
+     "Χρηματοδοτούμενη (χωρίς ΑΛΕ)": 7740123,
+     "Συγχρηματοδοτούμενα": 59385
+    }
    }
   },
   {
@@ -3197,6 +3806,9 @@
    "hhi_direct": 298,
    "distinct_direct_contractors": 70,
    "unknown_contractor_awards": 0,
+   "open_procedures": 24,
+   "restricted_procedures": 0,
+   "open_value_share": 71.5,
    "negotiated_no_notice": 1,
    "negotiated_value": 24196,
    "modifications": 44,
@@ -3241,6 +3853,20 @@
    "five_day_link_share": 91.7,
    "five_day_early": 0,
    "five_day_median": 13.0,
+   "mod_increase": 0,
+   "mod_same_value": 44,
+   "mod_decrease": 0,
+   "mod_unknown": 0,
+   "mod_increase_value": 0,
+   "mod_works_increase": 0,
+   "mod_increase_share": 0.0,
+   "funded_value_share": 3.9,
+   "funding_coverage": 97.0,
+   "funding_by_source": {
+    "Τακτικός προϋπολογισμός / ίδιοι πόροι": 3878775,
+    "Χρηματοδοτούμενη (χωρίς ΑΛΕ)": 161038,
+    "Τακτικός προϋπολογισμός": 60753
+   },
    "open_invites": [
     {
      "ref": "26PROC020272257",
@@ -3307,6 +3933,9 @@
    "hhi_direct": 119,
    "distinct_direct_contractors": 237,
    "unknown_contractor_awards": 0,
+   "open_procedures": 6,
+   "restricted_procedures": 6,
+   "open_value_share": 31.0,
    "negotiated_no_notice": 9,
    "negotiated_value": 66381,
    "modifications": 8,
@@ -3351,15 +3980,22 @@
    "five_day_link_share": 95.7,
    "five_day_early": 0,
    "five_day_median": 11.0,
+   "mod_increase": 0,
+   "mod_same_value": 8,
+   "mod_decrease": 0,
+   "mod_unknown": 0,
+   "mod_increase_value": 0,
+   "mod_works_increase": 0,
+   "mod_increase_share": 0.0,
+   "funded_value_share": 10.0,
+   "funding_coverage": 99.5,
+   "funding_by_source": {
+    "Τακτικός προϋπολογισμός": 2421140,
+    "Τακτικός προϋπολογισμός / ίδιοι πόροι": 1232320,
+    "Ταμείο Ανάκαμψης": 371080,
+    "Συγχρηματοδοτούμενα": 36473
+   },
    "open_invites": [
-    {
-     "ref": "26PROC020291683",
-     "title": "ΠΡΟΜΗΘΕΙΑ ΣΥΣΤΗΜΑΤΟΣ ΠΡΟΘΕΡΜΑΝΣΗΣ ΤΟΥ ΨΥΚΤΙΚΟΥ ΥΓΡΟΥ ΤΟΥ Η/Ζ ΤΗΣ ΕΓΚΑΤΑΣΤΑΣΗΣ ΤΟΥ ΒΙΟΛΟΓΙΚΟΥ ΚΑΛΑΒΡΥΤΩΝ",
-     "value": 520,
-     "deadline": "2026-12-01",
-     "published": "2026-11-26",
-     "cpv": "Μέρη ψυκτικού εξοπλισμού"
-    },
     {
      "ref": "26PROC020294232",
      "title": "κάλυψη χρονομέτρησης αθλητών στον δρόμο ολοκαυτώματος στο πλαίσιο των εκδηλώσεων   μνήμης για τα 83 χρόνια από το Καλαβρυτινό Ολοκαύτωμα",
@@ -3422,7 +4058,7 @@
      "value": 231,
      "deadline": "2026-12-03",
      "published": "2026-11-26",
-     "cpv": "Διάφορα ανταλλακτικά"
+     "cpv": "Υπηρεσίες επισκευής βλαβών επαγγελματικών οχημάτων"
     },
     {
      "ref": "26PROC020303840",
@@ -3439,6 +4075,22 @@
      "deadline": "2026-12-04",
      "published": "2026-11-27",
      "cpv": "Κινηματογραφικές υπηρεσίες και υπηρεσίες βιντεοταινιών"
+    },
+    {
+     "ref": "26PROC020326062",
+     "title": "ΠΡΟΜΗΘΕΙΑ ΠΑΡΑΔΟΣΙΑΚΩΝ ΠΡΟΪΟΝΤΩΝ",
+     "value": 3540,
+     "deadline": "2026-12-07",
+     "published": "2026-12-01",
+     "cpv": "Διάφορα προϊόντα διατροφής"
+    },
+    {
+     "ref": "26PROC020323645",
+     "title": "ΥΠΗΡΕΣΙΕΣ ΥΠΟΣΤΗΡΙΞΗΣ ΤΟΥ ΔΗΜΟΥ ΚΑΛΑΒΡΥΤΩΝ ΩΣ ΠΑΡΟΧΟΥ ΥΠΗΡΕΣΙΩΝ ΥΔΑΤΟΣ ΓΙΑ ΤΗΝ ΚΑΤΑΡΤΗΣΗ ΤΙΜΟΛΟΓΙΑΚΗΣ ΠΟΛΙΤΙΚΗΣ ΡΥΘΜΗΣΤΙΚΗΣ ΠΕΡΙΟΔΟΥ ΚΑΙ ΤΗΝ ΚΑΤΑΡΤΙΣΗ ΤΗΣ ΕΕΠ 2027 ΣΤΗ ΡΑΑΕΥ",
+     "value": 12000,
+     "deadline": "2026-12-07",
+     "published": "2026-12-01",
+     "cpv": "Υπηρεσίες παροχής συμβουλών σε θέματα υδροδότησης και αποβλήτων"
     },
     {
      "ref": "26PROC020316996",
@@ -3471,6 +4123,38 @@
      "deadline": "2026-12-07",
      "published": "2026-11-30",
      "cpv": "Εργασίες γενικής επισκευής και ανακαίνισης"
+    },
+    {
+     "ref": "26PROC020321993",
+     "title": "ΕΠΙΣΚΕΥΗ ΤΩΝ ΥΠ’ ΑΡΙΘ. ΚΥΚΛΟΦΟΡΙΑΣ ΜΕ-59316, ΤΡΑΚΤΕΡ ΓΗΠΕΔΟΥ ΚΑΙ ΜΕ-45218 ΜΗΧΑΝΗΜΑΤΩΝ ΈΡΓΟΥ ΤΟΥ ΔΗΜΟΥ",
+     "value": 450,
+     "deadline": "2026-12-08",
+     "published": "2026-12-01",
+     "cpv": "Υπηρεσίες επισκευής βλαβών επαγγελματικών οχημάτων"
+    },
+    {
+     "ref": "26PROC020321612",
+     "title": "ΕΠΙΣΚΕΥΗ ΤΩΝ ΥΠ’ ΑΡΙΘ. ΚΥΚΛΟΦΟΡΙΑΣ ΖΤΑ-6920 ΚΑΙ ΜΕ-85003 ΜΗΧΑΝΗΜΑΤΩΝ ΚΑΙ ΟΧΗΜΑΤΩΝ  ΤΟΥ ΔΗΜΟΥ",
+     "value": 871,
+     "deadline": "2026-12-08",
+     "published": "2026-12-01",
+     "cpv": "Υπηρεσίες επισκευής βλαβών επαγγελματικών οχημάτων"
+    },
+    {
+     "ref": "26PROC020321416",
+     "title": "ΕΠΙΣΚΕΥΗ ΤΩΝ ΥΠ’ ΑΡΙΘ. ΚΥΚΛΟΦΟΡΙΑΣ ΚΗΗ-5395, ΚΗΟ-6690, ΚΗΟ-4751, ΚΗΗ-8960, ΚΗΙ-6222, ΚΗΟ-6831, ΚΗΟ-6700, ΚΗΙ-7507, ΚΗΙ-7547, ΜΕ-59316, ΝΧΑ-7911 ΚΑΙ ΚΗΙ-7453 ΟΧΗΜΑΤΩΝ ΚΑΙ ΜΗΧΑΝΗΜΑΤΩΝ ΈΡΓΟΥ ΤΟΥ ΔΗΜΟΥ",
+     "value": 2211,
+     "deadline": "2026-12-08",
+     "published": "2026-12-01",
+     "cpv": "Υπηρεσίες επισκευής βλαβών επαγγελματικών οχημάτων"
+    },
+    {
+     "ref": "26PROC020320270",
+     "title": "Εργασίες απεντόμωσης -  μυοκτονίας και  απολύμανσης, της  Μαθητικής Εστίας  Κλειτορίας",
+     "value": 580,
+     "deadline": "2026-12-08",
+     "published": "2026-12-01",
+     "cpv": "Υπηρεσίες καταπολέμησης επιβλαβών εντόμων"
     }
    ],
    "entities": [
@@ -3518,6 +4202,9 @@
     "hhi_direct": 111,
     "distinct_direct_contractors": 260,
     "unknown_contractor_awards": 0,
+    "open_procedures": 6,
+    "restricted_procedures": 6,
+    "open_value_share": 30.0,
     "negotiated_no_notice": 9,
     "negotiated_value": 66381,
     "modifications": 8,
@@ -3539,7 +4226,22 @@
     "five_day_linked": 429,
     "five_day_link_share": 95.1,
     "five_day_early": 0,
-    "five_day_median": 11
+    "five_day_median": 11,
+    "mod_increase": 0,
+    "mod_same_value": 8,
+    "mod_decrease": 0,
+    "mod_unknown": 0,
+    "mod_increase_value": 0,
+    "mod_works_increase": 0,
+    "mod_increase_share": 0.0,
+    "funded_value_share": 9.7,
+    "funding_coverage": 99.4,
+    "funding_by_source": {
+     "Τακτικός προϋπολογισμός": 2531903,
+     "Τακτικός προϋπολογισμός / ίδιοι πόροι": 1253127,
+     "Ταμείο Ανάκαμψης": 371080,
+     "Συγχρηματοδοτούμενα": 36473
+    }
    }
   }
  ],
