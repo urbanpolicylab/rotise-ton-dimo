@@ -12,7 +12,7 @@ import argparse, collections, datetime as dt, json, pathlib, re, statistics
 from khmdhs import all_pages
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-METHOD_VERSION = "0.8"
+METHOD_VERSION = "0.9"
 THRESHOLD = 30_000          # γενικό όριο απευθείας ανάθεσης, άρθρο 118 ν. 4412/2016 (χωρίς ΦΠΑ)
 MAX_DIRECT = 60_000         # ανώτατο ειδικό όριο· πάνω από αυτό, η τιμή επισημαίνεται για έλεγχο
 EXCLUDE_TITLE = ("ΠΡΟΓΡΑΜΜΑΤΙΚΗ ΣΥΜΒΑΣΗ", "ΠΡΟΓΡΑΜΜΑΤΙΚΗΣ ΣΥΜΒΑΣΗΣ")
@@ -20,7 +20,22 @@ DIRECT, NEGOTIATED = "6", "12"
 BAND_LO, BAND_HI = 28_000, 30_000   # κλειστό διάστημα: 28.000 ≤ αξία ≤ 30.000
 REPEAT_MIN = 3              # ίδιος ανάδοχος, ίδια ομάδα CPV, ≥3 αναθέσεις στο 12μηνο
 UNKNOWN = "?"
-FIVE_DAYS = 5          # άρθρο 120 παρ. 2 ν. 4412/2016: τουλάχιστον 5 ημερολογιακές ημέρες από την επόμενη της δημοσίευσης της πρώτης πρόσκλησης
+FIVE_DAYS = 5          # άρθρο 120 παρ. 3 στοιχ. α ν. 4412/2016: η πρόσκληση αναρτάται τουλάχιστον 5 ημέρες πριν από την κοινοποίηση της απόφασης ανάθεσης (προμήθειες και υπηρεσίες άνω των 2.500 €)
+FIVE_DAY_MIN = 2_500
+WORKS = "Έργα"
+# Όριο 60.000 €: έργα (άρθρο 118) και υπηρεσίες των άρθρων 107–110 / 318–321, Παράρτημα XIV της Οδηγίας 2014/24/ΕΕ.
+# Κωδικοί CPV χωρίς ψηφίο ελέγχου. Δύο λάθη του επίσημου κειμένου διορθώθηκαν: «794300000» → 79430000
+# (υπηρεσίες διαχείρισης κρίσεων) και, στο ελληνικό κείμενο του νόμου, «9813000» → 98130000 (όπως στο EUR-Lex).
+ANNEX_XIV_CODES = {75200000, 75231200, 75231240, 79611000, 79622000, 79624000, 79625000, 98133100, 98133000, 98200000,
+    98500000, 85321000, 85322000, 75000000, 75121000, 75122000, 75124000, 79950000, 79951000, 79952000, 79952100,
+    79953000, 79954000, 79955000, 79956000, 75300000, 75310000, 75311000, 75312000, 75313000, 75313100, 75314000,
+    75320000, 75330000, 75340000, 98000000, 98120000, 98132000, 98133110, 98130000, 98131000, 55520000, 55522000,
+    55523000, 55524000, 55510000, 55511000, 55512000, 55523100, 75231100, 75123000, 79430000, 98113100, 79722000,
+    79723000, 98900000, 98910000, 64000000, 64100000, 64110000, 64111000, 64112000, 64113000, 64114000, 64115000,
+    64116000, 64122000, 50116510, 71550000}
+ANNEX_XIV_RANGES = [(85000000, 85323000), (98513000, 98514000), (79995000, 79995200), (80000000, 80660000),
+    (92000000, 92700000), (55100000, 55410000), (55521000, 55521200), (79100000, 79140000), (75100000, 75120000),
+    (75125000, 75131000), (75200000, 75231000), (75231210, 75231230), (75240000, 75252000), (79700000, 79721000)]
 org = lambda c: (c.get("organization") or {}).get("key") or UNKNOWN
 raw = lambda c: float(c.get("totalCostWithoutVAT") or 0)
 proc = lambda c: (c.get("procedureType") or {}).get("key")
@@ -47,6 +62,17 @@ def contractor(c):
 
 def cpvs(c):
     return [cpv["key"] for o in (c.get("objectDetailsList") or []) for cpv in (o.get("cpvs") or []) if cpv.get("key")]
+
+def in_annex_xiv(code8):
+    try: k = int(code8[:8])
+    except (TypeError, ValueError): return False
+    return k in ANNEX_XIV_CODES or any(a <= k <= b for a, b in ANNEX_XIV_RANGES)
+
+def limit_of(c):
+    """Όριο απευθείας ανάθεσης της υπόθεσης: 60.000 € για έργα και υπηρεσίες του Παραρτήματος XIV, αλλιώς 30.000 €."""
+    if (c.get("contractType") or {}).get("value") == WORKS or in_annex_xiv(cpv_prefix(c, 8)):
+        return MAX_DIRECT
+    return THRESHOLD
 
 def cpv_prefix(c, n):
     """Το CPV της μεγαλύτερης σε αξία γραμμής του αντικειμένου, κομμένο στα n ψηφία."""
@@ -97,11 +123,14 @@ def indicators(orig, mods):
     n_d, v_d = len(direct), sum(map(val, direct))
     v_all_raw, v_d_raw = sum(map(raw, orig)), sum(map(raw, direct))   # ανάλυση ευαισθησίας
 
-    band = [c for c in direct if BAND_LO <= val(c) <= BAND_HI]
+    d30 = [c for c in direct if limit_of(c) == THRESHOLD]      # η ζώνη κάτω από το όριο αφορά μόνο όσες έχουν όριο 30.000 €
+    d60 = [c for c in direct if limit_of(c) == MAX_DIRECT]
+    band = [c for c in d30 if BAND_LO <= val(c) <= BAND_HI]
+    band60 = [c for c in d60 if 58_000 <= raw(c) <= MAX_DIRECT]
     # Σύγκριση με τη διπλανή ζώνη και κατανομή 20–40 χιλ. € (ανά 2.000 €· τα ακριβώς 30.000 € χωριστά)
-    below = [c for c in direct if 26_000 <= val(c) < 28_000]
+    below = [c for c in d30 if 26_000 <= val(c) < 28_000]
     hist = [0] * 10; at_limit = 0
-    for c in direct:
+    for c in d30:
         v = val(c)
         if v == 30_000: at_limit += 1
         elif 20_000 <= v < 40_000: hist[int((v - 20_000) // 2_000)] += 1
@@ -116,13 +145,15 @@ def indicators(orig, mods):
     # (α) ίδιος ανάδοχος + ίδια κλάση CPV (4 ψηφία) + ίδιο έτος, ≥2 αναθέσεις, άθροισμα > 30.000
     # (β) οποιοσδήποτε ανάδοχος + ίδια κλάση CPV (4 ψηφία) + ίδιο έτος, ≥2 αναθέσεις, άθροισμα > 30.000
     same_firm, any_firm = collections.defaultdict(list), collections.defaultdict(list)
+    # Από την έκδοση 0.9 το όριο είναι 60.000 € για έργα και υπηρεσίες του Παραρτήματος XIV (το όριο μπαίνει στο κλειδί).
     for c in direct:
         cls = cpv_prefix(c, 4)
         if cls == UNKNOWN: continue
-        any_firm[(org(c), cls, year(c))].append(val(c))
-        if contractor(c) != UNKNOWN: same_firm[(org(c), contractor(c), cls, year(c))].append(val(c))
-    cum_same = {k: v for k, v in same_firm.items() if len(v) >= 2 and sum(v) > THRESHOLD}
-    cum_any = {k: v for k, v in any_firm.items() if len(v) >= 2 and sum(v) > THRESHOLD}
+        lim = limit_of(c)
+        any_firm[(org(c), cls, year(c), lim)].append(val(c))
+        if contractor(c) != UNKNOWN: same_firm[(org(c), contractor(c), cls, year(c), lim)].append(val(c))
+    cum_same = {k: v for k, v in same_firm.items() if len(v) >= 2 and sum(v) > k[-1]}
+    cum_any = {k: v for k, v in any_firm.items() if len(v) >= 2 and sum(v) > k[-1]}
 
     # Συγκέντρωση: μόνο αναθέσεις με γνωστό ανάδοχο
     by_firm = collections.Counter()
@@ -178,7 +209,8 @@ def indicators(orig, mods):
         "direct": n_d, "direct_value": round(v_d),
         "direct_share_count": pct(n_d, n_all), "direct_share_value": pct(v_d, v_all),
         "direct_share_value_incl_flagged": pct(v_d_raw, v_all_raw),
-        "band_28_30": len(band), "band_share_of_direct": pct(len(band), n_d),
+        "band_28_30": len(band), "band_share_of_direct": pct(len(band), len(d30)),
+        "direct_limit30": len(d30), "direct_limit60": len(d60), "band_58_60": len(band60),
         "band_26_28": len(below), "hist_20_40": hist, "at_30000": at_limit,
         "repeat_pairs": len(rep), "repeat_awards": sum(len(v) for v in rep.values()),
         "repeat_share_of_direct_value": pct(sum(sum(v) for v in rep.values()), v_d),
@@ -225,7 +257,7 @@ is_direct_invite = lambda n: ((n.get("typeOfProcedure") or {}).get("key") == DIR
                                 and (n.get("noticeType") or {}).get("value") == "Πρόσκληση" and not n.get("cancelled"))
 
 def five_day(orig, contracts, awards, notices):
-    """Πενθήμερη προθεσμία (άρθρο 120 παρ. 2): από τη δημοσίευση της πρώτης πρόσκλησης στο ΚΗΜΔΗΣ
+    """Πενθήμερη προθεσμία (άρθρο 120 παρ. 3 στοιχ. α): από τη δημοσίευση της πρώτης πρόσκλησης στο ΚΗΜΔΗΣ
     ως τη δημοσίευση της ανάθεσης. Μετρά μόνο όπου ο δήμος συνέδεσε την ανάθεση με την πρόσκληση.
     Ημερομηνίες: καταχώριση στο ΚΗΜΔΗΣ (submissionDate). Η προθεσμία αρχίζει την επόμενη ημέρα,
     άρα ανάθεση έως και 5 ημέρες μετά την πρόσκληση μετρά ως «νωρίτερα από την προθεσμία»."""
@@ -238,7 +270,8 @@ def five_day(orig, contracts, awards, notices):
         for x in refs:
             if x and x in awd and awd[x].get("noticeRefNo"): return awd[x]["noticeRefNo"]
         return None
-    direct = [c for c in orig if proc(c) == DIRECT]
+    # Μόνο προμήθειες και υπηρεσίες άνω των 2.500 € (όχι έργα), όπως ορίζει η διάταξη
+    direct = [c for c in orig if proc(c) == DIRECT and (c.get("contractType") or {}).get("value") != WORKS and raw(c) > FIVE_DAY_MIN]
     gaps = []
     for c in direct:
         n = inv.get(notice_of(c))
@@ -400,7 +433,7 @@ def main():
         "threshold_histogram": {"bins_from": 20_000, "bin_width": 2_000,
                                 "counts": [sum(r["hist_20_40"][i] for r in out) for i in range(10)],
                                 "at_30000": sum(r["at_30000"] for r in out),
-                                "note": "Απευθείας αναθέσεις μόνο των δήμων (χωρίς φορείς), αξία χωρίς ΦΠΑ. Οι αναθέσεις αξίας ακριβώς 30.000 € μετρούν χωριστά."},
+                                "note": "Απευθείας αναθέσεις μόνο των δήμων (χωρίς φορείς) με όριο 30.000 €, δηλαδή χωρίς έργα και υπηρεσίες του Παραρτήματος XIV· αξία χωρίς ΦΠΑ. Οι αναθέσεις αξίας ακριβώς 30.000 € μετρούν χωριστά."},
         "municipalities": out,
         "incomplete": failed,
     }
