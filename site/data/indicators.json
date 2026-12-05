@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T05:12:58+00:00",
+ "generated_at": "2026-12-05T06:44:49+00:00",
  "period": {
   "from": "2025-12-01",
   "to": "2026-11-30"
@@ -83,6 +83,8 @@
    "direct_limit30": 106,
    "direct_limit60": 26,
    "band_58_60": 2,
+   "direct_book2": 0,
+   "direct_book2_share": 0.0,
    "band_26_28": 1,
    "hist_20_40": [
     3,
@@ -200,6 +202,8 @@
     "direct_limit30": 162,
     "direct_limit60": 132,
     "band_58_60": 6,
+    "direct_book2": 0,
+    "direct_book2_share": 0.0,
     "band_26_28": 1,
     "hist_20_40": [
      7,
@@ -291,6 +295,8 @@
    "direct_limit30": 471,
    "direct_limit60": 55,
    "band_58_60": 1,
+   "direct_book2": 1,
+   "direct_book2_share": 0.2,
    "band_26_28": 0,
    "hist_20_40": [
     6,
@@ -562,7 +568,7 @@
      "value": 2674,
      "deadline": "2026-12-07",
      "published": "2026-12-02",
-     "cpv": "Μέρη και εξαρτήματα για αυτοκίνητα οχήματα και για τους κινητήρες τους"
+     "cpv": "Υπηρεσίες επισκευής βλαβών μηχανοκίνητων οχημάτων"
     },
     {
      "ref": "26PROC020334030",
@@ -586,7 +592,7 @@
      "value": 2082,
      "deadline": "2026-12-07",
      "published": "2026-12-02",
-     "cpv": "Υπηρεσίες επισκευής βλαβών μηχανοκίνητων οχημάτων"
+     "cpv": "Μέρη και εξαρτήματα για αυτοκίνητα οχήματα και για τους κινητήρες τους"
     },
     {
      "ref": "26PROC020353104",
@@ -650,7 +656,7 @@
      "value": 30000,
      "deadline": "2026-12-09",
      "published": "2026-12-03",
-     "cpv": "Διαφημιστικά φυλλάδια"
+     "cpv": "Υπηρεσίες διαφήμισης και μάρκετινγκ"
     }
    ],
    "entities": [
@@ -692,6 +698,8 @@
     "direct_limit30": 551,
     "direct_limit60": 135,
     "band_58_60": 1,
+    "direct_book2": 33,
+    "direct_book2_share": 4.8,
     "band_26_28": 0,
     "hist_20_40": [
      11,
@@ -740,7 +748,7 @@
     "invites": 653,
     "five_day_linked": 235,
     "five_day_link_share": 73.9,
-    "five_day_early": 3,
+    "five_day_early": 9,
     "five_day_median": 13,
     "mod_increase": 4,
     "mod_same_value": 42,
@@ -784,6 +792,8 @@
    "direct_limit30": 298,
    "direct_limit60": 38,
    "band_58_60": 8,
+   "direct_book2": 5,
+   "direct_book2_share": 1.5,
    "band_26_28": 8,
    "hist_20_40": [
     13,
@@ -878,7 +888,7 @@
      "value": 16129,
      "deadline": "2026-12-07",
      "published": "2026-11-30",
-     "cpv": "Είδη χειροτεχνίας και καλλιτεχνίας"
+     "cpv": "Γραφική ύλη"
     },
     {
      "ref": "26PROC020316441",
@@ -886,7 +896,7 @@
      "value": 16129,
      "deadline": "2026-12-07",
      "published": "2026-11-30",
-     "cpv": "Φωτοαντιγραφικό χαρτί"
+     "cpv": "Χρώματα ζωγραφικής"
     },
     {
      "ref": "26PROC020316346",
@@ -918,7 +928,7 @@
      "value": 30000,
      "deadline": "2026-12-10",
      "published": "2026-11-24",
-     "cpv": "Υπηρεσίες υποστήριξης στον τομέα του σχεδιασμού"
+     "cpv": "Υπηρεσίες υποστήριξης λογισμικού"
     },
     {
      "ref": "26PROC020143482",
@@ -958,7 +968,7 @@
      "value": 26000,
      "deadline": "2026-12-14",
      "published": "2026-12-02",
-     "cpv": "Υπηρεσίες επισκευής και συντήρησης οπτικού εξοπλισμού"
+     "cpv": "Συντήρηση εξοπλισμού δικτύου δεδομένων"
     },
     {
      "ref": "26PROC020337882",
@@ -966,7 +976,7 @@
      "value": 30000,
      "deadline": "2026-12-14",
      "published": "2026-12-02",
-     "cpv": "Ολοκληρωμένες υπηρεσίες τηλεπικοινωνιών"
+     "cpv": "Φωτοαντιγραφικές υπηρεσίες"
     },
     {
      "ref": "26PROC020298453",
@@ -1184,6 +1194,8 @@
     "direct_limit30": 371,
     "direct_limit60": 92,
     "band_58_60": 10,
+    "direct_book2": 5,
+    "direct_book2_share": 1.1,
     "band_26_28": 10,
     "hist_20_40": [
      16,
@@ -1275,6 +1287,8 @@
    "direct_limit30": 125,
    "direct_limit60": 167,
    "band_58_60": 0,
+   "direct_book2": 0,
+   "direct_book2_share": 0.0,
    "band_26_28": 0,
    "hist_20_40": [
     4,
@@ -1433,6 +1447,8 @@
     "direct_limit30": 223,
     "direct_limit60": 178,
     "band_58_60": 0,
+    "direct_book2": 2,
+    "direct_book2_share": 0.5,
     "band_26_28": 3,
     "hist_20_40": [
      7,
@@ -1523,6 +1539,8 @@
    "direct_limit30": 387,
    "direct_limit60": 61,
    "band_58_60": 0,
+   "direct_book2": 38,
+   "direct_book2_share": 8.5,
    "band_26_28": 4,
    "hist_20_40": [
     2,
@@ -1593,7 +1611,7 @@
    "invites": 179,
    "five_day_linked": 123,
    "five_day_link_share": 73.7,
-   "five_day_early": 0,
+   "five_day_early": 2,
    "five_day_median": 11,
    "mod_increase": 0,
    "mod_same_value": 24,
@@ -1658,7 +1676,7 @@
      "value": 19479,
      "deadline": "2026-12-11",
      "published": "2026-12-04",
-     "cpv": "Σωληνώσεις και εξαρτήματα"
+     "cpv": "Εξοπλισμός άρδευσης"
     }
    ],
    "entities": [
@@ -1684,6 +1702,8 @@
     "direct_limit30": 389,
     "direct_limit60": 61,
     "band_58_60": 0,
+    "direct_book2": 39,
+    "direct_book2_share": 8.7,
     "band_26_28": 4,
     "hist_20_40": [
      2,
@@ -1732,7 +1752,7 @@
     "invites": 181,
     "five_day_linked": 124,
     "five_day_link_share": 73.4,
-    "five_day_early": 0,
+    "five_day_early": 2,
     "five_day_median": 11.0,
     "mod_increase": 0,
     "mod_same_value": 24,
@@ -1776,6 +1796,8 @@
    "direct_limit30": 260,
    "direct_limit60": 30,
    "band_58_60": 0,
+   "direct_book2": 0,
+   "direct_book2_share": 0.0,
    "band_26_28": 2,
    "hist_20_40": [
     5,
@@ -1912,6 +1934,8 @@
     "direct_limit30": 408,
     "direct_limit60": 46,
     "band_58_60": 2,
+    "direct_book2": 164,
+    "direct_book2_share": 36.1,
     "band_26_28": 3,
     "hist_20_40": [
      9,
@@ -2003,6 +2027,8 @@
    "direct_limit30": 281,
    "direct_limit60": 67,
    "band_58_60": 1,
+   "direct_book2": 4,
+   "direct_book2_share": 1.1,
    "band_26_28": 1,
    "hist_20_40": [
     8,
@@ -2073,7 +2099,7 @@
    "invites": 292,
    "five_day_linked": 187,
    "five_day_link_share": 79.9,
-   "five_day_early": 6,
+   "five_day_early": 7,
    "five_day_median": 8,
    "mod_increase": 0,
    "mod_same_value": 8,
@@ -2122,7 +2148,7 @@
      "value": 6661,
      "deadline": "2026-12-09",
      "published": "2026-12-02",
-     "cpv": "Συσκευές στρωματοποίησης"
+     "cpv": "Έπιπλα παιδικού σταθμού"
     },
     {
      "ref": "26PROC020351083",
@@ -2130,7 +2156,7 @@
      "value": 13592,
      "deadline": "2026-12-10",
      "published": "2026-12-03",
-     "cpv": "Οικοδομικά υλικά"
+     "cpv": "Χρώματα επίχρισης"
     },
     {
      "ref": "26PROC020339062",
@@ -2284,6 +2310,8 @@
     "direct_limit30": 354,
     "direct_limit60": 77,
     "band_58_60": 1,
+    "direct_book2": 87,
+    "direct_book2_share": 20.2,
     "band_26_28": 1,
     "hist_20_40": [
      8,
@@ -2332,7 +2360,7 @@
     "invites": 374,
     "five_day_linked": 196,
     "five_day_link_share": 67.8,
-    "five_day_early": 6,
+    "five_day_early": 9,
     "five_day_median": 8.0,
     "mod_increase": 0,
     "mod_same_value": 10,
@@ -2378,6 +2406,8 @@
    "direct_limit30": 405,
    "direct_limit60": 87,
    "band_58_60": 1,
+   "direct_book2": 12,
+   "direct_book2_share": 2.4,
    "band_26_28": 2,
    "hist_20_40": [
     10,
@@ -2488,7 +2518,7 @@
      "value": 4030,
      "deadline": "2026-12-07",
      "published": "2026-12-01",
-     "cpv": "Διαφημιστικά φυλλάδια"
+     "cpv": "Αυτοκόλλητες ετικέτες"
     },
     {
      "ref": "26PROC020327604",
@@ -2504,7 +2534,7 @@
      "value": 6450,
      "deadline": "2026-12-07",
      "published": "2026-12-01",
-     "cpv": "Έντυπο υλικό και συναφή προϊόντα"
+     "cpv": "Προϊόντα πληροφόρησης και προβολής"
     },
     {
      "ref": "26PROC020327347",
@@ -2728,7 +2758,7 @@
      "value": 60000,
      "deadline": "2026-12-11",
      "published": "2026-12-03",
-     "cpv": "Διάφορες οικοδομικές κατασκευές"
+     "cpv": "Έργα οδοποιίας"
     },
     {
      "ref": "26PROC020339687",
@@ -2770,6 +2800,8 @@
     "direct_limit30": 558,
     "direct_limit60": 159,
     "band_58_60": 1,
+    "direct_book2": 97,
+    "direct_book2_share": 13.5,
     "band_26_28": 4,
     "hist_20_40": [
      14,
@@ -2818,7 +2850,7 @@
     "invites": 739,
     "five_day_linked": 330,
     "five_day_link_share": 78.9,
-    "five_day_early": 41,
+    "five_day_early": 42,
     "five_day_median": 11.0,
     "mod_increase": 11,
     "mod_same_value": 15,
@@ -2863,6 +2895,8 @@
    "direct_limit30": 288,
    "direct_limit60": 95,
    "band_58_60": 0,
+   "direct_book2": 5,
+   "direct_book2_share": 1.3,
    "band_26_28": 1,
    "hist_20_40": [
     5,
@@ -3032,6 +3066,8 @@
     "direct_limit30": 456,
     "direct_limit60": 99,
     "band_58_60": 0,
+    "direct_book2": 177,
+    "direct_book2_share": 31.9,
     "band_26_28": 2,
     "hist_20_40": [
      6,
@@ -3080,7 +3116,7 @@
     "invites": 411,
     "five_day_linked": 278,
     "five_day_link_share": 90.0,
-    "five_day_early": 12,
+    "five_day_early": 19,
     "five_day_median": 14.5,
     "mod_increase": 1,
     "mod_same_value": 19,
@@ -3125,6 +3161,8 @@
    "direct_limit30": 481,
    "direct_limit60": 60,
    "band_58_60": 5,
+   "direct_book2": 20,
+   "direct_book2_share": 3.7,
    "band_26_28": 5,
    "hist_20_40": [
     4,
@@ -3195,7 +3233,7 @@
    "invites": 246,
    "five_day_linked": 192,
    "five_day_link_share": 80.0,
-   "five_day_early": 26,
+   "five_day_early": 29,
    "five_day_median": 10.0,
    "mod_increase": 2,
    "mod_same_value": 46,
@@ -3278,6 +3316,8 @@
    "direct_limit30": 304,
    "direct_limit60": 160,
    "band_58_60": 2,
+   "direct_book2": 4,
+   "direct_book2_share": 0.9,
    "band_26_28": 4,
    "hist_20_40": [
     13,
@@ -3491,6 +3531,8 @@
    "direct_limit30": 434,
    "direct_limit60": 61,
    "band_58_60": 0,
+   "direct_book2": 1,
+   "direct_book2_share": 0.2,
    "band_26_28": 0,
    "hist_20_40": [
     1,
@@ -3593,7 +3635,7 @@
      "value": 5617,
      "deadline": "2026-12-07",
      "published": "2026-12-02",
-     "cpv": "Αγροχημικά προϊόντα"
+     "cpv": "Διάφορα λιπάσματα"
     },
     {
      "ref": "26PROC020340642",
@@ -3766,6 +3808,8 @@
    "direct_limit30": 218,
    "direct_limit60": 36,
    "band_58_60": 1,
+   "direct_book2": 47,
+   "direct_book2_share": 18.5,
    "band_26_28": 3,
    "hist_20_40": [
     8,
@@ -3836,7 +3880,7 @@
    "invites": 268,
    "five_day_linked": 144,
    "five_day_link_share": 93.5,
-   "five_day_early": 4,
+   "five_day_early": 7,
    "five_day_median": 13.0,
    "mod_increase": 3,
    "mod_same_value": 58,
@@ -3952,6 +3996,8 @@
     "direct_limit30": 340,
     "direct_limit60": 50,
     "band_58_60": 2,
+    "direct_book2": 182,
+    "direct_book2_share": 46.7,
     "band_26_28": 5,
     "hist_20_40": [
      12,
@@ -4000,7 +4046,7 @@
     "invites": 392,
     "five_day_linked": 213,
     "five_day_link_share": 88.0,
-    "five_day_early": 7,
+    "five_day_early": 12,
     "five_day_median": 13,
     "mod_increase": 3,
     "mod_same_value": 60,
@@ -4046,6 +4092,8 @@
    "direct_limit30": 186,
    "direct_limit60": 94,
    "band_58_60": 15,
+   "direct_book2": 11,
+   "direct_book2_share": 3.9,
    "band_26_28": 8,
    "hist_20_40": [
     5,
@@ -4254,6 +4302,8 @@
     "direct_limit30": 292,
     "direct_limit60": 106,
     "band_58_60": 16,
+    "direct_book2": 34,
+    "direct_book2_share": 8.5,
     "band_26_28": 10,
     "hist_20_40": [
      10,
@@ -4347,6 +4397,8 @@
    "direct_limit30": 108,
    "direct_limit60": 8,
    "band_58_60": 0,
+   "direct_book2": 2,
+   "direct_book2_share": 1.7,
    "band_26_28": 1,
    "hist_20_40": [
     8,
@@ -4469,6 +4521,8 @@
    "direct_limit30": 349,
    "direct_limit60": 91,
    "band_58_60": 0,
+   "direct_book2": 0,
+   "direct_book2_share": 0.0,
    "band_26_28": 4,
    "hist_20_40": [
     9,
@@ -4695,6 +4749,8 @@
     "direct_limit30": 374,
     "direct_limit60": 96,
     "band_58_60": 0,
+    "direct_book2": 0,
+    "direct_book2_share": 0.0,
     "band_26_28": 4,
     "hist_20_40": [
      9,
