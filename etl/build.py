@@ -23,6 +23,16 @@ UNKNOWN = "?"
 FIVE_DAYS = 5          # άρθρο 120 παρ. 3 στοιχ. α ν. 4412/2016: η πρόσκληση αναρτάται τουλάχιστον 5 ημέρες πριν από την κοινοποίηση της απόφασης ανάθεσης (προμήθειες και υπηρεσίες άνω των 2.500 €)
 FIVE_DAY_MIN = 2_500
 WORKS = "Έργα"
+BOOK2 = {"6", "7"}      # legalContext του ΚΗΜΔΗΣ: ν. 4412/2016 Βιβλίο ΙΙ (άνω/κάτω των ορίων)
+is_book2 = lambda c: (c.get("legalContext") or {}).get("key") in BOOK2
+
+def workdays_between(a, b):
+    """Εργάσιμες ημέρες από την επόμενη της a έως και την b (χωρίς Σάββατα και Κυριακές· οι αργίες δεν αφαιρούνται)."""
+    n, d = 0, a
+    while d < b:
+        d += dt.timedelta(days=1)
+        if d.weekday() < 5: n += 1
+    return n
 # Όριο 60.000 €: έργα (άρθρο 118) και υπηρεσίες των άρθρων 107–110 / 318–321, Παράρτημα XIV της Οδηγίας 2014/24/ΕΕ.
 # Κωδικοί CPV χωρίς ψηφίο ελέγχου. Δύο λάθη του επίσημου κειμένου διορθώθηκαν: «794300000» → 79430000
 # (υπηρεσίες διαχείρισης κρίσεων) και, στο ελληνικό κείμενο του νόμου, «9813000» → 98130000 (όπως στο EUR-Lex).
@@ -211,6 +221,7 @@ def indicators(orig, mods):
         "direct_share_value_incl_flagged": pct(v_d_raw, v_all_raw),
         "band_28_30": len(band), "band_share_of_direct": pct(len(band), len(d30)),
         "direct_limit30": len(d30), "direct_limit60": len(d60), "band_58_60": len(band60),
+        "direct_book2": sum(1 for c in direct if is_book2(c)), "direct_book2_share": pct(sum(1 for c in direct if is_book2(c)), n_d),
         "band_26_28": len(below), "hist_20_40": hist, "at_30000": at_limit,
         "repeat_pairs": len(rep), "repeat_awards": sum(len(v) for v in rep.values()),
         "repeat_share_of_direct_value": pct(sum(sum(v) for v in rep.values()), v_d),
@@ -272,18 +283,20 @@ def five_day(orig, contracts, awards, notices):
         return None
     # Μόνο προμήθειες και υπηρεσίες άνω των 2.500 € (όχι έργα), όπως ορίζει η διάταξη
     direct = [c for c in orig if proc(c) == DIRECT and (c.get("contractType") or {}).get("value") != WORKS and raw(c) > FIVE_DAY_MIN]
-    gaps = []
+    # Βιβλίο Ι (άρθρο 120 παρ. 3 στοιχ. α): 5 ημέρες. Βιβλίο ΙΙ (άρθρο 330 παρ. 3 στοιχ. α): 5 εργάσιμες ημέρες.
+    gaps, early = [], 0
     for c in direct:
         n = inv.get(notice_of(c))
         if not n: continue
         try:
-            d = (dt.date.fromisoformat((c.get("submissionDate") or "")[:10]) - dt.date.fromisoformat((n.get("submissionDate") or "")[:10])).days
+            a = dt.date.fromisoformat((n.get("submissionDate") or "")[:10]); b = dt.date.fromisoformat((c.get("submissionDate") or "")[:10])
         except ValueError:
             continue
-        gaps.append(d)
+        gaps.append((b - a).days)
+        if (workdays_between(a, b) if is_book2(c) else (b - a).days) <= FIVE_DAYS: early += 1
     pct = lambda a, b: round(100 * a / b, 1) if b else None
     return {"invites": len(inv), "five_day_linked": len(gaps), "five_day_link_share": pct(len(gaps), len(direct)),
-            "five_day_early": sum(1 for g in gaps if g <= FIVE_DAYS),
+            "five_day_early": early,
             "five_day_median": statistics.median(gaps) if gaps else None}
 
 def open_invites(code, today):
