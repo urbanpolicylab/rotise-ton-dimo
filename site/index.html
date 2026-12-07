@@ -512,9 +512,11 @@ function renderA(m0){
 
 function drawInvites(m){
   const box = $("#invites"); if (!box) return; box.replaceChildren();
-  const list = m.open_invites;
+  const d0 = new Date(), today = `${d0.getFullYear()}-${String(d0.getMonth()+1).padStart(2,"0")}-${String(d0.getDate()).padStart(2,"0")}`;
+  /* Κρύβονται όσες έληξαν μετά την τελευταία ενημέρωση των δεδομένων. */
+  const list = m.open_invites == null ? null : m.open_invites.filter(x => !x.deadline || x.deadline.slice(0,10) >= today);
   if (list == null){ box.append(el("p",{class:"muted"},"Οι προσκλήσεις δεν ανακτήθηκαν στην τελευταία ενημέρωση.")); return; }
-  if (!list.length){ box.append(el("p",{class:"muted"},`Δεν βρέθηκαν ανοιχτές προσκλήσεις απευθείας ανάθεσης του ${m.name} στην τελευταία ενημέρωση.`)); return; }
+  if (!list.length){ box.append(el("p",{class:"muted"},`Δεν υπάρχουν ανοιχτές προσκλήσεις απευθείας ανάθεσης του ${m.name} με προθεσμία που δεν έχει λήξει.`)); return; }
   const fmtD = s => s ? s.slice(8,10)+"."+s.slice(5,7)+"."+s.slice(0,4) : "—";
   const tb = el("tbody",{}, ...list.map(x => el("tr",{}, el("td",{},fmtD(x.deadline)), el("td",{},x.title), el("td",{},x.value ? fmtInt(x.value)+" €" : "—"), el("td",{},x.ref||"—"))));
   box.append(el("div",{class:"tablewrap"}, el("table",{}, el("thead",{}, el("tr",{}, el("th",{},"Προθεσμία"), el("th",{},"Αντικείμενο"), el("th",{},"Εκτιμώμενη αξία χωρίς ΦΠΑ"), el("th",{},"ΑΔΑΜ"))), tb)));
